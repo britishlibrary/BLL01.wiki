@@ -1,5 +1,10 @@
 # Useful links
 
+## Team
+
+[Metadata issues log](https://bluk.sharepoint.com/:x:/s/PRJ_LibrarySystemsTransformationProgramme/ETyZAFKneVBImPyRQXSL0R4BSDevkKiqqhhlfMKoL95Kzw?e=UbfnqB)
+(Sharepoint file - requires login)
+
 ## BL
 
 [BL homepage](https://www.bl.uk/)
@@ -9,3 +14,4 @@
 ## MARC21
 
 [MARC21 bibliographic](https://www.loc.gov/marc/bibliographic/)
+
