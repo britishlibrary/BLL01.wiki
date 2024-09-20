@@ -1,14 +1,13 @@
 # BLL01 initial analysis
 
-
-| Field tag | Number of instances in BLL01 | Subfields present in BLL01 |
-| -------- | ------- |
-| 001 | 60000 |  |
-| 003 | 60000 |  |
-| 005 | 60000 |  |
-| 006 | 1103 |  |
-| 007 | 3858 |  |
-| 008 | 60000 |  |
+| Field tag     | Number of records | Number of fields | Subfields present |
+| ------------- | ----------------- | ------------------- | ----------------- |
+| 001 | 60000 | N/A |
+| 003 | 60000 | N/A |
+| 005 | 60000 | N/A |
+| 006 | 1103 | N/A |
+| 007 | 3858 | N/A |
+| 008 | 60000 | N/A |
 | 010 | 5388 | abz |
 | 015 | 36850 | 2a |
 | 016 | 1197 | 2az |
