@@ -1,5 +1,16 @@
 # BLL01 initial analysis
 
+## Analysis of fields present
+
+The table below lists all fields found in BLL01, along with:
+* The number of records in which the field is found
+* The total number of instances of the field
+* The subfield codes found for this field
+
+<details>
+
+<summary>Table of fields (click to expand)</summary>
+
 | Field tag     | Number of records | Number of fields | Subfields present |
 | ------------- | ----------------- | ------------------- | ----------------- |
 | 001 | 60000 | N/A |
@@ -201,3 +212,5 @@
 | TCO | 11009 | abc |
 | TOC | 892 | a |
 | UNO | 938 | a |
+
+</details>
