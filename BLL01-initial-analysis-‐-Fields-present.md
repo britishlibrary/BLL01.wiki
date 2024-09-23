@@ -451,7 +451,7 @@ Invalid field tags are marked with a red exclamation mark ❗
 | STC :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 | STS :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 7 | 7 |
 | TAG :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 135 | 135 |
-| TCO :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1833187 | 1836704 |
+| TCO | :exclamation: [UNKNOWN] | Local data field |  | 1833187 | 1836704 |
 | TEM :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 2 | 2 |
 | TOC | Document Supply ETOC (Electronic Table of Contents) Flag | Local data field |  | 55296 | 55296 |
 | TXX :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
