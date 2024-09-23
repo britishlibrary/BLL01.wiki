@@ -466,6 +466,13 @@ Invalid field tags are marked with a red exclamation mark ❗
 | YYY :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 </details>
 
+There are X records with Y obsolete or invalid fields.
+
+| File | Number of records | Number of fields |
+| ---- | ----------------- | ---------------- |
+| 1 | 396865 | 517965 |
+
+
 ## Fields not present
 
 The following fields are defined, but are either (a) not used in BLL01, or (b) not exported from Aleph
