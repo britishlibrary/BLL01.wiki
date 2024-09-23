@@ -8,7 +8,7 @@ The table below lists the subfield codes defined for each field, along with the 
 
 <details>
 
-<summary>Table of fields (click to expand)</summary>
+<summary><b>Table of fields</b> <i>(click to expand)</i></summary>
 
 | Field tag | Obsolete? | Permitted subfields | Subfields present | Illegal subfields |
 | --------- | --------- | ------------------- | ----------------- | ----------------- |
@@ -329,6 +329,8 @@ The table below lists the subfield codes defined for each field, along with the 
 </details>
 
 
+***
+
 ## Illegal subfield codes
 
 The table below lists all *illegal* subfield codes found in BLL01, along with:
@@ -337,9 +339,11 @@ The table below lists all *illegal* subfield codes found in BLL01, along with:
 
 ^ denotes a blank character being used as a subfield code.
 
+Only valid fields are considered. Subfield codes present within fields with invalid field tags are not listed.
+
 <details>
 
-<summary>Table of subfield codes (click to expand)</summary>
+<summary><b>Table of subfield codes</b> <i>(click to expand)</i></summary>
 
 | Field | Subfield | Number of records | Number of subfields |
 | ----- | -------- | ----------------- | ------------------- |
@@ -1139,3 +1143,32 @@ The table below lists all *illegal* subfield codes found in BLL01, along with:
 | STA | d | 1 | 1 |
 
 </details>
+
+
+***
+
+### Count of of illegal subfield codes
+
+The table below lists the number of records, and the number of fields, containing illegal subfield codes, broken down into the 18 files which make up the BLL01 export.
+
+| File | Number of records | Number of fields |
+| ---- | ----------------- | ---------------- |
+| 1 | 6140 | 6548 |
+| 2 | 377 | 382 |
+| 3 | 668 | 712 |
+| 4 | 552 | 563 |
+| 5 | 375 | 397 |
+| 6 | 274 | 286 |
+| 7 | 51431 | 53384 |
+| 8 | 274208 | 275083 |
+| 9 | 62833 | 63157 |
+| 10 | 5489 | 5581 |
+| 11 | 16585 | 28900 |
+| 12 | 127475 | 180967 |
+| 13 | 143156 | 165326 |
+| 14 | 204335 | 224524 |
+| 15 | 180493 | 189146 |
+| 16 | 8986 | 9389 |
+| 17 | 56195 | 64018 |
+| 18 | 18171 | 32103 |
+| **TOTAL** | **1157743** | **1300466** |
