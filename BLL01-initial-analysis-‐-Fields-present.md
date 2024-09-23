@@ -468,15 +468,15 @@ Invalid field tags are marked with a red exclamation mark ❗
 
 ***
 
-## Count of of invalid field tags
+## Count of of invalid and obsolete field tags
 
-The table below lists the number of records, and the number of fields, containing invalid field tags, broken down into the 18 files which make up the BLL01 export.
+The table below lists the number of records, and the number of fields, containing invalid or obsolete fields field tags, broken down into the 18 files which make up the BLL01 export.
 
 | File | Number of records | Number of fields |
 | ---- | ----------------- | ---------------- |
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
+| 1 | 297736 | 346086 |
+| 2 | 553172 | 658073 |
+| 3 | 516404 | 603945 |
 | 4 |  |  |
 | 5 |  |  |
 | 6 |  |  |
