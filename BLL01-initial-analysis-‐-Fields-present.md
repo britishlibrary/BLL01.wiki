@@ -10,7 +10,7 @@ Invalid field tags are marked with a red exclamation mark ❗
 
 <details>
 
-<summary>Table of fields (click to expand)</summary>
+<summary><b>Table of fields</b> <i>(click to expand)</i></summary>
 
 
 | Field tag | Name | Type | Obsolete? | Number of records | Number of fields |
@@ -466,12 +466,35 @@ Invalid field tags are marked with a red exclamation mark ❗
 | YYY :exclamation: |  | :exclamation: INVALID FIELD TAG |  | 1 | 1 |
 </details>
 
-There are X records with Y obsolete or invalid fields.
+***
+
+## Count of of invalid field tags
+
+The table below lists the number of records, and the number of fields, containing invalid field tags, broken down into the 18 files which make up the BLL01 export.
 
 | File | Number of records | Number of fields |
 | ---- | ----------------- | ---------------- |
-| 1 | 396865 | 517965 |
+| 1 |  |  |
+| 2 |  |  |
+| 3 |  |  |
+| 4 |  |  |
+| 5 |  |  |
+| 6 |  |  |
+| 7 |  |  |
+| 8 |  |  |
+| 9 |  |  |
+| 10 |  |  |
+| 11 |  |  |
+| 12 |  |  |
+| 13 |  |  |
+| 14 |  |  |
+| 15 |  |  |
+| 16 |  |  |
+| 17 |  |  |
+| 18 |  |  |
+| **TOTAL** | ** ** | ** ** |
 
+***
 
 ## Fields not present
 
@@ -479,7 +502,7 @@ The following fields are defined, but are either (a) not used in BLL01, or (b) n
 
 <details>
 
-<summary>Table of fields (click to expand)</summary>
+<summary><b>Table of fields</b> <i>(click to expand)</i></summary>
 
 | Field tag | Name | Type | Obsolete? |
 | --------- | ---- | ---- | --------- |
