@@ -55,4 +55,13 @@
 | 488 | 1 | Delete | Duplicates 490 |
 | 489 | 1 | Move to 490 | |
 | 491 | 11 | 016144479, 019984727 - Delete (duplicates 490) ;<br/>others - Move to 490 | |
-| 499 | 1 | Delete | May be number within series, but no series title given|
+| 499 | 1 | Delete | May be number within series, but no series title given |
+| 519 | 1813 | Delete ? | All fields have the form ```=519  \\$aBOS``` or  ```=519  \\$aSCP``` or  ```=519  \\$aUCA```<br/>018644520 contains 'BOSG'<br/>Many records contain more than one 519  |
+| 531 | 3 | Move to 500 | |
+| 551 | 3 | 000339227 - Move to 510 ;<br/>004922439 - Find equivalent 651 ;<br/>015263951 - Move to 562 | 562 should be in holdings record |
+| 553 | 1 | Move to 530 | |
+| 557 | 1 | Delete | Whole record needs attention |
+| 560 | 1 | Move to 562 | 562 should be in holdings record |
+| 564 | 1 | Move to 546 | |
+| 589 | 7 | Move to 985 ? | |
+| 593 | 40 | Could be tranlated and moved to 546 | Contains language note written in Turkish |
