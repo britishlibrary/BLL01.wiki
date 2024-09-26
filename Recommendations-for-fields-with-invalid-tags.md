@@ -3,7 +3,7 @@
 | Field | Number of records | Recommendation | Notes |
 | ----- | ----------------- | -------------- | ----- |
 | 012 | 137 | Delete | |
-| 021 | 14 | Add ISBN 9786005100396 to record 015568309 ;<br/>Delete | | 
+| 021 | 14 | 015568309 - Move ISBN 9786005100396 to 020 ;<br/>others - Delete | | 
 | 029 | 1582 | Delete | Local control numbers for other institutions? |
 | 049 | 1714 | ? | Some fields contain VDC barcodes |
 | 092 | 124 | Move DDC to 082 ;<br/>Delete | |
