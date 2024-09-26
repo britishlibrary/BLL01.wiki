@@ -41,3 +41,8 @@
 | 288 | 1 | Move to 880 | | 
 | 294 | 1 | Move to 264 | Remove equivalent 264 without $3 | 
 | 299 | 24 | Delete ? | All fields have the form ```=299  \\$aLA``` or  ```=299  \\$aPP``` |
+| 326 | 1 | Merge with 362 | |
+| 330 | 1 | Move to 300 | |
+| 360 | 2 | 004529951 - Move to 340 ;<br/>011115789 - Move to 362 | |
+| 364 | 1 | Move to 264 [copyright] | |
+| 393 | 1 | Delete | |
