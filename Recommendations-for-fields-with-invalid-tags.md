@@ -26,3 +26,18 @@
 | 169 | 1 | Amend heading and move to 100 | Subfield $a missing start and converted to $9 <br/>```=169  49$220ssely, Jean-Pierre.```|
 | 170 | 2 | 000823360 - Move to 700 ;<br/>002137032 - Move to 710 | |
 | 180 | 1 | Move to 020 | |
+| 201 | 1 | Delete | May be a corrupt 005? |
+| 202 | 1 | Move to 020 | |
+| 205 | 2 | Move to 250 | |
+| 220 | 1 | Move to 222 | |
+| 225 | 7 | Move to 255 | |
+| 230 | 11 | 015284653 - Delete ;<br/>Others - Move to 264 | Add $a before moving to 264 |
+| 234 | 1 | Move to 264 [distributor] | |
+| 236 | 2 | Move to 246 | |
+| 248 | 1 | Whole record needs attention; see [https://trepo.tuni.fi/handle/10024/67823](https://trepo.tuni.fi/handle/10024/67823) | |
+| 249 | 3 | Probably move to 246, but consider each individually | | 
+| 266 | 1 | Move to 246 | | 
+| 269 | 357 | Delete ? | All fields have the form ```=269  \\$aX$d20140125```<br/>May be similar to FIN? | 
+| 288 | 1 | Move to 880 | | 
+| 294 | 1 | Move to 264 | Remove equivalent 264 without $3 | 
+| 299 | 24 | Delete ? | All fields have the form ```=299  \\$aLA``` or  ```=299  \\$aPP``` |
