@@ -46,3 +46,13 @@
 | 360 | 2 | 004529951 - Move to 340 ;<br/>011115789 - Move to 362 | |
 | 364 | 1 | Move to 264 [copyright] | |
 | 393 | 1 | Delete | |
+| 407 | 1 | Contains corrupted 040 ; amend and move to 040 | |
+| 430 | 1 | Move to 730 | Contains series title in which work was originally published |
+| 435 | 186 | Delete | Contains dimensions ; duplicates 300 $c |
+| 449 | 1 | Move to 490 | |
+| 450 | 1 | Move to 650 | |
+| 460 | 3 | 012990580 - Move to 264 ;<br/>013637426 - Move to 546 ;<br/>016214113 - Move to 490 | |
+| 488 | 1 | Delete | Duplicates 490 |
+| 489 | 1 | Move to 490 | |
+| 491 | 11 | 016144479, 019984727 - Delete (duplicates 490) ;<br/>others - Move to 490 | |
+| 499 | 1 | Delete | May be number within series, but no series title given|
