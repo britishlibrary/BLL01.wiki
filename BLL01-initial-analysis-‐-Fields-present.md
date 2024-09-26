@@ -472,6 +472,8 @@ Invalid field tags are marked with a red exclamation mark ❗
 
 The table below lists the number of records, and the number of fields, containing invalid or obsolete fields field tags, broken down into the 18 files which make up the BLL01 export.
 
+See [recommendations](https://github.com/britishlibrary/BLL01/wiki/Recommendations-for-fields-with-invalid-tags) page for suggested actions.
+
 | File | Number of records | Number of fields |
 | ---- | ----------------- | ---------------- |
 | 1 | 297736 | 346086 |
