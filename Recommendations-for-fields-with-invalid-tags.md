@@ -65,3 +65,44 @@
 | 564 | 1 | Move to 546 | |
 | 589 | 7 | Move to 985 ? | |
 | 593 | 40 | Could be tranlated and moved to 546 | Contains language note written in Turkish |
+| 602 | 1 | Delete | |
+| 606 | 2 | Delete | |
+| 612 | 1 | Delete | |
+| 615 | 1 | Delete | |
+| 620 | 3 | Delete | |
+| 623 | 1 | Delete | |
+| 624 | 1 | Delete | |
+| 625 | 1 | Delete | |
+| 626 | 1 | Delete | |
+| 627 | 1 | Delete | |
+| 628 | 1 | Delete | |
+| 629 | 1 | Delete | |
+| 631 | 1 | Delete | |
+| 632 | 3 | Delete | |
+| 633 | 2 | Delete | |
+| 634 | 2 | Delete | |
+| 635 | 2 | Delete | |
+| 636 | 2 | Delete | |
+| 637 | 2 | Delete | |
+| 638 | 2 | Delete | |
+| 639 | 2 | Delete | |
+| 640 | 4 | Delete | |
+| 641 | 3 | Delete | |
+| 642 | 2 | Delete | |
+| 643 | 2 | Delete | |
+| 644 | 2 | Delete | |
+| 645 | 2 | Delete | |
+| 646 | 2 | Delete | |
+| 649 | 5 | Delete | |
+| 659 | 4 | Delete | |
+| 660 | 2 | Delete | |
+| 661 | 5 | Delete | |
+| 664 | 1 | Delete | |
+| 666 | 1 | Delete | |
+| 670 | 3 | Delete | |
+| 687 | 1 | Delete | |
+| 691 | 4 | Delete | |
+| 695 | 2 | Delete | |
+| 696 | 1 | Delete | |
+| 698 | 1 | Delete | |
+| 699 | 42 | Delete | |
