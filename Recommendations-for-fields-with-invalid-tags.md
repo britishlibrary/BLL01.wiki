@@ -5,7 +5,7 @@
 | 012 | 137 | Delete | |
 | 021 | 14 | 015568309 - Move ISBN 9786005100396 to 020 ;<br/>others - Delete | | 
 | 029 | 1582 | Delete | Local control numbers for other institutions? |
-| 049 | 1714 | ? | Some fields contain VDC barcodes |
+| 049 | 1714 | ❓  | Some fields contain VDC barcodes |
 | 092 | 124 | Move DDC to 082 ;<br/>Delete | |
 | 095 | 1 | Delete | |
 | 096 | 29 | Delete | |
@@ -64,105 +64,106 @@
 | 560 | 1 | Move to 562 | 562 should be in holdings record |
 | 564 | 1 | Move to 546 | |
 | 589 | 7 | Move to 985 ? | |
-| 593 | 40 | Could be tranlated and moved to 546 | Contains language note written in Turkish |
-| 602 | 1 | Delete | |
-| 606 | 2 | Delete | |
-| 612 | 1 | Delete | |
-| 615 | 1 | Delete | |
-| 620 | 3 | Delete | |
-| 623 | 1 | Delete | |
-| 624 | 1 | Delete | |
-| 625 | 1 | Delete | |
-| 626 | 1 | Delete | |
-| 627 | 1 | Delete | |
-| 628 | 1 | Delete | |
-| 629 | 1 | Delete | |
-| 631 | 1 | Delete | |
-| 632 | 3 | Delete | |
-| 633 | 2 | Delete | |
-| 634 | 2 | Delete | |
-| 635 | 2 | Delete | |
-| 636 | 2 | Delete | |
-| 637 | 2 | Delete | |
-| 638 | 2 | Delete | |
-| 639 | 2 | Delete | |
-| 640 | 4 | Delete | |
-| 641 | 3 | Delete | |
-| 642 | 2 | Delete | |
-| 643 | 2 | Delete | |
-| 644 | 2 | Delete | |
-| 645 | 2 | Delete | |
-| 646 | 2 | Delete | |
-| 649 | 5 | Delete | |
-| 659 | 4 | Delete | |
-| 660 | 2 | Delete | |
-| 661 | 5 | Delete | |
-| 664 | 1 | Delete | |
-| 666 | 1 | Delete | |
-| 670 | 3 | Delete | |
-| 687 | 1 | Delete | |
-| 691 | 4 | Delete | |
-| 695 | 2 | Delete | |
-| 696 | 1 | Delete | |
-| 698 | 1 | Delete | |
-| 699 | 42 | Delete | |
-| 701 | 2 | Delete | |
-| 712 | 2 | Delete | |
-| 713 | 1 | Delete | |
-| 724 | 1 | Delete | |
-| 741 | 43 | Delete | |
-| 742 | 3 | Delete | |
-| 743 | 10 | Delete | |
-| 745 | 7 | Delete | |
-| 749 | 1 | Delete | |
-| 750 | 1 | Delete | |
-| 761 | 1751 | Delete | |
-| 782 | 1 | Delete | |
-| 797 | 1 | Delete | |
-| 820 | 2 | Delete | |
-| 833 | 1 | Delete | |
-| 888 | 15 | Delete | |
-| 889 | 204213 | Delete | |
-| 890 | 10 | Delete | |
-| 891 | 29 | Delete | |
-| 895 | 2 | Delete | |
-| 896 | 1 | Delete | |
-| 897 | 1 | Delete | |
-| 898 | 2 | Delete | |
-| 901 | 2 | Delete | |
-| 902 | 1 | Delete | |
-| 904 | 2 | Delete | |
-| 906 | 475 | Delete | |
-| 908 | 1 | Delete | |
-| 910 | 51 | Delete | |
+| 593 | 40 | Could be translated and moved to 546 | Contains language note written in Turkish |
+| 602 | 1 | Move to 600 | Check indicators |
+| 606 | 2 | Replace with equivalent 600 | |
+| 612 | 1 | Move to 610 | https://id.loc.gov/authorities/names/n80077546.html |
+| 615 | 1 | Move to 015 | Check BNB number is correct! |
+| 620 | 3 | 001917617 - Move to 600 ;<br/>015704586, 016723666 - Move to 610 | Check headings |
+| 623 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 624 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 625 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 626 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 627 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 628 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 629 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 631 | 1 | Move to 655 | 655 7# $aDrama.$2fast$0(OCoLC)fst01423879 |
+| 632 | 3 | 003162992, 003162992 - Move to 655 ;<br/>011109213 - Merge with existing 362 | |
+| 633 | 2 | Move to 655 | |
+| 634 | 2 | Move to 655 | |
+| 635 | 2 | Move to 655 | |
+| 636 | 2 | Move to 655 | |
+| 637 | 2 | Move to 655 | |
+| 638 | 2 | Move to 655 | |
+| 639 | 2 | Move to 655 | |
+| 640 | 4 | 000615464, 004147577 - Move to 655 ;<br/>016302392 - Move to 651 ;<br/>013765340 - Move to 490 | 013765340 needs further work e.g. 500|
+| 641 | 3 | 000689526, 004147579 - Move to 655 ;<br/>013941883 - Move to 264 | |
+| 642 | 2 | Move to 655 | |
+| 643 | 2 | Move to 655 | |
+| 644 | 2 | Move to 655 | |
+| 645 | 2 | Move to 655 | |
+| 646 | 2 | Move to 655 | |
+| 649 | 5 | 001459248, 003165912, 004147592 - Move to 655 ;<br/>003283716, 004112802 - Move to 650 | |
+| 659 | 4 | 015694240 - Delete ;<br/>others - Move to 650 | |
+| 660 | 2 | 002663428 - Move to 600 ;<br/>020416714 - Move to 650 | |
+| 661 | 5 | Move to 651 | |
+| 664 | 1 | Move to 264 | |
+| 666 | 1 | Move to 655 | |
+| 670 | 3 | Move to 600 | |
+| 687 | 1 | Move to 648 | Check indicators |
+| 691 | 4 | Move to 651 | |
+| 695 | 2 | Delete | Possibly find equivalent 6XX authorised headings? |
+| 696 | 1 | Delete | Name headings, also present in 700 |
+| 698 | 1 | Delete | Whole record needs attention |
+| 699 | 42 | Delete | All fields have the form ```=699  04$anea99 01``` |
+| 701 | 2 | Move to 710 | |
+| 712 | 2 | Move to 710 ? | |
+| 713 | 1 | Delete | Duplicates 710 |
+| 724 | 1 | Move to 246 | Check punctuation between subfields |
+| 741 | 43 | Move to 740 | Check indicators |
+| 742 | 3 | Move to 246 | |
+| 743 | 10 | Move to 740 | 246 may be appropriate in some cases |
+| 745 | 7 | Move to 740 | |
+| 749 | 1 | Move to 246 | |
+| 750 | 1 | Move to 650 | |
+| 761 | 1751 | Delete | Subject headings in Hungarian. May be possible to translate? |
+| 782 | 1 | Move to 780 | |
+| 797 | 1 | Delete ? | Contains title of project. Relationship between resource and project unclear. |
+| 820 | 2 | Delete | Series title present in 490 |
+| 833 | 1 | Delete | Series title present in 490 |
+| 888 | 15 | Move to 880 | |
+| 889 | 204213 | ❓  | |
+| 890 | 10 | Delete | Title followed by LC control number in subfield $i. Appears to be Library of Congress local field. |
+| 891 | 29 | Delete ? | |
+| 895 | 2 | 019250248 - Convert to 562 and move to holdings record ;<br/>007070841 - Move to 985 | |
+| 896 | 1 | Delete | Appears to duplicate 856, but with incorrect ISSN |
+| 897 | 1 | Delete | Duplicates 852|
+| 898 | 2 | 021211784 - Move to 880 ;<br/>019266805 - Move to 985 | |
+| ❗ 900 | 41 | Delete | |
+| 901 | 2 | Move to 957; move to holdings record | |
+| 902 | 1 | ❓  | =902  \\$aDate before which claim should not be made: 20160222 |
+| 904 | 2 | 013114849 - Move to 042 ;<br/>017551606 - Delete (duplicates 504) | |
+| 906 | 475 | Delete | Appears to be Library of Congress local field. |
+| 908 | 1 | Move to 985 | |
+| 910 | 51 | Mostly delete; check whether some can be converted to 710 | Mostly Hungarian |
 | 919 | 5 | Delete | |
 | 920 | 3 | Delete | |
 | 922 | 24 | Delete | |
-| 923 | 275 | Delete | |
-| 925 | 421 | Delete | |
-| 930 | 2 | Delete | |
-| 931 | 1 | Delete | |
+| 923 | 275 | Delete | Appears to be Library of Congress local field. |
+| 925 | 421 | Delete | Appears to be Library of Congress local field. |
+| 930 | 2 | Move to 740 | |
+| 931 | 1 | Delete | Duplicates 580 |
 | 935 | 1 | Delete | |
-| 936 | 142 | Delete | |
-| 938 | 963 | Delete | |
-| 940 | 1 | Delete | |
-| 948 | 4252 | Delete | |
-| 949 | 1 | Delete | |
-| 951 | 1 | Delete | |
-| 952 | 1 | Delete | |
+| 936 | 142 | ❓ | |
+| 938 | 963 | ❓ | Aquisitions data ? |
+| 940 | 1 | Move to 985 | |
+| 948 | 4252 | Delete | OCLC local field ? ```=948  \\$hNO HOLDINGS IN BLX - 1 OTHER HOLDINGS``` |
+| 949 | 1 | Move to 959 | |
+| 951 | 1 | Delete | Duplicates 651 |
+| 952 | 1 | Move to 852 | Check that this is in holdings record |
 | 953 | 3 | Delete | |
-| 956 | 8 | Delete | |
-| 965 | 1 | Delete | |
+| 956 | 8 | 019125159 - Move to 957 ;<br/>013443829, 017673558 - Delete (duplicates 957) ;<br/>013362710, 013367846 - Delete (table of contents link) ;<br/>others - Move to 985 | |
+| 965 | 1 | Move to 985 | |
 | 981 | 3 | Delete | |
 | 984 | 3 | Delete | |
-| 986 | 7 | Delete | |
-| 987 | 28 | Delete | |
-| 991 | 45 | Delete | |
+| 986 | 7 | 020446566 - Delete ;<br/>others - Move to 985 | |
+| 987 | 28 | Delete | ❓  |
+| 991 | 45 | Delete | Appears to be Library of Congress local field. |
 | 993 | 1 | Delete | |
-| 994 | 4521 | Delete | |
-| 995 | 1 | Delete | |
-| 998 | 2 | Delete | |
-| 999 | 353 | Delete | |
+| 994 | 4521 | Delete | OCLC local field ? ```=994  \\$aZ0$bBLX```|
+| 995 | 1 | Move to 985 | |
+| 998 | 2 | Move to 985 | |
+| 999 | 353 | 013946101, 013947106, 013947251, 013948189 - Move to LEO ;<br/>others - Delete | Mostly Hungarian |
 | 02X | 2 | Delete | |
 | 0N0 | 1 | Delete | |
 | 1X0 | 2 | Delete | |
