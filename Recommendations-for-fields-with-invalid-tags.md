@@ -164,68 +164,68 @@
 | 995 | 1 | Move to 985 | |
 | 998 | 2 | Move to 985 | |
 | 999 | 353 | 013946101, 013947106, 013947251, 013948189 - Move to LEO ;<br/>others - Delete | Mostly Hungarian |
-| 02X | 2 | Delete | |
-| 0N0 | 1 | Delete | |
-| 1X0 | 2 | Delete | |
-| 24X | 1 | Delete | |
-| 49X | 1 | Delete | |
-| 50X | 1 | Delete | |
-| 5X0 | 1 | Delete | |
-| 65X | 1 | Delete | |
-| 6X0 | 1 | Delete | |
-| 6XX | 1 | Delete | |
-| 7KX | 1 | Delete | |
-| 7O0 | 1 | Delete | |
-| 83X | 1 | Delete | |
-| 88X | 1 | Delete | |
-| 8XX | 1 | Delete | |
-| A00 | 1 | Delete | |
-| A36 | 1 | Delete | |
-| AAW | 5 | Delete | |
-| ABS | 6 | Delete | |
-| AIT | 6 | Delete | |
-| ALB | 1 | Delete | |
-| AST | 1 | Delete | |
-| AUK | 5 | Delete | |
-| AY0 | 1 | Delete | |
-| AY2 | 1 | Delete | |
-| AYD | 3 | Delete | |
-| AYX | 16 | Delete | |
-| BOO | 3 | Delete | |
-| CXX | 1 | Delete | |
-| D42 | 1 | Delete | |
-| DRS | 1 | Delete | |
-| DSC | 3 | Delete | |
-| E60 | 1 | Delete | |
-| EBU | 1 | Delete | |
-| EEX | 1 | Delete | |
-| FFI | 1 | Delete | |
-| FID | 1 | Delete | |
-| IRA | 1 | Delete | |
-| ITM | 67 | Delete | |
-| LOC | 5 | Delete | |
-| M42 | 1 | Delete | |
-| MUL | 4304 | Delete | |
-| O40 | 1 | Delete | |
+| 02X | 2 | Move to 020 $x | |
+| 0N0 | 1 | Move to 040 | |
+| 1X0 | 2 | Move to 100 | Check name heading |
+| 24X | 1 | Move to 264 [manufacture] | |
+| 49X | 1 | Move to 490 | |
+| 50X | 1 | Move to 500 | |
+| 5X0 | 1 | Delete (duplicates 500) | |
+| 65X | 1 | Move to 650 | |
+| 6X0 | 1 | Move to 600 | |
+| 6XX | 1 | Move to 651 | |
+| 7KX | 1 | Delete | Corrupt ; impossible to tell what was intended |
+| 7O0 | 1 | Move to 700 | |
+| 83X | 1 | Move to 830 | |
+| 88X | 1 | Move to 880 | |
+| 8XX | 1 | Delete | Contains system number |
+| A00 | 1 | Move to 100 and amend subfield codes | $i should be $a ; check name heading and indicators |
+| A36 | 1 | Move to 336 | |
+| AAW | 5 | Move to 985 | Text of note corrupted ; should start "Awaiting" <br/>e.g. ```=AAW  ai$ting NetCat DDC``` should be ```=985  \\$aAwaiting NetCat DDC```|
+| ABS | 6 | Move to 985 | Text of note corrupted ; should start "BSR Backlog" <br/>e.g. ```=ABS  R\$Backlog project``` should be ```=985  \\$aBS  R Backlog project``` |
+| AIT | 1 | Move to 985 | Text of note corrupted ; should start "Awaiting" |
+| ALB | 1 | Move to 020 | Check that ISBN is appropriate for item |
+| AST | 1 | Move to 040 | Start of field corrupted |
+| AUK | 5 | 016975682 - Recover publication information and copy to 264 ;<br/>Delete | Corrupt ; some contents may be 042 codes |
+| AY0 | 1 | Delete | Field corrupted ; contains BISAC heading which is already present in 650 |
+| AY2 | 1 | Delete | Corrupt ; impossible to tell what was intended |
+| AYD | 3 | Move to SID | |
+| AYX | 16 | Delete | Corrupt ; impossible to tell what was intended |
+| BOO | 3 | 013461142 - May be a FIN field ? ;<br/>others - Delete | "Book" ? |
+| CXX | 1 | Check whether this is ESTC citaion number belonging at end of 510 field | |
+| D42 | 1 | Move to 042 | |
+| DRS | 1 | Move to DRT | |
+| DSC | 3 | Delete | 2 fields contain system numbers ; one is a corrupt duplicate 337 |
+| E60 | 1 | Move to 264 | |
+| EBU | 1 | Delete | Corrupt FIN field ; valid FIN field also present |
+| EEX | 1 | Move to 852 | |
+| FFI | 1 | Delete | Corrupt FIN field ; valid FIN field also present |
+| FID | 1 | Delete | Corrupt FIN field ? |
+| IRA | 1 | Delete ; add 651 for 'Persepolis' | Corrupt |
+| ITM | 67 | ❓ | ITM field should not be present in Bib record |
+| LOC | 5 | Delete | Contains shelfmarks also present in 852 |
+| M42 | 1 | Move to 042 | |
+| MUL | 4304 | ❓  | |
+| O40 | 1 | Delete | Possibly corrupt 040 ; 040 field itself also appears to be corrupt |
 | OSS | 1 | Delete | |
-| P40 | 1 | Delete | |
-| PFI | 1 | Delete | |
-| PST | 82 | Delete | |
-| SAT | 1 | Delete | |
-| SBL | 5 | Delete | |
-| SFO | 1 | Delete | |
-| SMS | 181 | Delete | |
+| P40 | 1 | Move to 040 | |
+| PFI | 1 | Corrupt FIN field ; valid FIN field also present | |
+| PST | 82 | ❓ | Seems to be a variation on 852 e.g. ```=PST  4\$6Available$3Book$aBritish Library$bHMNTS$j20030.h.36.$n4$0Z30$4Humanities$1000084537000010$oBOOK$d01$fN$rBLL60-000089362``` <br/> ```=PST  4\$3Book$bHMNTS$eOR$4Humanities$oBOOK$d01$fN``` |
+| SAT | 1 | Move to STA | |
+| SBL | 5 | ❓ | Only seems to occur in records containing PST |
+| SFO | 1 | Move to SRC | |
+| SMS | 181 | ❓ | All fields have the form ```=SMS  \\$aNumber in shelfmark sequence is CLE.2/2007.a.187``` <br/>Shelfmark also given in 852 ; all shelfmarks begin CLE. |
 | SRB | 2 | Delete | |
-| STC | 1 | Delete | |
-| STS | 7 | Delete | |
-| TAG | 135 | Delete | |
+| STC | 1 | Move to SRC  | |
+| STS | 7 | 013711969, 018716076 - Move to STA ;<br/>others - ❓ | Only seems to occur in records containing PST |
+| TAG | 135 | Delete | Artefact from Macro |
 | TEM | 2 | Delete | |
 | TXX | 1 | Delete | |
-| U60 | 1 | Delete | |
-| USS | 1 | Delete | |
-| X01 | 5 | Delete | |
-| X03 | 1 | Delete | |
-| X10 | 2 | Delete | |
-| XX1 | 1 | Delete | |
-| XXX | 1 | Delete | |
-| YYY | 1 | Delete | |
+| U60 | 1 | Move to 264 | |
+| USS | 1 | Contains scale statement - copy to 255 | |
+| X01 | 5 | Delete | Contains system number |
+| X03 | 1 | Delete | Corrupt 003 ; valid 003 also present |
+| X10 | 2 | Move to 510 | Remove corrupt data |
+| XX1 | 1 | Delete | Contains system number |
+| XXX | 1 | Move to 650 | Contains partially corrupted FAST heading ; tag has ended up at the end of a different field |
+| YYY | 1 | Move to 985 | |
