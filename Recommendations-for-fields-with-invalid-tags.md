@@ -129,7 +129,7 @@
 | 896 | 1 | Delete | Appears to duplicate 856, but with incorrect ISSN |
 | 897 | 1 | Delete | Duplicates 852|
 | 898 | 2 | 021211784 - Move to 880 ;<br/>019266805 - Move to 985 | |
-| ❗ 900 | 41 | Delete | |
+| 900 | 41 | ❓  017960966, 018243925, 020252450 - contain Vendor ID ;<br/>008958576 - unclear ;<br/>others - Delete; check whether some can be converted to 700 | Mostly Hungarian |
 | 901 | 2 | Move to 957; move to holdings record | |
 | 902 | 1 | ❓  | =902  \\$aDate before which claim should not be made: 20160222 |
 | 904 | 2 | 013114849 - Move to 042 ;<br/>017551606 - Delete (duplicates 504) | |
