@@ -36,6 +36,10 @@ E-journals appear to be treated differently. The DRT field is not present, and t
 
 The table below summarises the features _expected_ to be found in records for materials of different types.
 
+<details>
+
+<summary><b>Table of criteria</b> <i>(click to expand)</i></summary>
+
 | Type of material | 852 | 856 | 859 | DRT | Other notes | 
 | ---------------- | --- | --- | --- | --- | ----------- |
 | **Physical material** ||||||
@@ -60,4 +64,4 @@ The table below summarises the features _expected_ to be found in records for ma
 | Other ORR material<br/>(online, reading-room only) | No | Yes | `$aORR` with various values for subfield $b | No | |
 | Other XLD material<br/>(online, accessible anywhere) | No | Yes | `$aXLD` with various values for subfield $b | No | |
 
-
+</details>
