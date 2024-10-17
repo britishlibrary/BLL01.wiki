@@ -65,3 +65,54 @@ The table below summarises the features _expected_ to be found in records for ma
 | Other XLD material<br/>(online, accessible anywhere) | No | Yes | `$aXLD` with various values for subfield $b | No | |
 
 </details>
+
+## Values found in field 859
+
+The following values were found in field 869. Erroneous values are marked with a red exclamation mark (❗).
+
+<details>
+
+<summary><b>List of values</b> <i>(click to expand)</i></summary>
+
+ELD ❗ 
+ELD--ebook
+ELD--ejournal
+ELD--emap
+ELD--escore
+ELDzJapan.--ebook ❗ 
+ORR--Alexander Street Press
+ORR--donated ebook
+ORR--ejournal
+ORR--ejournal+ejournal ❗ 
+ORR--JapanKnowledge
+ORR--Organisation for Economic Co-operation and Development
+ORR--purchased ebook
+ORR--SAE mobilus purchased ejournal database
+ORR--World Health Organization
+XLD ❗ 
+XLD+ORR--ejournal ❗ 
+XLD--Cambridge Digital Library
+XLD--datasets
+XLD--DCW
+XLD--DCW+France in the Americas Project
+XLD--edepositIreland
+XLD--ejouarnal ❗ 
+XLD--ejournal
+XLD--e-journal ❗ 
+XLD--EThOS
+XLD--EU Bookshop
+XLD--georeferencer
+XLD--GOGLEBOOKS ❗ 
+XLD--GOOGLEBOOKS
+XLD--GOOGLEBOOKS+France in the Americas Project
+XLD--Knowledge Unlatched
+XLD--Marcive
+XLD--MS Digitised
+XLD--MSD
+XLD--Non-UK official document
+XLD--PLAYBILL
+XLD--Springer e-journal
+XLD--UK Web Archive
+XLD--WW1
+
+</details>
