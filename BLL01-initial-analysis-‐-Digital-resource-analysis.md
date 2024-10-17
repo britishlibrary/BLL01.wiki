@@ -1,1 +1,63 @@
 # Digital resource analysis
+
+> [!NOTE]  
+> "Print" is used here as shorthand for physical resources; audio recordings, etc. are therefore included as 'print' material.
+
+## Overview
+
+The aim of this exercise is to identify which records describe material which is _linked to_ (as opposed to stored on site).
+
+### Criteria
+
+A record should have:
+* [856](https://www.loc.gov/marc/bibliographic/bd856.html) field - containing the external link
+  * 1st indicator: # or 4
+  * 2nd indicator: #, 0 or 8
+  * Subfields $u (the URL) and $y (display text for the online catalogue)
+* 859 field - digital resource flag
+  * Subfield $a should contain either *ORR* or *XLD*
+  * Subfield $b should also be present
+* DRT field - digital record type
+  * Subfield $a should contain one of:
+    * DCW
+    * ETHOS
+    * GOOGLEBOOKS
+    * LD-ebooks
+    * LD-escores
+    * MSD
+    * PLAYBILL
+    * VDEP
+    * WW1
+
+#### E-journals
+E-journals appear to be treated differently. The DRT field is not present, and the 856 field lacks subfield $y. Instead, subfield $x usually contains BLDSS.
+
+## Summary of criteria
+
+The table below summarises the features _expected_ to be found in records for materials of different types.
+
+| Type of material | 852 | 856 | 859 | DRT | Other notes | 
+| ---------------- | --- | --- | --- | --- | ----------- |
+| **Physical material** ||||||
+| Print material | Yes<br/>Subfield $c should _not_ contain DRT<br/>Subfield $j should _not_ contain "Digital Store" or "ELD.DS" | No | No | No | |
+| **Material held in a digital store** ||||||
+| Legal deposit e-book | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | No | `$aELD$bebook` | `$aLD-ebooks` | |
+| Legal deposit e-score | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | No | `$aELD$bescore` | `$aLD-escores` | |
+| Legal deposit e-journal | No? | Yes?<br/>Subfield $y not normally present<br/>Subfield $x normally contains BLDSS | `$aELD$bejournal` | No | |
+| DCW<br/>(material digitised in-house?) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bDCW` | `$aDCW` | |
+| Google books<br/>(material digitised by Google) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | Yes<br/>Subfield $y should contain Google_Books<br/>Subfield $u should be of the form [http://books.google.com/books?vid=BL:A0021507302](http://books.google.com/books?vid=BL:A0021507302) | `$aXLD$bGOOGLEBOOKS` | `$aGOOGLEBOOKS` | |
+| Microsoft digitised books<br/>(material digitised by Microsoft) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bMSD` | `$aMSD` | Some records contain `859 ## $aXLD$bMS Digitised` instead or as well |
+| Playbills | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bPLAYBILL` | `$aPLAYBILL` | |
+| WW1 | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bWW1` | `$aWW1` | |
+| **Linked-to material** ||||||
+| EThOS<br/>(theses) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j is normally a running number which looks like a print shelfmark, but seems to translate to an index within the EThOS database | Optional | `$aXLD$bEThOS` | `$aETHOS` | |
+| VDEP<br/>(voluntarily deposited material) | No | Yes | No | `$aVDEP` | All VDEP records are currently suppressed.<br/>Would 859 need adding to make content accessible? |
+| Datasets | No | Yes | `$aXLD$bdatasets` | No | The 859 field appears to have been wrongly added to several records for print material |
+| EU Bookshop | No | Yes<br/>Subfield $y should contain "European Union document" | `$aXLD$bEU Bookshop` | No | |
+| Marcive | No | Yes | `$aXLD$bMarcive` | No | |
+| Web archive | No | Yes<br/>Subfield $y should contain "UK Web Archive" | `$aXLD$bUK Web Archive` | No | |
+| e-journal (not legal deposit) | No | Yes?<br/>Subfield $y not normally present<br/>Subfield $x normally contains BLDSS | `$aXLD$bejournal` or `$aORR$bejournal` | No | |
+| Other ORR material<br/>(online, reading-room only) | No | Yes | `$aORR` with various values for subfield $b | No | |
+| Other XLD material<br/>(online, accessible anywhere) | No | Yes | `$aXLD` with various values for subfield $b | No | |
+
+
