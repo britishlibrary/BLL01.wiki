@@ -44,7 +44,7 @@ The table below summarises the features _expected_ to be found in records for ma
 | ---------------- | --- | --- | --- | --- | ----------- |
 | **Physical material** | Yes<br/>Subfield $c should _not_ contain DRT<br/>Subfield $j should _not_ contain "Digital Store" or "ELD.DS" | No | No | No | |
 | **Material held in a digital store** ||||||
-| Legal deposit e-book | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | No | `$aELD$bebook` | `$aLD-ebooks` | |
+| Legal deposit e-book (without link) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | No (see below for ELD e-book with link) | `$aELD$bebook` | `$aLD-ebooks` | |
 | Legal deposit e-score | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | No | `$aELD$bescore` | `$aLD-escores` | |
 | Legal deposit e-journal (without link) | Yes<br/>Subfield $c does not seem to be present<br/>Subfield $j should start "ELD Digital Store" | No (see below for ELD e-journal with link) | `$aELD$bejournal` | No | |
 | DCW<br/>(material digitised in-house?) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bDCW` | `$aDCW` | |
@@ -53,6 +53,7 @@ The table below summarises the features _expected_ to be found in records for ma
 | Playbills | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bPLAYBILL` | `$aPLAYBILL` | |
 | WW1 | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bWW1` | `$aWW1` | |
 | **Linked-to material** ||||||
+| Legal deposit e-book (with link) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | Yes<br/>Subfield $x not normally present | `$aELD$bebook` | `$aLD-ebooks` | |
 | Legal deposit e-journal (with link) | Sometimes? | Yes<br/>Subfield $y not normally present<br/>Subfield $x normally contains BLDSS | `$aELD$bejournal` | No | |
 | EThOS<br/>(theses) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j is normally a running number which looks like a print shelfmark, but seems to translate to an index within the EThOS database | Optional | `$aXLD$bEThOS` | `$aETHOS` | No 856 links in EThOS records contain subfield $y |
 | VDEP<br/>(voluntarily deposited material) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j normally looks like a print shelfmark | Yes | No | `$aVDEP` | All VDEP records are currently suppressed.<br/>Would 859 need adding to make content accessible? |
