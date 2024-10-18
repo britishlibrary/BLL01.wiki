@@ -53,7 +53,7 @@ The table below summarises the features _expected_ to be found in records for ma
 | Playbills | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bPLAYBILL` | `$aPLAYBILL` | |
 | WW1 | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bWW1` | `$aWW1` | |
 | **Linked-to material** ||||||
-| Legal deposit e-book (with link) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | Yes<br/>Subfield $x not normally present | `$aELD$bebook` | `$aLD-ebooks` | |
+| Legal deposit e-book (with link) | Sometimes? | Yes<br/>Subfield $x not normally present | `$aELD$bebook` | `$aLD-ebooks` | |
 | Legal deposit e-journal (with link) | Sometimes? | Yes<br/>Subfield $y not normally present<br/>Subfield $x normally contains BLDSS | `$aELD$bejournal` | No | |
 | EThOS<br/>(theses) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j is normally a running number which looks like a print shelfmark, but seems to translate to an index within the EThOS database | Optional | `$aXLD$bEThOS` | `$aETHOS` | No 856 links in EThOS records contain subfield $y |
 | VDEP<br/>(voluntarily deposited material) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j normally looks like a print shelfmark | Yes | No | `$aVDEP` | All VDEP records are currently suppressed.<br/>Would 859 need adding to make content accessible? |
