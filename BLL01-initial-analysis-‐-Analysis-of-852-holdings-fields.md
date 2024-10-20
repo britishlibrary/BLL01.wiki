@@ -4,8 +4,8 @@
 
 ### Valid sublibrary codes
 
-| Value | Number of instances |
-| ----- | ------------------- |
+| Value | Number of occurrences |
+| ----- | --------------------- |
 | DSC | 4912455 |
 | HMNTS | 11235297 |
 | OC | 876353| 
@@ -16,8 +16,8 @@
 
 ### Invalid sublibrary codes
 
-| Value | Number of instances |
-| ----- | ------------------- |
+| Value | Number of occurrences |
+| ----- | --------------------- |
 | PND | 13 |
 | GOGLEDD | 1 |
 | LAWBL | 1 |
@@ -25,6 +25,37 @@
 
 "PND" indicates "Pending"
 "GOGLEDD" and "LAWBL" appear to be cases where we have imported National Library of Wales holdings fields into a bib record.
+
+## Collections (852 subfield $c)
+
+### Valid collection codes
+
+| Value | Number of occurrences |
+| ----- | --------------------- |
+| c | BIPC | 11,253 |
+| c | DRT | 2,105,839 |
+| c | EW | 5,367 |
+| c | F | 38,908 |
+| c | IRL | 26,682 |
+| c | LON | 1,015 |
+| c | MUSIC | 164,373 |
+| c | Q | 817 |
+| c | REF | 1,466 |
+| c | RES | 155,567 |
+| c | SCT | 299 |
+| c | SPHOA | 42,641 |
+| c | V | 9,934 |
+
+### Invalid collection codes
+
+| Value | Number of occurrences |
+| ----- | --------------------- |
+| c | BSPA | 1 |
+| c | holibcelt | 1 |
+| c | PRINT | 1 |
+| c | SFX | 1 |
+
+"SFX" should have been replaced by "DRT".
 
 ## All subfields
 
