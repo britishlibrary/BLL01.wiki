@@ -166,7 +166,6 @@ These four attributes were recorded in the filename.
 
 176 different categories were found. The table below lists the categories, and the number of records in each.
 
-> [!NOTE]  
 > It is logically possible for a print-like shelfmark and an external link to appear in the same record - for example in the case of an electronic publication distributed on CD-ROM and online.
 
 The full analysis is available to download [as a spreadsheet](https://github.com/britishlibrary/BLL01/blob/main/Reports/Categories%20of%20record/Analysis%20and%20categorisation%20of%20types%20of%20record.xlsx)
