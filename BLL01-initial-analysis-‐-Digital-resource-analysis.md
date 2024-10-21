@@ -69,7 +69,7 @@ The table below summarises the features _expected_ to be found in records for ma
 
 ## Values found in field 859
 
-The following values were found in field 869. Erroneous values are marked with a red exclamation mark (❗).
+The following values were found in field 859. Erroneous values are marked with a red exclamation mark (❗).
 
 <details>
 
