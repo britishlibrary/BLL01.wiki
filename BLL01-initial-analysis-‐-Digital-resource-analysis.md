@@ -357,4 +357,17 @@ Lists of record IDs for each category can be found in [this folder](https://gith
 
 </details>
 
+Finally, the 176 categories were aggregated into broader categories, as follows:
+
+| Category | Number of records |
+| -------- | ----------------- |
+| Digital + Print holdings + Link | 432 |
+| Digital holdings + Link | 378,791 |
+| Digital holdings + Link - Suppressed | 103 |
+| Print holdings + Link | 448,226 |
+| Print holdings + Link - Suppressed | 326 |
+| Link only | 474,011 |
+| Link only - Suppressed | 84 |
+| Any of the above where the record needs to be checked | 303,860 |
+
 </details>
