@@ -156,6 +156,8 @@ Record categories were then analysed to determine:
 
 The full analysis is available to download [as a spreasheet](https://github.com/britishlibrary/BLL01/blob/main/Reports/Categories%20of%20record/Analysis%20and%20categorisation%20of%20types%20of%20record.xlsx)
 
+Lists of record IDs for each category can be found in [this folder](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Lists%20of%20record%20IDs); larger files may be compressed.
+
 <details>
 
 <summary><b>Table of categories</b> <i>(click to expand)</i></summary>
