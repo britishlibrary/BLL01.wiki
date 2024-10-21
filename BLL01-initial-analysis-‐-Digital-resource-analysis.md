@@ -154,6 +154,8 @@ Record categories were then analysed to determine:
 
 176 different categories were found. The table below lists the categories, and the number of records in each.
 
+The full analysis is available to download [as a spreasheet](https://github.com/britishlibrary/BLL01/blob/main/Reports/Categories%20of%20record/Analysis%20and%20categorisation%20of%20types%20of%20record.xlsx)
+
 <details>
 
 <summary><b>Table of categories</b> <i>(click to expand)</i></summary>
