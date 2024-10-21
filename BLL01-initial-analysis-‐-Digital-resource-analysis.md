@@ -152,360 +152,189 @@ Record categories were then analysed to determine:
 * Whether or not the records are suppressed
 * Whether or not there appear to be errors in the fields and subfields analysed.
 
-176 different categories were found.
+176 different categories were found. The table below lists the categories, and the number of records in each.
 
 <details>
 
-<summary><b>List of categories</b> <i>(click to expand)</i></summary>
-ELD + ORR + XLD ejournal - Digital store + External link (BLDSS + other) - Error
+<summary><b>Table of categories</b> <i>(click to expand)</i></summary>
+
+| Category | Number of records |
+| -------- | ----------------- |
+| ELD + ORR + XLD ejournal - Digital store + External link (BLDSS + other) - Error | 2 |
+| ELD + ORR + XLD ejournal - Digital store + Print + External link (BLDSS + other) - Error | 1 |
+| ELD + XLD ebook - Digital store + External link (other) | 1 |
+| ELD + XLD ejournal - Digital store + External link (BLDSS + OA-J + other) - Error | 2 |
+| ELD + XLD ejournal - Digital store + External link (BLDSS + other) - Error | 72 |
+| ELD + XLD ejournal - Digital store + External link (BLDSS) - Error | 2 |
+| ELD + XLD ejournal - Digital store + Print + External link (BLDSS + other) - Error | 699 |
+| ELD + XLD ejournal - Digital store + Print + External link (BLDSS) | 58 |
+| ELD + XLD ejournal - Digital store + Print + External link (BLDSS) - Error | 27 |
+| ELD + XLD ejournal - External link (BLDSS) - Error | 1 |
+| ELD ebook - Digital store | 49 |
+| ELD ebook - Digital store - Error | 675,869 |
+| ELD ebook - Digital store - Suppressed | 686 |
+| ELD ebook - Digital store - Suppressed - Error | 152 |
+| ELD ebook - Digital store + External link | 8,622 |
+| ELD ebook - Digital store + External link - Error | 25,139 |
+| ELD ebook - Digital store + External link - Suppressed | 59 |
+| ELD ebook - Digital store + External link - Suppressed - Error | 1,177 |
+| ELD ebook - Digital store + Print | 11 |
+| ELD ebook - Digital store + Print + External link (BLDSS) | 2 |
+| ELD ebook - Digital store + Print + External link (BLDSS) - Error | 1 |
+| ELD ebook - Digital store + Print + External link (other) - Error | 1 |
+| ELD ejournal - Digital store | 449 |
+| ELD ejournal - Digital store - Error | 1 |
+| ELD ejournal - Digital store - Suppressed | 81 |
+| ELD ejournal - Digital store - Suppressed - Error | 3 |
+| ELD ejournal - Digital store + External link (BLDSS + OA-J + other) - Error | 142 |
+| ELD ejournal - Digital store + External link (BLDSS + OA-J) | 328 |
+| ELD ejournal - Digital store + External link (BLDSS + OA-J) - Error | 5 |
+| ELD ejournal - Digital store + External link (BLDSS + other) - Error | 3,804 |
+| ELD ejournal - Digital store + External link (BLDSS + other) - Suppressed | 9 |
+| ELD ejournal - Digital store + External link (BLDSS) | 274 |
+| ELD ejournal - Digital store + External link (OA-C) | 1 |
+| ELD ejournal - Digital store + External link (OA-J + other) - Error | 69 |
+| ELD ejournal - Digital store + External link (OA-J) | 118 |
+| ELD ejournal - Digital store + External link (OA-J) - Error | 223 |
+| ELD ejournal - Digital store + External link (OA-M) | 4 |
+| ELD ejournal - Digital store + External link (other) - Error | 14,214 |
+| ELD ejournal - Digital store + External link (other) - Suppressed - Error | 87 |
+| ELD ejournal - Digital store + Print | 9 |
+| ELD ejournal - Digital store + Print + External link (BLDSS + OA-J + other) - Error | 4 |
+| ELD ejournal - Digital store + Print + External link (BLDSS + OA-J) | 8 |
+| ELD ejournal - Digital store + Print + External link (BLDSS + other) - Error | 4,565 |
+| ELD ejournal - Digital store + Print + External link (BLDSS) | 359 |
+| ELD ejournal - Digital store + Print + External link (BLDSS) - Error | 2 |
+| ELD ejournal - Digital store + Print + External link (OA-J + other) - Error | 2 |
+| ELD ejournal - Digital store + Print + External link (other) - Error | 100 |
+| ELD ejournal - External link (BLDSS + OA-J) | 1 |
+| ELD ejournal - External link (BLDSS + other) - Error | 14 |
+| ELD ejournal - External link (BLDSS) | 2 |
+| ELD ejournal - External link (OA-J + other) - Error | 1 |
+| ELD ejournal - External link (OA-J) | 10 |
+| ELD ejournal - External link (other) - Error | 485 |
+| ELD ejournal - External link (other) - Suppressed - Error | 64 |
+| ELD ejournal - Print | 1 |
+| ELD ejournal - Print - Suppressed | 1 |
+| ELD ejournal - Print + External link (BLDSS + other) - Error | 2 |
+| ELD ejournal - Print + External link (BLDSS) | 5 |
+| ELD emap - Digital store - Suppressed | 44 |
+| ELD escore - Digital store | 56,517 |
+| ELD escore - External link (other) - Error | 2 |
+| NO RESOURCE | 2,512,151 |
+| NO RESOURCE - Suppressed | 242,244 |
+| NO RESOURCE - Suppressed - Error | 4 |
+| ORR - External link | 15,940 |
+| ORR - External link - Error | 250 |
+| ORR - Print + External link | 1 |
+| ORR - Unspecified + External link (other) - Error | 1 |
+| ORR + XLD ejournal - Print + External link (BLDSS) | 1 |
+| Print | 13,508,001 |
+| Print - Error | 578,333 |
+| Print - Suppressed | 135,947 |
+| Print - Suppressed - Error | 7,288 |
+| Print + External link (BLDSS + OA-J) | 2 |
+| Print + External link (BLDSS + other) - Error | 3,408 |
+| Print + External link (BLDSS) | 178,882 |
+| Print + External link (BLDSS) - Error | 46,607 |
+| Print + External link (BLDSS) - Suppressed | 15 |
+| Print + External link (BLDSS) - Suppressed - Error | 24 |
+| Print + External link (other) | 18 |
+| Print + External link (other) - Error | 521,925 |
+| Print + External link (other) - Suppressed - Error | 521 |
+| Unspecified - Digital store | 286 |
+| Unspecified - Digital store - Error | 4 |
+| Unspecified - Digital store - Suppressed - Error | 364 |
+| Unspecified - Digital store + External link (BLDSS) - Error | 13 |
+| Unspecified - Digital store + External link (other) - Error | 8 |
+| Unspecified - Digital store + External link (other) - Suppressed - Error | 785 |
+| Unspecified - Digital store + Print | 37 |
+| Unspecified - Digital store + Print - Suppressed | 12 |
+| Unspecified - Digital store + Print + External link (BLDSS) - Error | 2,849 |
+| Unspecified - Digital store + Print + External link (other) - Error | 1 |
+| Unspecified - External link (BLDSS + OA-J + other) - Error | 3 |
+| Unspecified - External link (BLDSS + OA-J) | 19 |
+| Unspecified - External link (BLDSS + OA-J) - Error | 4 |
+| Unspecified - External link (BLDSS + other) - Error | 464 |
+| Unspecified - External link (BLDSS) | 14,600 |
+| Unspecified - External link (BLDSS) - Suppressed | 33 |
+| Unspecified - External link (OA-C) | 4 |
+| Unspecified - External link (OA-J + other) - Error | 278 |
+| Unspecified - External link (OA-J) | 133 |
+| Unspecified - External link (OA-J) - Error | 1 |
+| Unspecified - External link (OA-J) - Suppressed | 1 |
+| Unspecified - External link (OA-M + other) - Error | 1 |
+| Unspecified - External link (OA-M) | 56 |
+| Unspecified - External link (OA-M) - Error | 1 |
+| Unspecified - External link (other) - Error | 16,996 |
+| Unspecified - External link (other) - Error - Suppressed | 44,225 |
+| Unspecified - Unspecified + External link (other) - Error | 2,707 |
+| Unspecified - Unspecified + External link (other) - Suppressed - Error | 109 |
+| VDEP - Suppressed  - Error | 1,116 |
+| XLD Datasets - External link | 654 |
+| XLD Datasets - External link - Error | 63 |
+| XLD Datasets - External link - Suppressed | 84 |
+| XLD Datasets - External link - Suppressed - Error | 3 |
+| XLD datasets - Print + External link - Error | 1 |
+| XLD DCW - Digital store | 4,918 |
+| XLD DCW - Digital store - Error | 327 |
+| XLD DCW - Digital store - Suppressed | 5 |
+| XLD DCW - Digital store + Print | 1 |
+| XLD DCW + Google books - Digital store + External link | 42 |
+| XLD DCW + Google books - Digital store + External link - Error | 11 |
+| XLD ebook - External link (other) | 28 |
+| XLD ejournal - Digital store + Print + External link (BLDSS) - Error | 1 |
+| XLD ejournal - External link (BLDSS + other) - Error | 5 |
+| XLD ejournal - External link (BLDSS) | 41 |
+| XLD ejournal - External link (BLDSS) - Error | 1 |
+| XLD ejournal - Print + External link (BLDSS + other) - Error | 499 |
+| XLD ejournal - Print + External link (BLDSS) | 117 |
+| XLD ejournal - Print + External link (BLDSS) - Error | 45 |
+| XLD ejournal - Print + External link (other) - Error | 4 |
+| XLD emap (georeferencer) - External link | 48,072 |
+| XLD emap (georeferencer) - External link - Error | 3,113 |
+| XLD Ethos - Print | 366,822 |
+| XLD Ethos - Print - Error | 5 |
+| XLD Ethos - Print - Suppressed | 141 |
+| XLD Ethos - Print - Suppressed - Error | 180 |
+| XLD Ethos - Print + External link | 269,187 |
+| XLD Ethos - Print + External link - Error | 6 |
+| XLD Ethos - Print + External link - Suppressed | 311 |
+| XLD EU Bookshop - External link | 87,664 |
+| XLD EU Bookshop - External link - Error | 9 |
+| XLD EU Bookshop - Print + External link | 7 |
+| XLD Google books - Digital store + External link | 369,048 |
+| XLD Google books - Digital store + External link - Error | 166,095 |
+| XLD Google books - Digital store + External link - Suppressed | 35 |
+| XLD Google books - Digital store + External link - Suppressed - Error | 2 |
+| XLD Google books - Digital store + Print - Error | 2 |
+| XLD Google books - Digital store + Print + External link | 5 |
+| XLD Google books - Digital store + Print + External link - Error | 1 |
+| XLD Google books + MSD - Digital store + External link | 353 |
+| XLD Google books + MSD - Digital store + External link - Error | 16 |
+| XLD Marcive - External link | 294,301 |
+| XLD Marcive - External link - Error | 6 |
+| XLD Marcive - Print + External link | 6 |
+| XLD Marcive - Unspecified + External link - Error | 1 |
+| XLD MSD - Digital store | 48,810 |
+| XLD MSD - Digital store - Error | 274 |
+| XLD MSD - Digital store - Suppressed | 3,212 |
+| XLD MSD - Digital store - Suppressed - Error | 1 |
+| XLD MSD - Digital store + External link - Error | 2 |
+| XLD MSD - Digital store + Print | 1 |
+| XLD MSD + WW1 - Digital store | 26 |
+| XLD other - External link (BLDSS) | 1 |
+| XLD other - External link (other) | 27,087 |
+| XLD other - External link (other) - Error | 12 |
+| XLD Playbills - Digital store | 201 |
+| XLD Playbills - Digital store - Error | 1 |
+| XLD Web archive - Digital store + External link - Error | 1 |
+| XLD Web archive - External link | 238 |
+| XLD Web archive - External link - Error | 1 |
+| XLD Web archive - Print + External link (other) - Suppressed - Error | 25 |
+| XLD Web archive - Unspecified + External link (other) - Suppressed - Error | 3 |
+| XLD WW1 - Digital store | 901 |
+| XLD WW1 - Digital store - Error | 7 |
+| XLD WW1 - Digital store - Suppressed | 11 |
 
-ELD + ORR + XLD ejournal - Digital store + Print + External link (BLDSS + other) - Error
-
-ELD + XLD ebook - Digital store + External link (other)
-
-ELD + XLD ejournal - Digital store + External link (BLDSS + OA-J + other) - Error
-
-ELD + XLD ejournal - Digital store + External link (BLDSS + other) - Error
-
-ELD + XLD ejournal - Digital store + External link (BLDSS) - Error
-
-ELD + XLD ejournal - Digital store + Print + External link (BLDSS + other) - Error
-
-ELD + XLD ejournal - Digital store + Print + External link (BLDSS)
-
-ELD + XLD ejournal - Digital store + Print + External link (BLDSS) - Error
-
-ELD + XLD ejournal - External link (BLDSS) - Error
-
-ELD ebook - Digital store
-
-ELD ebook - Digital store - Error
-
-ELD ebook - Digital store - Suppressed
-
-ELD ebook - Digital store - Suppressed - Error
-
-ELD ebook - Digital store + External link
-
-ELD ebook - Digital store + External link - Error
-
-ELD ebook - Digital store + External link - Suppressed
-
-ELD ebook - Digital store + External link - Suppressed - Error
-
-ELD ebook - Digital store + Print
-
-ELD ebook - Digital store + Print + External link (BLDSS)
-
-ELD ebook - Digital store + Print + External link (BLDSS) - Error
-
-ELD ebook - Digital store + Print + External link (other) - Error
-
-ELD ejournal - Digital store
-
-ELD ejournal - Digital store - Error
-
-ELD ejournal - Digital store - Suppressed
-
-ELD ejournal - Digital store - Suppressed - Error
-
-ELD ejournal - Digital store + External link (BLDSS + OA-J + other) - Error
-
-ELD ejournal - Digital store + External link (BLDSS + OA-J)
-
-ELD ejournal - Digital store + External link (BLDSS + OA-J) - Error
-
-ELD ejournal - Digital store + External link (BLDSS + other) - Error
-
-ELD ejournal - Digital store + External link (BLDSS + other) - Suppressed
-
-ELD ejournal - Digital store + External link (BLDSS)
-
-ELD ejournal - Digital store + External link (OA-C)
-
-ELD ejournal - Digital store + External link (OA-J + other) - Error
-
-ELD ejournal - Digital store + External link (OA-J)
-
-ELD ejournal - Digital store + External link (OA-J) - Error
-
-ELD ejournal - Digital store + External link (OA-M)
-
-ELD ejournal - Digital store + External link (other) - Error
-
-ELD ejournal - Digital store + External link (other) - Suppressed - Error
-
-ELD ejournal - Digital store + Print
-
-ELD ejournal - Digital store + Print + External link (BLDSS + OA-J + other) - Error
-
-ELD ejournal - Digital store + Print + External link (BLDSS + OA-J)
-
-ELD ejournal - Digital store + Print + External link (BLDSS + other) - Error
-
-ELD ejournal - Digital store + Print + External link (BLDSS)
-
-ELD ejournal - Digital store + Print + External link (BLDSS) - Error
-
-ELD ejournal - Digital store + Print + External link (OA-J + other) - Error
-
-ELD ejournal - Digital store + Print + External link (other) - Error
-
-ELD ejournal - External link (BLDSS + OA-J)
-
-ELD ejournal - External link (BLDSS + other) - Error
-
-ELD ejournal - External link (BLDSS)
-
-ELD ejournal - External link (OA-J + other) - Error
-
-ELD ejournal - External link (OA-J)
-
-ELD ejournal - External link (other) - Error
-
-ELD ejournal - External link (other) - Suppressed - Error
-
-ELD ejournal - Print
-
-ELD ejournal - Print - Suppressed
-
-ELD ejournal - Print + External link (BLDSS + other) - Error
-
-ELD ejournal - Print + External link (BLDSS)
-
-ELD emap - Digital store - Suppressed
-
-ELD escore - Digital store
-
-ELD escore - External link (other) - Error
-
-NO RESOURCE
-
-NO RESOURCE - Suppressed
-
-NO RESOURCE - Suppressed - Error
-
-ORR - External link
-
-ORR - External link - Error
-
-ORR - Print + External link
-
-ORR - Unspecified + External link (other) - Error
-
-ORR + XLD ejournal - Print + External link (BLDSS)
-
-Print
-
-Print - Error
-
-Print - Suppressed
-
-Print - Suppressed - Error
-
-Print + External link (BLDSS + OA-J)
-
-Print + External link (BLDSS + other) - Error
-
-Print + External link (BLDSS)
-
-Print + External link (BLDSS) - Error
-
-Print + External link (BLDSS) - Suppressed
-
-Print + External link (BLDSS) - Suppressed - Error
-
-Print + External link (other)
-
-Print + External link (other) - Error
-
-Print + External link (other) - Suppressed - Error
-
-Unspecified - Digital store
-
-Unspecified - Digital store - Error
-
-Unspecified - Digital store - Suppressed - Error
-
-Unspecified - Digital store + External link (BLDSS) - Error
-
-Unspecified - Digital store + External link (other) - Error
-
-Unspecified - Digital store + External link (other) - Suppressed - Error
-
-Unspecified - Digital store + Print
-
-Unspecified - Digital store + Print - Suppressed
-
-Unspecified - Digital store + Print + External link (BLDSS) - Error
-
-Unspecified - Digital store + Print + External link (other) - Error
-
-Unspecified - External link (BLDSS + OA-J + other) - Error
-
-Unspecified - External link (BLDSS + OA-J)
-
-Unspecified - External link (BLDSS + OA-J) - Error
-
-Unspecified - External link (BLDSS + other) - Error
-
-Unspecified - External link (BLDSS)
-
-Unspecified - External link (BLDSS) - Suppressed
-
-Unspecified - External link (OA-C)
-
-Unspecified - External link (OA-J + other) - Error
-
-Unspecified - External link (OA-J)
-
-Unspecified - External link (OA-J) - Error
-
-Unspecified - External link (OA-J) - Suppressed
-
-Unspecified - External link (OA-M + other) - Error
-
-Unspecified - External link (OA-M)
-
-Unspecified - External link (OA-M) - Error
-
-Unspecified - External link (other) - Error
-
-Unspecified - External link (other) - Error - Suppressed
-
-Unspecified - Unspecified + External link (other) - Error
-
-Unspecified - Unspecified + External link (other) - Suppressed - Error
-
-VDEP - Suppressed  - Error
-
-XLD Datasets - External link
-
-XLD Datasets - External link - Error
-
-XLD Datasets - External link - Suppressed
-
-XLD Datasets - External link - Suppressed - Error
-
-XLD datasets - Print + External link - Error
-
-XLD DCW - Digital store
-
-XLD DCW - Digital store - Error
-
-XLD DCW - Digital store - Suppressed
-
-XLD DCW - Digital store + Print
-
-XLD DCW + Google books - Digital store + External link
-
-XLD DCW + Google books - Digital store + External link - Error
-
-XLD ebook - External link (other)
-
-XLD ejournal - Digital store + Print + External link (BLDSS) - Error
-
-XLD ejournal - External link (BLDSS + other) - Error
-
-XLD ejournal - External link (BLDSS)
-
-XLD ejournal - External link (BLDSS) - Error
-
-XLD ejournal - Print + External link (BLDSS + other) - Error
-
-XLD ejournal - Print + External link (BLDSS)
-
-XLD ejournal - Print + External link (BLDSS) - Error
-
-XLD ejournal - Print + External link (other) - Error
-
-XLD emap (georeferencer) - External link
-
-XLD emap (georeferencer) - External link - Error
-
-XLD Ethos - Print
-
-XLD Ethos - Print - Error
-
-XLD Ethos - Print - Suppressed
-
-XLD Ethos - Print - Suppressed - Error
-
-XLD Ethos - Print + External link
-
-XLD Ethos - Print + External link - Error
-
-XLD Ethos - Print + External link - Suppressed
-
-XLD EU Bookshop - External link
-
-XLD EU Bookshop - External link - Error
-
-XLD EU Bookshop - Print + External link
-
-XLD Google books - Digital store + External link
-
-XLD Google books - Digital store + External link - Error
-
-XLD Google books - Digital store + External link - Suppressed
-
-XLD Google books - Digital store + External link - Suppressed - Error
-
-XLD Google books - Digital store + Print - Error
-
-XLD Google books - Digital store + Print + External link
-
-XLD Google books - Digital store + Print + External link - Error
-
-XLD Google books + MSD - Digital store + External link
-
-XLD Google books + MSD - Digital store + External link - Error
-
-XLD Marcive - External link
-
-XLD Marcive - External link - Error
-
-XLD Marcive - Print + External link
-
-XLD Marcive - Unspecified + External link - Error
-
-XLD MSD - Digital store
-
-XLD MSD - Digital store - Error
-
-XLD MSD - Digital store - Suppressed
-
-XLD MSD - Digital store - Suppressed - Error
-
-XLD MSD - Digital store + External link - Error
-
-XLD MSD - Digital store + Print
-
-XLD MSD + WW1 - Digital store
-
-XLD other - External link (BLDSS)
-
-XLD other - External link (other)
-
-XLD other - External link (other) - Error
-
-XLD Playbills - Digital store
-
-XLD Playbills - Digital store - Error
-
-XLD Web archive - Digital store + External link - Error
-
-XLD Web archive - External link
-
-XLD Web archive - External link - Error
-
-XLD Web archive - Print + External link (other) - Suppressed - Error
-
-XLD Web archive - Unspecified + External link (other) - Suppressed - Error
-
-XLD WW1 - Digital store
-
-XLD WW1 - Digital store - Error
-
-XLD WW1 - Digital store - Suppressed
 </details>
