@@ -368,6 +368,6 @@ Finally, the 176 categories were aggregated into broader categories, as follows:
 | Print holdings + Link - Suppressed | 326 |
 | Link only | 474,011 |
 | Link only - Suppressed | 84 |
-| Any of the above where the record needs to be checked | 303,860 |
+| Any of the above where the record needs to be checked | 303,862 |
 
 </details>
