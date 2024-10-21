@@ -370,4 +370,7 @@ Finally, the 176 categories were aggregated into broader categories, as follows:
 | Link only - Suppressed | 84 |
 | Any of the above where the record needs to be checked | 303,862 |
 
+
+Lists of record IDs for each category can be found in [this folder](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Lists%20of%20record%20IDs/IDs%20for%20records%20with%20links).
+
 </details>
