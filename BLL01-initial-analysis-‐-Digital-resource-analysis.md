@@ -5,11 +5,15 @@
 
 ## Overview
 
+<details>
+
+<summary><i>(click to expand)</i></summary>
+
 The aim of this exercise is to identify which records describe material which is _linked to_ (as opposed to stored on site).
 
 ### Criteria
 
-A record should have:
+A record which describes _linked to_ material should have:
 * [856](https://www.loc.gov/marc/bibliographic/bd856.html) field - containing the external link
   * 1st indicator: # or 4
   * 2nd indicator: #, 0 or 8
@@ -31,6 +35,8 @@ A record should have:
 
 #### E-journals
 E-journals appear to be treated differently. The DRT field is not present, and the 856 field lacks subfield $y. Instead, subfield $x usually contains BLDSS.
+
+</details>
 
 ## Summary of criteria
 
@@ -120,6 +126,10 @@ The following values were found in field 859. Erroneous values are marked with a
 
 ## Analysis
 
+<details>
+
+<summary><i>(click to expand)</i></summary>
+
 Records in BLL01 were categorised according to:
 * Field 852
   * Presence or absence of field
@@ -150,13 +160,18 @@ Record categories were then analysed to determine:
 * Type of resource (e.g. "XLD Google books" or "Print" )
 * Type of attached holding (Print, Digital store, External link or Unspecified; this last label was applied when field 852 was present but lacked subfield $j, making it impossible to distinguish between physical and digital resources)
 * Whether or not the records are suppressed
-* Whether or not there appear to be errors in the fields and subfields analysed.
+* Whether or not there appear to be errors in the fields and subfields analysed
+
+These four attributes were recorded in the filename.
 
 176 different categories were found. The table below lists the categories, and the number of records in each.
 
-The full analysis is available to download [as a spreasheet](https://github.com/britishlibrary/BLL01/blob/main/Reports/Categories%20of%20record/Analysis%20and%20categorisation%20of%20types%20of%20record.xlsx)
+> [!NOTE]  
+> It is logically possible for a print-like shelfmark and an external link to appear in the same record - for example in the case of an electronic publication distributed on CD-ROM and online.
 
-Lists of record IDs for each category can be found in [this folder](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Lists%20of%20record%20IDs); larger files may be compressed.
+The full analysis is available to download [as a spreadsheet](https://github.com/britishlibrary/BLL01/blob/main/Reports/Categories%20of%20record/Analysis%20and%20categorisation%20of%20types%20of%20record.xlsx)
+
+Lists of record IDs for each category can be found in [this folder](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Lists%20of%20record%20IDs).
 
 <details>
 
@@ -340,5 +355,7 @@ Lists of record IDs for each category can be found in [this folder](https://gith
 | XLD WW1 - Digital store | 901 |
 | XLD WW1 - Digital store - Error | 7 |
 | XLD WW1 - Digital store - Suppressed | 11 |
+
+</details>
 
 </details>
