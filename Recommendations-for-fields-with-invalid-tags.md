@@ -37,7 +37,7 @@
 | 248 | 1 | Whole record needs attention; see [https://trepo.tuni.fi/handle/10024/67823](https://trepo.tuni.fi/handle/10024/67823) | |
 | 249 | 3 | Probably move to 246, but consider each individually | | 
 | 266 | 1 | Move to 246 | | 
-| 269 | 357 | Delete ? | All fields have the form ```=269  \\$aX$d20140125```<br/>May be similar to FIN? | 
+| 269 | 357 | Move to EXP | All fields have the form ```=269  \\$aX$d20140125```<br/>Appears to be EXP field | 
 | 288 | 1 | Move to 880 | | 
 | 294 | 1 | Move to 264 | Remove equivalent 264 without $3 | 
 | 299 | 24 | Delete ? | All fields have the form ```=299  \\$aLA``` or  ```=299  \\$aPP``` |
