@@ -110,7 +110,7 @@
 | 712 | 2 | Move to 710 ? | |
 | 713 | 1 | Delete | Duplicates 710 |
 | 724 | 1 | Move to 246 | Check punctuation between subfields |
-| 741 | 43 | Move to 740 | Check indicators |
+| 741 | 43 | Move to 246 or 740 | Check indicators |
 | 742 | 3 | Move to 246 | |
 | 743 | 10 | Move to 740 | 246 may be appropriate in some cases |
 | 745 | 7 | Move to 740 | |
