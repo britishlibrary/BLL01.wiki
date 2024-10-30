@@ -116,7 +116,7 @@
 | 745 | 7 | Move to 740 | |
 | 749 | 1 | Move to 246 | |
 | 750 | 1 | Move to 650 | |
-| 761 | 1751 | Move to 490 | Series titles in Hungarian |
+| 761 | 1751 | Delete | Series titles in Hungarian, sometimes with variant spellings; seem to be already represented in 490 |
 | 782 | 1 | Move to 780 | |
 | 797 | 1 | Delete ? | Contains title of project. Relationship between resource and project unclear. |
 | 820 | 2 | Delete | Series title present in 490 |
