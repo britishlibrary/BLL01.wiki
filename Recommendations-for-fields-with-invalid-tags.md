@@ -116,7 +116,7 @@
 | 745 | 7 | Move to 740 | |
 | 749 | 1 | Move to 246 | |
 | 750 | 1 | Move to 650 | |
-| 761 | 1751 | Delete | Subject headings in Hungarian. May be possible to translate? |
+| 761 | 1751 | Move to 490 | Series titles in Hungarian |
 | 782 | 1 | Move to 780 | |
 | 797 | 1 | Delete ? | Contains title of project. Relationship between resource and project unclear. |
 | 820 | 2 | Delete | Series title present in 490 |
