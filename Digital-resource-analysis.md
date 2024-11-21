@@ -38,6 +38,58 @@ E-journals appear to be treated differently. The DRT field is not present, and t
 
 </details>
 
+## 856 in holdings records
+
+<details>
+
+<summary><i>(click to expand)</i></summary>
+
+There are 581 instances of field 856 in 574 records in BLL60. Records can be downloaded from [Reports/Records for linked-to material/Links in holdings records](https://github.com/britishlibrary/BLL01/tree/main/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records).
+
+The records fall into 7 categories:
+
+### 1. [ASME e-journals](https://github.com/britishlibrary/BLL01/blob/ca2f88cb9f541b23b3de99696b9e787e5c45edd1/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records/Categories/ASME.mrk)
+ - 33 instances
+ - 856 has subfields $u and $y
+ - 856 generally of the form ```=856  40$uhttp://<journaltitle>.asmedigitalcollection.asme.org/journal.aspx?journalid=<xxxx>$yASME e-journal```
+ - ```=596  \\$aASME e-journal```
+ - No 852
+### 2. [De Gruyter e-book](https://github.com/britishlibrary/BLL01/blob/ca2f88cb9f541b23b3de99696b9e787e5c45edd1/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records/Categories/De%20Gruyter.mrk)
+ - 46 instances
+ - 856 has subfields $u and $y
+ - 856 generally  of the form ```=856  40$uhttp://dx.doi.org/10.1515/<ISBN>$yDe Gruyter ebook```
+ - One record has ```=852  \\$aBritish Library$bSTI```, which should presumably be deleted 
+### 3. East View e-books(https://github.com/britishlibrary/BLL01/blob/ca2f88cb9f541b23b3de99696b9e787e5c45edd1/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records/Categories/ASME.mrk)
+ - 169 instances
+ - 856 has subfields $u and $y
+ - 856 generally of the form ```=856  40$uhttp://dlib.eastview.com/browse/book/<xxxxx>$yEast View E-book```
+ - No 852
+### 4. [Springer e-books](https://github.com/britishlibrary/BLL01/blob/ca2f88cb9f541b23b3de99696b9e787e5c45edd1/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records/Categories/Springer.mrk)
+ - 295 instances
+ - 856 has subfield $u only
+ - 856 generally of the form ```=856  40$uhttp://www.springer.com/gb/```
+ - 2 records have ```=596  \\$aSpringer eBooks (2005-2015)``` and no 852; the 856s in these records have a different form
+ - All other records have ```=852  \\$aBritish Library$bDSC```
+### 5. [Crace maps](https://github.com/britishlibrary/BLL01/blob/ca2f88cb9f541b23b3de99696b9e787e5c45edd1/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records/Categories/Crace.mrk)
+ - 15 instances
+ - 856 has subfields $3, $u and $y
+ - 856 generally of the form ```=856  41$3Copy at Maps Crace Port. <xxxx>$uhttp://www.bl.uk/onlinegallery/onlineex/crace/a/<xxxx>.html$yDigitised map```
+ - 856 should be moved to BLL01
+ - 852 with MAPS shelfmark present
+### 6. [IP Open Access](https://github.com/britishlibrary/BLL01/blob/ca2f88cb9f541b23b3de99696b9e787e5c45edd1/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records/Categories/IP%20Open%20Access.mrk)
+ - 10 instances
+ - 856 has subfield $u only
+ - All records have ```=852  71$aBritish Library$bSTI$cBIPC$hIP Open Access```
+### 7. [Other](https://github.com/britishlibrary/BLL01/blob/ca2f88cb9f541b23b3de99696b9e787e5c45edd1/Reports/Records%20for%20linked-to%20material/Links%20in%20holdings%20records/Categories/Other.mrk)
+ - 6 instances, 3 of which are errors (field tag incorrect)
+ - Other 856s are:
+   - 018127024: ```=856  40$uhttp://bibpurl.oclc.org/web/82910$uhttp://www.cdmy.org/?page_id=16``` <br/>```=856  40$uhttp://cmy.revues.org```
+   - 018127118: ```=856  40$uhttp://www.jadaliyya.com/```
+   - 018127194: ```=856  40$uhttp://dlib.nyu.edu/aco```
+
+
+</details>
+
 ## Summary of criteria
 
 The table below summarises the features _expected_ to be found in records for materials of different types.
