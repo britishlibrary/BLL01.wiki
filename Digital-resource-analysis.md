@@ -67,6 +67,20 @@ The records fall into 7 categories:
 
 </details>
 
+## SFX records
+
+<details>
+
+<summary><i>(click to expand)</i></summary>
+
+SFX e-resources enable the BL to provide access to content that the Library does not ingest.
+
+| Number of records | 859 | 959 |
+| --- | --- | --- |
+| 361 | ```=859  \\$aXLD$bejournal$cSFX``` AND ```=859  \\$aELD$bejournal``` | |
+
+</details>
+
 ## Summary of criteria
 
 The table below summarises the features _expected_ to be found in records for materials of different types.
