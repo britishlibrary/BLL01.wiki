@@ -1,17 +1,17 @@
 # Recommendations for fields with invalid tags
 
-| Field | Number of records | Recommendation | Notes |
-| ----- | ----------------- | -------------- | ----- |
-| 012 | 137 | Delete | |
-| 021 | 14 | 015568309 - Move ISBN 9786005100396 to 020 ;<br/>others - Delete | | 
-| 029 | 1582 | Delete | Local control numbers for other institutions? |
-| 049 | 1714 | ❓  | Some fields contain VDC barcodes |
-| 092 | 124 | Move DDC to 082 ;<br/>Delete | |
-| 095 | 1 | Delete | |
-| 096 | 29 | Delete | |
-| 097 | 20 | Delete | |
+| Field | Number of records | Recommendation | Notes | Action notes |
+| ----- | ----------------- | -------------- | ----- | ------------ |
+| 012 | 137 | Delete | | List sent to Jo Harris 2024-12-05 |
+| 021 | 14 | 015568309 - Move ISBN 9786005100396 to 020 ;<br/>others - Delete | | List sent to Jo Harris 2024-12-05 | 
+| 029 | 1582 | Delete | Local control numbers for other institutions? | List sent to Jo Harris 2024-12-05 | 
+| 049 | 1714 | Delete ❓ | Some fields contain VDC barcodes |
+| 092 | 124 | Delete | | List sent to Jo Harris 2024-12-05 | 
+| 095 | 1 | Delete | | List sent to Jo Harris 2024-12-05 | 
+| 096 | 29 | Delete | | List sent to Jo Harris 2024-12-05 | 
+| 097 | 20 | Delete | | List sent to Jo Harris 2024-12-05 | 
 | 098 | 12 | Check shelfmarks/holdings | Contains Maps shelfmark. Check that this is represented in holdings |
-| 099 | 2 | Delete | |
+| 099 | 2 | Delete | | List sent to Jo Harris 2024-12-05 | 
 | 101 | 1 | Delete | Duplicate of 001 |
 | 102 | 1 | Move to 110 | |
 | 112 | 5 | 001103398, 019396805 - Delete ;<br/>001805217, 002255776 003057840 - Move to 110 | 001103398, 019396805 duplicate 111 fields already in record |
