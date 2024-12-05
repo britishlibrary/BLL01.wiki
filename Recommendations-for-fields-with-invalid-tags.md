@@ -133,34 +133,34 @@
 | 901 | 2 | Move to 957; move to holdings record | |
 | 902 | 1 | ❓  | =902  \\$aDate before which claim should not be made: 20160222 |
 | 904 | 2 | 013114849 - Move to 042 ;<br/>017551606 - Delete (duplicates 504) | |
-| 906 | 475 | Delete | Appears to be Library of Congress local field. | List sent to Jo Harris 2024-12-05 |
+| 906 | 475 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
 | 908 | 1 | Move to 985 | |
 | 910 | 51 | Mostly delete; check whether some can be converted to 710 | Mostly Hungarian |
-| 919 | 5 | Delete | | List sent to Jo Harris 2024-12-05 |
-| 920 | 3 | Delete | | List sent to Jo Harris 2024-12-05 |
-| 922 | 24 | Delete | | List sent to Jo Harris 2024-12-05 |
-| 923 | 275 | Delete | Appears to be Library of Congress local field. | List sent to Jo Harris 2024-12-05 |
-| 925 | 421 | Delete | Appears to be Library of Congress local field. | List sent to Jo Harris 2024-12-05 |
+| 919 | 5 | Delete | | WR 2412-0208 |
+| 920 | 3 | Delete | | WR 2412-0208 |
+| 922 | 24 | Delete | | WR 2412-0208 |
+| 923 | 275 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
+| 925 | 421 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
 | 930 | 2 | Move to 740 | |
-| 931 | 1 | Delete | Duplicates 580 | List sent to Jo Harris 2024-12-05 |
-| 935 | 1 | Delete | | List sent to Jo Harris 2024-12-05 |
+| 931 | 1 | Delete | Duplicates 580 | WR 2412-0208 |
+| 935 | 1 | Delete | | WR 2412-0208 |
 | 936 | 142 | ❓ | |
 | 938 | 963 | ❓ | Aquisitions data ? |
 | 940 | 1 | Move to 985 | |
-| 948 | 4252 | Delete | OCLC local field ? ```=948  \\$hNO HOLDINGS IN BLX - 1 OTHER HOLDINGS``` | List sent to Jo Harris 2024-12-05 |
+| 948 | 4252 | Delete | OCLC local field ? ```=948  \\$hNO HOLDINGS IN BLX - 1 OTHER HOLDINGS``` | WR 2412-0208 |
 | 949 | 1 | Move to 959 | |
-| 951 | 1 | Delete | Duplicates 651 | List sent to Jo Harris 2024-12-05 |
+| 951 | 1 | Delete | Duplicates 651 | WR 2412-0208 |
 | 952 | 1 | Move to 852 | Check that this is in holdings record |
-| 953 | 3 | Delete | | List sent to Jo Harris 2024-12-05 |
+| 953 | 3 | Delete | | WR 2412-0208 |
 | 956 | 8 | 019125159 - Move to 957 ;<br/>013443829, 017673558 - Delete (duplicates 957) ;<br/>013362710, 013367846 - Delete (table of contents link) ;<br/>others - Move to 985 | |
 | 965 | 1 | Move to 985 | |
-| 981 | 3 | Delete | | List sent to Jo Harris 2024-12-05 |
-| 984 | 3 | Delete | | List sent to Jo Harris 2024-12-05 |
+| 981 | 3 | Delete | | WR 2412-0208 |
+| 984 | 3 | Delete | | WR 2412-0208 |
 | 986 | 7 | 020446566 - Delete ;<br/>others - Move to 985 | |
-| 987 | 28 | Delete | | List sent to Jo Harris 2024-12-05 |
-| 991 | 45 | Delete | Appears to be Library of Congress local field. | List sent to Jo Harris 2024-12-05 |
-| 993 | 1 | Delete | | List sent to Jo Harris 2024-12-05 |
-| 994 | 4521 | Delete | OCLC local field ? ```=994  \\$aZ0$bBLX```| List sent to Jo Harris 2024-12-05 |
+| 987 | 28 | Delete | | WR 2412-0208 |
+| 991 | 45 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
+| 993 | 1 | Delete | | WR 2412-0208 |
+| 994 | 4521 | Delete | OCLC local field ? ```=994  \\$aZ0$bBLX```| WR 2412-0208 |
 | 995 | 1 | Move to 985 | |
 | 998 | 2 | Move to 985 | |
 | 999 | 353 | 013946101, 013947106, 013947251, 013948189 - Move to LEO ;<br/>others - Delete | Mostly Hungarian |
