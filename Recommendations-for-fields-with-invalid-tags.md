@@ -209,7 +209,7 @@
 | O40 | 1 | Delete | Possibly corrupt 040 ; 040 field itself also appears to be corrupt |
 | OSS | 1 | Delete | |
 | P40 | 1 | Move to 040 | |
-| PFI | 1 | Corrupt FIN field ; valid FIN field also present | |
+| PFI | 1 | Delete | Corrupt FIN field ; valid FIN field also present | 
 | PST | 82 | ❓ | Seems to be a variation on 852 e.g. ```=PST  4\$6Available$3Book$aBritish Library$bHMNTS$j20030.h.36.$n4$0Z30$4Humanities$1000084537000010$oBOOK$d01$fN$rBLL60-000089362``` <br/> ```=PST  4\$3Book$bHMNTS$eOR$4Humanities$oBOOK$d01$fN``` |
 | SAT | 1 | Move to STA | |
 | SBL | 5 | ❓ | Only seems to occur in records containing PST |
