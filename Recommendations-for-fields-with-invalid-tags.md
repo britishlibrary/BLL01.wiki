@@ -2,17 +2,17 @@
 
 | Field | Number of records | Recommendation | Notes | Action notes |
 | ----- | ----------------- | -------------- | ----- | ------------ |
-| 012 | 137 | Delete | | List sent to Jo Harris 2024-12-05 |
-| 021 | 14 | 015568309 - Move ISBN 9786005100396 to 020 ;<br/>others - Delete | | List sent to Jo Harris 2024-12-05 | 
-| 029 | 1582 | Delete | Local control numbers for other institutions? | List sent to Jo Harris 2024-12-05 | 
+| 012 | 137 | Delete | | WR 2412-0181 |
+| 021 | 14 | 015568309 - Move ISBN 9786005100396 to 020 ;<br/>others - Delete | | WR 2412-0181 | 
+| 029 | 1582 | Delete | Local control numbers for other institutions? | WR 2412-0181 | 
 | 049 | 1714 | Delete ❓ | Some fields contain VDC barcodes |
-| 092 | 124 | Delete | | List sent to Jo Harris 2024-12-05 | 
-| 095 | 1 | Delete | | List sent to Jo Harris 2024-12-05 | 
-| 096 | 29 | Delete | | List sent to Jo Harris 2024-12-05 | 
-| 097 | 20 | Delete | | List sent to Jo Harris 2024-12-05 | 
+| 092 | 124 | Delete | | WR 2412-0181 | 
+| 095 | 1 | Delete | | WR 2412-0181 | 
+| 096 | 29 | Delete | | WR 2412-0181 | 
+| 097 | 20 | Delete | | WR 2412-0181 | 
 | 098 | 12 | Check shelfmarks/holdings | Contains Maps shelfmark. Check that this is represented in holdings |
-| 099 | 2 | Delete | | List sent to Jo Harris 2024-12-05 | 
-| 101 | 1 | Delete | Duplicate of 001 |
+| 099 | 2 | Delete | | WR 2412-0181 | 
+| 101 | 1 | Delete | Duplicate of 001 | List sent to Jo Harris 2024-12-05 | 
 | 102 | 1 | Move to 110 | |
 | 112 | 5 | 001103398, 019396805 - Delete ;<br/>001805217, 002255776 003057840 - Move to 110 | 001103398, 019396805 duplicate 111 fields already in record |
 | 114 | 1 | Amend heading and move to 110 | Subfield $a missing start and converted to $9 <br/>```=114  68$9955ted States.``` |
@@ -22,11 +22,11 @@
 | 150 | 2 | Move to 650 | |
 | 151 | 5 | Move to 651 | |
 | 160 | 1 | Move to 600 | |
-| 161 | 1 | Delete | Contains copy of 008 |
+| 161 | 1 | Delete | Contains copy of 008 | List sent to Jo Harris 2024-12-05 | 
 | 169 | 1 | Amend heading and move to 100 | Subfield $a missing start and converted to $9 <br/>```=169  49$220ssely, Jean-Pierre.```|
 | 170 | 2 | 000823360 - Move to 700 ;<br/>002137032 - Move to 710 | |
 | 180 | 1 | Move to 020 | |
-| 201 | 1 | Delete | May be a corrupt 005? |
+| 201 | 1 | Delete | May be a corrupt 005? | List sent to Jo Harris 2024-12-05 | 
 | 202 | 1 | Move to 020 | |
 | 205 | 2 | Move to 250 | |
 | 220 | 1 | Move to 222 | |
@@ -40,27 +40,27 @@
 | 269 | 357 | Move to EXP | All fields have the form ```=269  \\$aX$d20140125```<br/>Appears to be EXP field | 
 | 288 | 1 | Move to 880 | | 
 | 294 | 1 | Move to 264 | Remove equivalent 264 without $3 | 
-| 299 | 24 | Delete ? | All fields have the form ```=299  \\$aLA``` or  ```=299  \\$aPP``` |
+| 299 | 24 | Delete ? | All fields have the form ```=299  \\$aLA``` or  ```=299  \\$aPP``` | List sent to Jo Harris 2024-12-05 | 
 | 326 | 1 | Merge with 362 | |
 | 330 | 1 | Move to 300 | |
 | 360 | 2 | 004529951 - Move to 340 ;<br/>011115789 - Move to 362 | |
 | 364 | 1 | Move to 264 [copyright] | |
-| 393 | 1 | Delete | |
+| 393 | 1 | Delete | | List sent to Jo Harris 2024-12-05 | 
 | 407 | 1 | Contains corrupted 040 ; amend and move to 040 | |
 | 430 | 1 | Move to 730 | Contains series title in which work was originally published |
 | 435 | 186 | Delete | Contains dimensions ; duplicates 300 $c |
 | 449 | 1 | Move to 490 | |
 | 450 | 1 | Move to 650 | |
 | 460 | 3 | 012990580 - Move to 264 ;<br/>013637426 - Move to 546 ;<br/>016214113 - Move to 490 | |
-| 488 | 1 | Delete | Duplicates 490 |
+| 488 | 1 | Delete | Duplicates 490 | List sent to Jo Harris 2024-12-05 | 
 | 489 | 1 | Move to 490 | |
 | 491 | 11 | 016144479, 019984727 - Delete (duplicates 490) ;<br/>others - Move to 490 | |
-| 499 | 1 | Delete | May be number within series, but no series title given |
+| 499 | 1 | Delete | May be number within series, but no series title given | List sent to Jo Harris 2024-12-05 | 
 | 519 | 1813 | Delete ? | All fields have the form ```=519  \\$aBOS``` or  ```=519  \\$aSCP``` or  ```=519  \\$aUCA```<br/>018644520 contains 'BOSG'<br/>Many records contain more than one 519  |
 | 531 | 3 | Move to 500 | |
 | 551 | 3 | 000339227 - Move to 510 ;<br/>004922439 - Find equivalent 651 ;<br/>015263951 - Move to 562 | 562 should be in holdings record |
 | 553 | 1 | Move to 530 | |
-| 557 | 1 | Delete | Whole record needs attention |
+| 557 | 1 | Delete | Whole record needs attention | List sent to Jo Harris 2024-12-05 | 
 | 560 | 1 | Move to 562 | 562 should be in holdings record |
 | 564 | 1 | Move to 546 | |
 | 589 | 7 | Move to 985 ? | |
@@ -102,13 +102,13 @@
 | 670 | 3 | Move to 600 | |
 | 687 | 1 | Move to 648 | Check indicators |
 | 691 | 4 | Move to 651 | |
-| 695 | 2 | Delete | Possibly find equivalent 6XX authorised headings? |
-| 696 | 1 | Delete | Name headings, also present in 700 |
-| 698 | 1 | Delete | Whole record needs attention |
-| 699 | 42 | Delete | All fields have the form ```=699  04$anea99 01``` |
+| 695 | 2 | Delete | Possibly find equivalent 6XX authorised headings? | List sent to Jo Harris 2024-12-05 | 
+| 696 | 1 | Delete | Name headings, also present in 700 | List sent to Jo Harris 2024-12-05 | 
+| 698 | 1 | Delete | Whole record needs attention | List sent to Jo Harris 2024-12-05 | 
+| 699 | 42 | Delete | All fields have the form ```=699  04$anea99 01``` | List sent to Jo Harris 2024-12-05 | 
 | 701 | 2 | Move to 710 | |
 | 712 | 2 | Move to 710 ? | |
-| 713 | 1 | Delete | Duplicates 710 |
+| 713 | 1 | Delete | Duplicates 710 | List sent to Jo Harris 2024-12-05 | 
 | 724 | 1 | Move to 246 | Check punctuation between subfields |
 | 741 | 43 | Move to 246 or 740 | Check indicators |
 | 742 | 3 | Move to 246 | |
@@ -116,18 +116,18 @@
 | 745 | 7 | Move to 740 | |
 | 749 | 1 | Move to 246 | |
 | 750 | 1 | Move to 650 | |
-| 761 | 1751 | Delete | Series titles in Hungarian, sometimes with variant spellings; seem to be already represented in 490 |
+| 761 | 1751 | Delete | Series titles in Hungarian, sometimes with variant spellings; seem to be already represented in 490 | List sent to Jo Harris 2024-12-05 | 
 | 782 | 1 | Move to 780 | |
-| 797 | 1 | Delete ? | Contains title of project. Relationship between resource and project unclear. |
-| 820 | 2 | Delete | Series title present in 490 |
-| 833 | 1 | Delete | Series title present in 490 |
+| 797 | 1 | Delete ? | Contains title of project. Relationship between resource and project unclear. | List sent to Jo Harris 2024-12-05 | 
+| 820 | 2 | Delete | Series title present in 490 | List sent to Jo Harris 2024-12-05 | 
+| 833 | 1 | Delete | Series title present in 490 | List sent to Jo Harris 2024-12-05 | 
 | 888 | 15 | Move to 880 | |
 | 889 | 204213 | ❓  | |
-| 890 | 10 | Delete | Title followed by LC control number in subfield $i. Appears to be Library of Congress local field. |
-| 891 | 29 | Delete ? | |
+| 890 | 10 | Delete | Title followed by LC control number in subfield $i. Appears to be Library of Congress local field. | List sent to Jo Harris 2024-12-05 | 
+| 891 | 29 | Delete ? | | List sent to Jo Harris 2024-12-05 | 
 | 895 | 2 | 019250248 - Convert to 562 and move to holdings record ;<br/>007070841 - Move to 985 | |
-| 896 | 1 | Delete | Appears to duplicate 856, but with incorrect ISSN |
-| 897 | 1 | Delete | Duplicates 852|
+| 896 | 1 | Delete | Appears to duplicate 856, but with incorrect ISSN | List sent to Jo Harris 2024-12-05 | 
+| 897 | 1 | Delete | Duplicates 852 | List sent to Jo Harris 2024-12-05 | 
 | 898 | 2 | 021211784 - Move to 880 ;<br/>019266805 - Move to 985 | |
 | 900 | 41 | ❓  017960966, 018243925, 020252450 - contain Vendor ID ;<br/>008958576 - unclear ;<br/>others - Delete; check whether some can be converted to 700 | Mostly Hungarian |
 | 901 | 2 | Move to 957; move to holdings record | |
