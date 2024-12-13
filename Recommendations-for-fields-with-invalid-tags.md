@@ -170,15 +170,15 @@
 | 24X | 1 | Move to 264 [manufacture] | |
 | 49X | 1 | Move to 490 | |
 | 50X | 1 | Move to 500 | |
-| 5X0 | 1 | Delete (duplicates 500) | |
+| 5X0 | 1 | Delete (duplicates 500) | | WR 2412-0257 |
 | 65X | 1 | Move to 650 | |
 | 6X0 | 1 | Move to 600 | |
 | 6XX | 1 | Move to 651 | |
-| 7KX | 1 | Delete | Corrupt ; impossible to tell what was intended |
+| 7KX | 1 | Delete | Corrupt ; impossible to tell what was intended | WR 2412-0257 |
 | 7O0 | 1 | Move to 700 | |
 | 83X | 1 | Move to 830 | |
 | 88X | 1 | Move to 880 | |
-| 8XX | 1 | Delete | Contains system number |
+| 8XX | 1 | Delete | Contains system number | WR 2412-0257 |
 | A00 | 1 | Move to 100 and amend subfield codes | $i should be $a ; check name heading and indicators |
 | A36 | 1 | Move to 336 | |
 | AAW | 5 | Move to 985 | Text of note corrupted ; should start "Awaiting" <br/>e.g. ```=AAW  ai$ting NetCat DDC``` should be ```=985  \\$aAwaiting NetCat DDC```|
@@ -187,27 +187,27 @@
 | ALB | 1 | Move to 020 | Check that ISBN is appropriate for item |
 | AST | 1 | Move to 040 | Start of field corrupted |
 | AUK | 5 | 016975682 - Recover publication information and copy to 264 ;<br/>Delete | Corrupt ; some contents may be 042 codes |
-| AY0 | 1 | Delete | Field corrupted ; contains BISAC heading which is already present in 650 |
-| AY2 | 1 | Delete | Corrupt ; impossible to tell what was intended |
+| AY0 | 1 | Delete | Field corrupted ; contains BISAC heading which is already present in 650 | WR 2412-0257 |
+| AY2 | 1 | Delete | Corrupt ; impossible to tell what was intended | WR 2412-0257 |
 | AYD | 3 | Move to SID | |
-| AYX | 16 | Delete | Corrupt ; impossible to tell what was intended |
+| AYX | 16 | Delete | Corrupt ; impossible to tell what was intended | WR 2412-0257 |
 | BOO | 3 | 013461142 - May be a FIN field ? ;<br/>others - Delete | "Book" ? |
 | CXX | 1 | Check whether this is ESTC citaion number belonging at end of 510 field | |
 | D42 | 1 | Move to 042 | |
 | DRS | 1 | Move to DRT | |
-| DSC | 3 | Delete | 2 fields contain system numbers ; one is a corrupt duplicate 337 |
+| DSC | 3 | Delete | 2 fields contain system numbers ; one is a corrupt duplicate 337 | WR 2412-0257 |
 | E60 | 1 | Move to 264 | |
-| EBU | 1 | Delete | Corrupt FIN field ; valid FIN field also present |
+| EBU | 1 | Delete | Corrupt FIN field ; valid FIN field also present | WR 2412-0257 |
 | EEX | 1 | Move to 852 | |
-| FFI | 1 | Delete | Corrupt FIN field ; valid FIN field also present |
-| FID | 1 | Delete | Corrupt FIN field ? |
+| FFI | 1 | Delete | Corrupt FIN field ; valid FIN field also present | WR 2412-0257 |
+| FID | 1 | Delete | Corrupt FIN field ? | WR 2412-0257 |
 | IRA | 1 | Delete ; add 651 for 'Persepolis' | Corrupt |
 | ITM | 67 | ❓ | ITM field should not be present in Bib record |
-| LOC | 5 | Delete | Contains shelfmarks also present in 852 |
+| LOC | 5 | Delete | Contains shelfmarks also present in 852 | WR 2412-0257 |
 | M42 | 1 | Move to 042 | |
 | MUL | 4304 | ❓  | |
-| O40 | 1 | Delete | Possibly corrupt 040 ; 040 field itself also appears to be corrupt |
-| OSS | 1 | Delete | |
+| O40 | 1 | Delete | Possibly corrupt 040 ; 040 field itself also appears to be corrupt | WR 2412-0257 |
+| OSS | 1 | Delete | | WR 2412-0257 |
 | P40 | 1 | Move to 040 | |
 | PFI | 1 | Delete | Corrupt FIN field ; valid FIN field also present | 
 | PST | 82 | ❓ | Seems to be a variation on 852 e.g. ```=PST  4\$6Available$3Book$aBritish Library$bHMNTS$j20030.h.36.$n4$0Z30$4Humanities$1000084537000010$oBOOK$d01$fN$rBLL60-000089362``` <br/> ```=PST  4\$3Book$bHMNTS$eOR$4Humanities$oBOOK$d01$fN``` |
@@ -215,17 +215,17 @@
 | SBL | 5 | ❓ | Only seems to occur in records containing PST |
 | SFO | 1 | Move to SRC | |
 | SMS | 181 | ❓ | All fields have the form ```=SMS  \\$aNumber in shelfmark sequence is CLE.2/2007.a.187``` <br/>Shelfmark also given in 852 ; all shelfmarks begin CLE. |
-| SRB | 2 | Delete | |
+| SRB | 2 | Delete | | WR 2412-0257 |
 | STC | 1 | Move to SRC  | |
 | STS | 7 | 013711969, 018716076 - Move to STA ;<br/>others - ❓ | Only seems to occur in records containing PST |
-| TAG | 135 | Delete | Artefact from Macro |
-| TEM | 2 | Delete | |
-| TXX | 1 | Delete | |
+| TAG | 135 | Delete | Artefact from Macro | WR 2412-0257 |
+| TEM | 2 | Delete | | WR 2412-0257 |
+| TXX | 1 | Delete | | WR 2412-0257 |
 | U60 | 1 | Move to 264 | |
 | USS | 1 | Contains scale statement - copy to 255 | |
-| X01 | 5 | Delete | Contains system number |
-| X03 | 1 | Delete | Corrupt 003 ; valid 003 also present |
+| X01 | 5 | Delete | Contains system number | WR 2412-0257 |
+| X03 | 1 | Delete | Corrupt 003 ; valid 003 also present | WR 2412-0257 |
 | X10 | 2 | Move to 510 | Remove corrupt data |
-| XX1 | 1 | Delete | Contains system number |
+| XX1 | 1 | Delete | Contains system number | WR 2412-0257 |
 | XXX | 1 | Move to 650 | Contains partially corrupted FAST heading ; tag has ended up at the end of a different field |
 | YYY | 1 | Move to 985 | |
