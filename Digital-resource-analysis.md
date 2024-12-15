@@ -207,7 +207,7 @@ The table below lists the categories found, and the number of records in each.
 
 > It is logically possible for a print-like shelfmark and an external link to appear in the same record - for example in the case of an electronic publication distributed on CD-ROM and online.
 
-The full analysis is available to download [as a spreadsheet] (NOT YET AVAILABLE).
+The full analysis is available to download [as a spreadsheet](https://github.com/britishlibrary/BLL01/blob/d7220a752290f7bd996f0778fb359c33c2f196ff/Reports/Categories%20of%20record/2024-12-15%20-%20Resource%20categories.xlsx).
 
 Lists of record IDs for each category can be found in [this folder] (NOT YET AVAILABLE).
 
