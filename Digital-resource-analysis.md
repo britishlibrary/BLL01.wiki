@@ -215,171 +215,164 @@ Lists of record IDs for each category can be found in [this folder] (NOT YET AVA
 
 <summary><b>Table of categories</b> <i>(click to expand)</i></summary>
 
-| Category count | Physical resource | Ingested digital resource | Linked-to electronic resource | BLDSS | SFX | ESTAR | Notes on resources | ELD / ORR / XLD | Record status | Error category |
-| -------------- | ----------------- | ------------------------- | ----------------------------- | ----- | --- | ----- | ------------------ | --------------- | ------------- | -------------- |
-| 1 | Y | Y | Expected but not present |  |  |  |  | XLD |  | Check required |
-| 6 | Y | Y | Y |  |  |  |  | XLD |  | Fix before migration |
-| 3 | Y | Y |  | Y |  | Y |  | ELD |  | Does not affect migration |
-| 4386 | Y | Y |  | Y |  | Y |  | ELD |  | Fix before migration |
-| 347 | Y | Y |  | Y |  | Y |  | ELD |  |  |
-| 1 | Y | Y |  | Y |  | Y |  | ELD / ORR / XLD |  | Fix before migration |
-| 27 | Y | Y |  | Y |  | Y |  | ELD / XLD |  | Does not affect migration |
-| 406 | Y | Y |  | Y |  | Y |  | ELD / XLD |  | Fix before migration |
-| 57 | Y | Y |  | Y |  | Y |  | ELD / XLD |  |  |
-| 223 | Y | Y |  | Y |  | Y |  |  |  | Does not affect migration |
-| 2600 | Y | Y |  | Y |  | Y |  |  |  |  |
-| 192 | Y | Y |  | Y |  |  |  | ELD |  | Fix before migration |
-| 14 | Y | Y |  | Y |  |  |  | ELD |  |  |
-| 1 | Y | Y |  | Y |  |  |  | ELD / XLD |  | Fix before migration |
-| 125 | Y | Y |  | Y |  |  |  |  |  |  |
-| 97 | Y | Y |  |  |  | Y |  | ELD |  | Fix before migration |
-| 9 | Y | Y |  |  |  | Y |  | ELD |  |  |
-| 36 | Y | Y |  |  |  | Y |  |  |  | Fix before migration |
-| 10 | Y | Y |  |  |  |  |  | ELD |  | Fix before migration |
-| 11 | Y | Y |  |  |  |  |  | ELD |  |  |
-| 2 | Y | Y |  |  |  |  |  | XLD |  | Check required |
-| 1 | Y | Y |  |  |  |  |  | XLD |  | Fix before migration |
-| 12 | Y | Y |  |  |  |  |  |  | Suppressed | Check required |
-| 3 | Y | Y |  |  |  |  |  |  |  | Check required |
-| 1 | Y |  | Y |  |  | Y |  |  |  | Check required |
-| 1 | Y |  | Y |  |  |  |  | ORR |  | Check required |
-| 311 | Y |  | Y |  |  |  |  | XLD | Suppressed |  |
-| 1 | Y |  | Y |  |  |  |  | XLD |  | Check required |
-| 3 | Y |  | Y |  |  |  |  | XLD |  | Fix before migration |
-| 7 | Y |  | Y |  |  |  |  | XLD |  | Policy decision required |
-| 269192 | Y |  | Y |  |  |  |  | XLD |  |  |
-| 4 | Y |  | Y |  |  |  |  |  | Suppressed | Check required |
-| 17362 | Y |  | Y |  |  |  |  |  |  | Check required |
-| 113 | Y |  | Y |  |  |  |  |  |  | Does not affect migration |
-| 81 | Y |  | Y |  |  |  |  |  |  | Fix before migration |
-| 4235 | Y |  | Y |  |  |  |  |  |  | Policy decision required |
-| 376721 | Y |  | Y |  |  |  |  |  |  |  |
-| 13 | Y |  |  | Y |  | Y |  | ELD |  | Fix before migration |
-| 5 | Y |  |  | Y |  | Y |  | ELD |  |  |
-| 1 | Y |  |  | Y |  | Y |  | ORR / XLD |  | Check required |
-| 496 | Y |  |  | Y |  | Y |  | XLD |  | Check required |
-| 43 | Y |  |  | Y |  | Y |  | XLD |  | Does not affect migration |
-| 113 | Y |  |  | Y |  | Y |  | XLD |  | Fix before migration |
-| 5350 | Y |  |  | Y |  | Y |  |  |  | Check required |
-| 1 | Y |  |  | Y |  | Y |  |  |  | Does not affect migration |
-| 2 | Y |  |  | Y |  |  |  | ELD |  |  |
-| 5 | Y |  |  | Y |  |  |  | XLD | Suppressed | Check required |
-| 7 | Y |  |  | Y |  |  |  | XLD |  | Check required |
-| 2 | Y |  |  | Y |  |  |  | XLD |  | Fix before migration |
-| 34 | Y |  |  | Y |  |  |  |  | Suppressed |  |
-| 4 | Y |  |  | Y |  |  |  |  |  | Check required |
-| 2582 | Y |  |  | Y |  |  |  |  |  | Does not affect migration |
-| 1151 | Y |  |  | Y |  |  |  |  |  | Fix before migration |
-| 219680 | Y |  |  | Y |  |  |  |  |  |  |
-| 1 | Y |  |  |  |  | Y |  | ELD |  | Check required |
-| 4 | Y |  |  |  |  | Y |  | XLD |  | Check required |
-| 118 | Y |  |  |  |  | Y |  |  |  | Check required |
-| 1 | Y |  |  |  |  |  |  | ELD | Suppressed | Check required |
-| 24 | Y |  |  |  |  |  |  | ELD |  | Check required |
-| 141 | Y |  |  |  |  |  |  | XLD | Suppressed |  |
-| 81 | Y |  |  |  |  |  |  | XLD |  | Fix before migration |
-| 366823 | Y |  |  |  |  |  |  | XLD |  |  |
-| 40 | Y |  |  |  |  |  |  |  | Suppressed | Does not affect migration |
-| 620 | Y |  |  |  |  |  |  |  | Suppressed | Fix before migration |
-| 136362 | Y |  |  |  |  |  |  |  | Suppressed |  |
-| 2 | Y |  |  |  |  |  |  |  |  | Check required |
-| 20076 | Y |  |  |  |  |  |  |  |  | Does not affect migration |
-| 125658 | Y |  |  |  |  |  |  |  |  | Fix before migration |
-| 13989733 | Y |  |  |  |  |  |  |  |  |  |
-| 76 |  | Expected but not present |  |  |  |  | Resource expected but not present | ELD | Suppressed | Check required |
-| 473 |  | Expected but not present |  |  |  |  | Resource expected but not present | ELD |  | Check required |
-| 1 |  | Expected but not present |  |  |  |  | Resource expected but not present | XLD | Suppressed | Check required |
-| 7 |  | Expected but not present |  |  |  |  | Resource expected but not present | XLD |  | Check required |
-| 15 |  | Expected but not present |  |  |  |  |  | ELD |  | Check required |
-| 1 |  | Y | Expected but not present |  |  |  | Link with subfield $y expected | ELD / XLD |  | Check required |
-| 17 |  | Y | Expected but not present |  |  |  |  | XLD | Suppressed | Check required |
-| 166097 |  | Y | Expected but not present |  |  |  |  | XLD |  | Check required |
-| 58 |  | Y | Y |  |  |  |  | ELD | Suppressed |  |
-| 2 |  | Y | Y |  |  |  |  | ELD |  | Fix before migration |
-| 8622 |  | Y | Y |  |  |  |  | ELD |  |  |
-| 1 |  | Y | Y |  |  |  |  | ELD / XLD |  |  |
-| 19 |  | Y | Y |  |  |  |  | XLD | Suppressed |  |
-| 375 |  | Y | Y |  |  |  |  | XLD |  | Fix before migration |
-| 1 |  | Y | Y |  |  |  |  | XLD |  | Policy decision required |
-| 369424 |  | Y | Y |  |  |  |  | XLD |  |  |
-| 1 |  | Y | Y (Ethos records do not have 856 $y) |  |  |  |  | XLD |  | Does not affect migration |
-| 54 |  | Y |  | Y |  | Y |  | ELD |  | Fix before migration |
-| 55 |  | Y |  | Y |  | Y |  | ELD |  |  |
-| 9 |  | Y |  | Y |  |  |  | ELD | Suppressed |  |
-| 4236 |  | Y |  | Y |  |  |  | ELD |  | Fix before migration |
-| 219 |  | Y |  | Y |  |  |  | ELD |  |  |
-| 2 |  | Y |  | Y |  |  |  | ELD / ORR / XLD |  | Fix before migration |
-| 9 |  | Y |  | Y |  |  |  | ELD / XLD |  | Fix before migration |
-| 1 |  | Y |  |  |  | Y |  | ELD |  | Check required |
-| 1403 |  | Y |  |  |  |  |  | ELD | Suppressed | Fix before migration |
-| 12 |  | Y |  |  |  |  |  | ELD | Suppressed | Policy decision required |
-| 803 |  | Y |  |  |  |  |  | ELD | Suppressed |  |
-| 1 |  | Y |  |  |  |  |  | ELD |  | Does not affect migration |
-| 40049 |  | Y |  |  |  |  |  | ELD |  | Fix before migration |
-| 838328 |  | Y |  |  |  |  |  | ELD |  |  |
-| 888 |  | Y |  |  |  |  |  | VDEP | Suppressed | Fix before migration |
-| 216 |  | Y |  |  |  |  |  | VDEP | Suppressed |  |
-| 3212 |  | Y |  |  |  |  |  | XLD | Suppressed | Fix before migration |
-| 25 |  | Y |  |  |  |  |  | XLD | Suppressed | Policy decision required |
-| 16 |  | Y |  |  |  |  |  | XLD | Suppressed |  |
-| 3 |  | Y |  |  |  |  |  | XLD |  | Check required |
-| 48841 |  | Y |  |  |  |  |  | XLD |  | Fix before migration |
-| 6025 |  | Y |  |  |  |  |  | XLD |  |  |
-| 361 |  | Y |  |  |  |  |  |  | Suppressed | Check required |
-| 784 |  | Y |  |  |  |  |  |  | Suppressed | Fix before migration |
-| 13 |  | Y |  |  |  |  |  |  |  | Check required |
-| 1 |  |  | Expected but not present |  |  |  | ? | XLD | Suppressed | Does not affect migration |
-| 1 |  |  | Expected but not present |  |  |  | Resource expected but not present | ORR |  | Check required |
-| 14 |  |  | Expected but not present |  |  |  | Resource expected but not present | XLD |  | Check required |
-| 1 |  |  | Y | Y |  |  |  | XLD |  | Policy decision required |
-| 1 |  |  | Y |  |  |  |  | ELD | Suppressed |  |
-| 2 |  |  | Y |  |  |  |  | ELD |  | Fix before migration |
-| 1470 |  |  | Y |  |  |  |  | ORR |  | Fix before migration |
-| 14470 |  |  | Y |  |  |  |  | ORR |  |  |
-| 84 |  |  | Y |  |  |  |  | XLD | Suppressed |  |
-| 1 |  |  | Y |  |  |  |  | XLD |  | Check required |
-| 62304 |  |  | Y |  |  |  |  | XLD |  | Fix before migration |
-| 398908 |  |  | Y |  |  |  |  | XLD |  |  |
-| 25 |  |  | Y |  |  |  |  |  |  | Check required |
-| 1 |  |  |  | Y |  | Y | Non-BLDSS resource expected but not present | ELD |  | Check required |
-| 1 |  |  |  | Y |  | Y | Non-BLDSS resource expected but not present | ORR |  | Check required |
-| 19 |  |  |  | Y |  | Y | Non-BLDSS resource expected but not present | XLD |  | Check required |
-| 10 |  |  |  | Y |  | Y |  |  | Suppressed |  |
-| 366 |  |  |  | Y |  | Y |  |  |  |  |
-| 16 |  |  |  | Y |  |  | Non-BLDSS resource expected but not present | ELD |  | Check required |
-| 1 |  |  |  | Y |  |  |  | XLD |  | Check required |
-| 23 |  |  |  | Y |  |  |  |  | Suppressed |  |
-| 5 |  |  |  | Y |  |  |  |  |  | Check required |
-| 484 |  |  |  | Y |  |  |  |  |  | Fix before migration |
-| 14241 |  |  |  | Y |  |  |  |  |  |  |
-| 1 |  |  |  |  |  | Y |  |  | Suppressed | Check required |
-| 19 |  |  |  |  |  | Y |  |  |  | Check required |
-| 280 |  |  |  |  |  |  | Analytics |  |  | Fix before migration |
-| 1 |  |  |  |  |  |  | BNB record | XLD | Suppressed | Fix before migration |
-| 1 |  |  |  |  |  |  | BNB record | XLD |  |  |
-| 24 |  |  |  |  |  |  | BNB record |  |  | Policy decision required |
-| 1899275 |  |  |  |  |  |  | BNB record |  |  |  |
-| 169 |  |  |  |  |  |  | Check why there is no resource | ORR |  | Does not affect migration |
-| 1 |  |  |  |  |  |  | Check why there is no resource | XLD | Suppressed | Does not affect migration |
-| 266 |  |  |  |  |  |  | Check why there is no resource | XLD |  | Does not affect migration |
-| 242247 |  |  |  |  |  |  | Check why there is no resource |  | Suppressed | Does not affect migration |
-| 10 |  |  |  |  |  |  | Check why there is no resource |  | Suppressed | Fix before migration |
-| 611121 |  |  |  |  |  |  | Check why there is no resource |  |  | Does not affect migration |
-| 1722 |  |  |  |  |  |  | DSC negative shelfmark |  |  |  |
-| 2 |  |  |  |  |  |  | Resource expected but not present | XLD | Suppressed | Check required |
-| 6 |  |  |  |  |  |  |  | ELD | Suppressed | Does not affect migration |
-| 13 |  |  |  |  |  |  |  | ELD |  | Does not affect migration |
-| 9 |  |  |  |  |  |  |  | ELD |  | Fix before migration |
-| 1 |  |  |  |  |  |  |  | ORR |  | Check required |
-| 3 |  |  |  |  |  |  |  | XLD | Suppressed | Policy decision required |
-| 44337 |  |  |  |  |  |  |  |  | Suppressed | Check required |
-| 6965 |  |  |  |  |  |  |  |  | Suppressed | Does not affect migration |
-| 1 |  |  |  |  |  |  |  |  | Suppressed | Fix before migration |
-| 17 |  |  |  |  |  |  |  |  | Suppressed |  |
-| 17549 |  |  |  |  |  |  |  |  |  | Check required |
-| 82782 |  |  |  |  |  |  |  |  |  | Does not affect migration |
-| 382 |  |  |  |  |  |  |  |  |  | Fix before migration |
-| 11 |  |  |  |  |  |  |  |  |  | Policy decision required |
+| Category count | Physical resource | Ingested digital resource | Linked-to electronic resource | BLDSS | SFX | ESTAR | ELD / ORR / XLD | Record status | Error category |
+| -------------- | ----------------- | ------------------------- | ----------------------------- | ----- | --- | ----- | --------------- | ------------- | -------------- |
+| 1 | Y | Y | Expected but not present |  |  |  | XLD |  | Check required |
+| 6 | Y | Y | Y |  |  |  | XLD |  | Fix before migration |
+| 3 | Y | Y |  | Y |  | Y | ELD |  | Does not affect migration |
+| 4386 | Y | Y |  | Y |  | Y | ELD |  | Fix before migration |
+| 347 | Y | Y |  | Y |  | Y | ELD |  |  |
+| 1 | Y | Y |  | Y |  | Y | ELD / ORR / XLD |  | Fix before migration |
+| 27 | Y | Y |  | Y |  | Y | ELD / XLD |  | Does not affect migration |
+| 406 | Y | Y |  | Y |  | Y | ELD / XLD |  | Fix before migration |
+| 57 | Y | Y |  | Y |  | Y | ELD / XLD |  |  |
+| 223 | Y | Y |  | Y |  | Y |  |  | Does not affect migration |
+| 2600 | Y | Y |  | Y |  | Y |  |  |  |
+| 192 | Y | Y |  | Y |  |  | ELD |  | Fix before migration |
+| 14 | Y | Y |  | Y |  |  | ELD |  |  |
+| 1 | Y | Y |  | Y |  |  | ELD / XLD |  | Fix before migration |
+| 125 | Y | Y |  | Y |  |  |  |  |  |
+| 97 | Y | Y |  |  |  | Y | ELD |  | Fix before migration |
+| 9 | Y | Y |  |  |  | Y | ELD |  |  |
+| 36 | Y | Y |  |  |  | Y |  |  | Fix before migration |
+| 10 | Y | Y |  |  |  |  | ELD |  | Fix before migration |
+| 11 | Y | Y |  |  |  |  | ELD |  |  |
+| 2 | Y | Y |  |  |  |  | XLD |  | Check required |
+| 1 | Y | Y |  |  |  |  | XLD |  | Fix before migration |
+| 12 | Y | Y |  |  |  |  |  | Suppressed | Check required |
+| 3 | Y | Y |  |  |  |  |  |  | Check required |
+| 1 | Y |  | Y |  |  | Y |  |  | Check required |
+| 1 | Y |  | Y |  |  |  | ORR |  | Check required |
+| 311 | Y |  | Y |  |  |  | XLD | Suppressed |  |
+| 1 | Y |  | Y |  |  |  | XLD |  | Check required |
+| 3 | Y |  | Y |  |  |  | XLD |  | Fix before migration |
+| 7 | Y |  | Y |  |  |  | XLD |  | Policy decision required |
+| 269192 | Y |  | Y |  |  |  | XLD |  |  |
+| 4 | Y |  | Y |  |  |  |  | Suppressed | Check required |
+| 17362 | Y |  | Y |  |  |  |  |  | Check required |
+| 113 | Y |  | Y |  |  |  |  |  | Does not affect migration |
+| 81 | Y |  | Y |  |  |  |  |  | Fix before migration |
+| 4235 | Y |  | Y |  |  |  |  |  | Policy decision required |
+| 376721 | Y |  | Y |  |  |  |  |  |  |
+| 13 | Y |  |  | Y |  | Y | ELD |  | Fix before migration |
+| 5 | Y |  |  | Y |  | Y | ELD |  |  |
+| 1 | Y |  |  | Y |  | Y | ORR / XLD |  | Check required |
+| 496 | Y |  |  | Y |  | Y | XLD |  | Check required |
+| 43 | Y |  |  | Y |  | Y | XLD |  | Does not affect migration |
+| 113 | Y |  |  | Y |  | Y | XLD |  | Fix before migration |
+| 5350 | Y |  |  | Y |  | Y |  |  | Check required |
+| 1 | Y |  |  | Y |  | Y |  |  | Does not affect migration |
+| 2 | Y |  |  | Y |  |  | ELD |  |  |
+| 5 | Y |  |  | Y |  |  | XLD | Suppressed | Check required |
+| 7 | Y |  |  | Y |  |  | XLD |  | Check required |
+| 2 | Y |  |  | Y |  |  | XLD |  | Fix before migration |
+| 34 | Y |  |  | Y |  |  |  | Suppressed |  |
+| 4 | Y |  |  | Y |  |  |  |  | Check required |
+| 2582 | Y |  |  | Y |  |  |  |  | Does not affect migration |
+| 1151 | Y |  |  | Y |  |  |  |  | Fix before migration |
+| 219680 | Y |  |  | Y |  |  |  |  |  |
+| 1 | Y |  |  |  |  | Y | ELD |  | Check required |
+| 4 | Y |  |  |  |  | Y | XLD |  | Check required |
+| 118 | Y |  |  |  |  | Y |  |  | Check required |
+| 1 | Y |  |  |  |  |  | ELD | Suppressed | Check required |
+| 24 | Y |  |  |  |  |  | ELD |  | Check required |
+| 141 | Y |  |  |  |  |  | XLD | Suppressed |  |
+| 81 | Y |  |  |  |  |  | XLD |  | Fix before migration |
+| 366823 | Y |  |  |  |  |  | XLD |  |  |
+| 40 | Y |  |  |  |  |  |  | Suppressed | Does not affect migration |
+| 620 | Y |  |  |  |  |  |  | Suppressed | Fix before migration |
+| 136362 | Y |  |  |  |  |  |  | Suppressed |  |
+| 2 | Y |  |  |  |  |  |  |  | Check required |
+| 20076 | Y |  |  |  |  |  |  |  | Does not affect migration |
+| 125658 | Y |  |  |  |  |  |  |  | Fix before migration |
+| 13989733 | Y |  |  |  |  |  |  |  |  |
+| 76 |  | Expected but not present |  |  |  |  | ELD | Suppressed | Check required |
+| 488 |  | Expected but not present |  |  |  |  | ELD |  | Check required |
+| 1 |  | Expected but not present |  |  |  |  | XLD | Suppressed | Check required |
+| 7 |  | Expected but not present |  |  |  |  | XLD |  | Check required |
+| 1 |  | Y | Expected but not present |  |  |  | ELD / XLD |  | Check required |
+| 17 |  | Y | Expected but not present |  |  |  | XLD | Suppressed | Check required |
+| 166097 |  | Y | Expected but not present |  |  |  | XLD |  | Check required |
+| 58 |  | Y | Y |  |  |  | ELD | Suppressed |  |
+| 2 |  | Y | Y |  |  |  | ELD |  | Fix before migration |
+| 8622 |  | Y | Y |  |  |  | ELD |  |  |
+| 1 |  | Y | Y |  |  |  | ELD / XLD |  |  |
+| 19 |  | Y | Y |  |  |  | XLD | Suppressed |  |
+| 375 |  | Y | Y |  |  |  | XLD |  | Fix before migration |
+| 1 |  | Y | Y |  |  |  | XLD |  | Policy decision required |
+| 369424 |  | Y | Y |  |  |  | XLD |  |  |
+| 1 |  | Y | Y (Ethos records do not have 856 $y) |  |  |  | XLD |  | Does not affect migration |
+| 54 |  | Y |  | Y |  | Y | ELD |  | Fix before migration |
+| 55 |  | Y |  | Y |  | Y | ELD |  |  |
+| 9 |  | Y |  | Y |  |  | ELD | Suppressed |  |
+| 4236 |  | Y |  | Y |  |  | ELD |  | Fix before migration |
+| 219 |  | Y |  | Y |  |  | ELD |  |  |
+| 2 |  | Y |  | Y |  |  | ELD / ORR / XLD |  | Fix before migration |
+| 9 |  | Y |  | Y |  |  | ELD / XLD |  | Fix before migration |
+| 1 |  | Y |  |  |  | Y | ELD |  | Check required |
+| 1403 |  | Y |  |  |  |  | ELD | Suppressed | Fix before migration |
+| 12 |  | Y |  |  |  |  | ELD | Suppressed | Policy decision required |
+| 803 |  | Y |  |  |  |  | ELD | Suppressed |  |
+| 1 |  | Y |  |  |  |  | ELD |  | Does not affect migration |
+| 40049 |  | Y |  |  |  |  | ELD |  | Fix before migration |
+| 838328 |  | Y |  |  |  |  | ELD |  |  |
+| 888 |  | Y |  |  |  |  | VDEP | Suppressed | Fix before migration |
+| 216 |  | Y |  |  |  |  | VDEP | Suppressed |  |
+| 3212 |  | Y |  |  |  |  | XLD | Suppressed | Fix before migration |
+| 25 |  | Y |  |  |  |  | XLD | Suppressed | Policy decision required |
+| 16 |  | Y |  |  |  |  | XLD | Suppressed |  |
+| 3 |  | Y |  |  |  |  | XLD |  | Check required |
+| 48841 |  | Y |  |  |  |  | XLD |  | Fix before migration |
+| 6025 |  | Y |  |  |  |  | XLD |  |  |
+| 361 |  | Y |  |  |  |  |  | Suppressed | Check required |
+| 784 |  | Y |  |  |  |  |  | Suppressed | Fix before migration |
+| 13 |  | Y |  |  |  |  |  |  | Check required |
+| 1 |  |  | Expected but not present |  |  |  | ORR |  | Check required |
+| 1 |  |  | Expected but not present |  |  |  | XLD | Suppressed | Does not affect migration |
+| 14 |  |  | Expected but not present |  |  |  | XLD |  | Check required |
+| 1 |  |  | Y | Y |  |  | XLD |  | Policy decision required |
+| 1 |  |  | Y |  |  |  | ELD | Suppressed |  |
+| 2 |  |  | Y |  |  |  | ELD |  | Fix before migration |
+| 1470 |  |  | Y |  |  |  | ORR |  | Fix before migration |
+| 14470 |  |  | Y |  |  |  | ORR |  |  |
+| 84 |  |  | Y |  |  |  | XLD | Suppressed |  |
+| 1 |  |  | Y |  |  |  | XLD |  | Check required |
+| 62304 |  |  | Y |  |  |  | XLD |  | Fix before migration |
+| 398908 |  |  | Y |  |  |  | XLD |  |  |
+| 25 |  |  | Y |  |  |  |  |  | Check required |
+| 1 |  |  |  | Y |  | Y | ELD |  | Check required |
+| 1 |  |  |  | Y |  | Y | ORR |  | Check required |
+| 19 |  |  |  | Y |  | Y | XLD |  | Check required |
+| 10 |  |  |  | Y |  | Y |  | Suppressed |  |
+| 366 |  |  |  | Y |  | Y |  |  |  |
+| 16 |  |  |  | Y |  |  | ELD |  | Check required |
+| 1 |  |  |  | Y |  |  | XLD |  | Check required |
+| 23 |  |  |  | Y |  |  |  | Suppressed |  |
+| 5 |  |  |  | Y |  |  |  |  | Check required |
+| 484 |  |  |  | Y |  |  |  |  | Fix before migration |
+| 14241 |  |  |  | Y |  |  |  |  |  |
+| 1 |  |  |  |  |  | Y |  | Suppressed | Check required |
+| 19 |  |  |  |  |  | Y |  |  | Check required |
+| 6 |  |  |  |  |  |  | ELD | Suppressed | Does not affect migration |
+| 13 |  |  |  |  |  |  | ELD |  | Does not affect migration |
+| 9 |  |  |  |  |  |  | ELD |  | Fix before migration |
+| 1 |  |  |  |  |  |  | ORR |  | Check required |
+| 169 |  |  |  |  |  |  | ORR |  | Does not affect migration |
+| 2 |  |  |  |  |  |  | XLD | Suppressed | Check required |
+| 1 |  |  |  |  |  |  | XLD | Suppressed | Does not affect migration |
+| 1 |  |  |  |  |  |  | XLD | Suppressed | Fix before migration |
+| 3 |  |  |  |  |  |  | XLD | Suppressed | Policy decision required |
+| 266 |  |  |  |  |  |  | XLD |  | Does not affect migration |
+| 1 |  |  |  |  |  |  | XLD |  |  |
+| 44337 |  |  |  |  |  |  |  | Suppressed | Check required |
+| 249212 |  |  |  |  |  |  |  | Suppressed | Does not affect migration |
+| 11 |  |  |  |  |  |  |  | Suppressed | Fix before migration |
+| 17 |  |  |  |  |  |  |  | Suppressed |  |
+| 17549 |  |  |  |  |  |  |  |  | Check required |
+| 693903 |  |  |  |  |  |  |  |  | Does not affect migration |
+| 662 |  |  |  |  |  |  |  |  | Fix before migration |
+| 35 |  |  |  |  |  |  |  |  | Policy decision required |
+| 1900997 |  |  |  |  |  |  |  |  |  |
 
 </details>
 
