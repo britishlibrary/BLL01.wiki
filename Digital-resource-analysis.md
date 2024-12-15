@@ -376,7 +376,10 @@ Lists of record IDs for each category can be found in [this folder] (NOT YET AVA
 
 </details>
 
-Finally, the categories above were aggregated into broader categories, as follows:
+Finally, the categories above were aggregated into broader categories, as in the table below.
+
+In this context *No shelfmark* indicates an 852 field without a shelfmark (this usually means that the field is lacking subfield $j).
+
 
 | Category | Number of records |
 | -------- | ----------------- |
@@ -400,8 +403,7 @@ Finally, the categories above were aggregated into broader categories, as follow
 | Digital holdings + BLDSS link + ESTAR | 55 |
 | Digital holdings + BLDSS link + ESTAR - Error | 54 |
 | Digital holdings + Link - Error | 1 |
-| Digital holdings + Link with subfield $y | 377801 |
-| Digital holdings + Link with subfield $y  | 324 |
+| Digital holdings + Link with subfield $y | 378125 |
 | Digital holdings + Link with subfield $y - Error | 377 |
 | Analytics of digital holdings - Error | 280 |
 | Print and digital holdings | 13 |
