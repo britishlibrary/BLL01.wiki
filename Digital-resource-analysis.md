@@ -380,15 +380,54 @@ Finally, the categories above were aggregated into broader categories, as follow
 
 | Category | Number of records |
 | -------- | ----------------- |
-| Digital + Print holdings + Link | 432 |
-| Digital holdings + Link | 378,791 |
-| Digital holdings + Link - Suppressed | 103 |
-| Print holdings + Link | 448,226 |
-| Print holdings + Link - Suppressed | 326 |
-| Link only | 474,011 |
-| Link only - Suppressed | 84 |
-| Any of the above where the record needs to be checked | 303,862 |
-
+| Print holdings | 14493083 |
+| Print holdings - Error | 146476 |
+| Print holdings + BLDSS link | 219716 |
+| Print holdings + BLDSS link - Error | 3735 |
+| Print holdings + BLDSS link + ESTAR | 3237 |
+| Print holdings + BLDSS link + ESTAR - Error | 2781 |
+| Print holdings + ESTAR | 54 |
+| Print holdings + ESTAR - Error | 68 |
+| Print holdings + Link | 269499 |
+| Print holdings + Link - Error | 3424 |
+| Print holdings + Link with subfield $y | 394078 |
+| Print holdings + Link with subfield $y - Error | 1026 |
+| Print holdings + Link with subfield $y + ESTAR | 1 |
+| Digital holdings | 845749 |
+| Digital holdings - Error | 261347 |
+| Digital holdings + BLDSS link | 228 |
+| Digital holdings + BLDSS link - Error | 4247 |
+| Digital holdings + BLDSS link + ESTAR | 55 |
+| Digital holdings + BLDSS link + ESTAR - Error | 54 |
+| Digital holdings + Link - Error | 1 |
+| Digital holdings + Link with subfield $y | 377801 |
+| Digital holdings + Link with subfield $y  | 324 |
+| Digital holdings + Link with subfield $y - Error | 377 |
+| Analytics of digital holdings - Error | 280 |
+| Print and digital holdings | 13 |
+| Print and digital holdings - Error | 24 |
+| Print and digital holdings + BLDSS link | 139 |
+| Print and digital holdings + BLDSS link - Error | 193 |
+| Print and digital holdings + BLDSS link + ESTAR | 3004 |
+| Print and digital holdings + BLDSS link + ESTAR - Error | 5046 |
+| Print and digital holdings + ESTAR | 9 |
+| Print and digital holdings + ESTAR - Error | 133 |
+| Print and digital holdings + Link with subfield $y - Error | 6 |
+| BLDSS link | 14267 |
+| BLDSS link - Error | 540 |
+| BLDSS link + ESTAR | 365 |
+| BLDSS link + ESTAR - Error | 32 |
+| Link with subfield $y | 413488 |
+| Link with subfield $y - Error | 63777 |
+| ESTAR | 18 |
+| ESTAR - Error | 2 |
+| No resource | 2754624 |
+| No resource - Error | 62535 |
+| No shelfmark | 87318 |
+| No shelfmark - Error | 394 |
+| Unknown holdings - Error | 2448 |
+| Check individually | 290 |
+| Test records to delete | 1 |
 
 Lists of record IDs for each category can be found in [this folder](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Lists%20of%20record%20IDs/IDs%20for%20records%20with%20links).
 
