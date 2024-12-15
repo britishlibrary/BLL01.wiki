@@ -19,8 +19,8 @@ A record which describes _linked to_ material should have:
   * 2nd indicator: #, 0 or 8
   * Subfields $u (the URL) and $y (display text for the online catalogue)
 * 859 field - digital resource flag
-  * Subfield $a should contain either *ORR* or *XLD*
-  * Subfield $b should also be present
+  * Subfield $a should contain *ELD*, *ORR* or *XLD*
+  * Subfield $b should also be present, and should contain a code similar to that found in field DRT subfield $a
 * DRT field - digital record type
   * Subfield $a should contain one of:
     * DCW
@@ -28,13 +28,24 @@ A record which describes _linked to_ material should have:
     * GOOGLEBOOKS
     * LD-ebooks
     * LD-escores
-    * MSD
-    * PLAYBILL
-    * VDEP
-    * WW1
+  * Other values are permitted in DRT $a, but do not appear in records for linked-to resources.
 
-#### E-journals
-E-journals appear to be treated differently. The DRT field is not present, and the 856 field lacks subfield $y. Instead, subfield $x usually contains BLDSS.
+#### Exceptions
+1. In practice, the indicators of field 856 cannot be relied upon.
+2. Records for ETHOS material do not routinely contain 856 $y.
+3. There are some classes of material where the DRT and 859 fields are not present. These include:
+    * Records containing links to the British Newspaper Archive
+    <br/>(Note 2nd indicator 2)
+    <br/> ```=856  42$31855-1870$uhttp://www.britishnewspaperarchive.co.uk/search/results?TitleId=BL/0001059$yBritish Newspaper Archive```
+    * Records containing links to images of maps on Flickr
+    <br/>(Note 2nd indicator 1)
+    <br/> ```=856  41$3Copy at Maps K.Top.81.73.a.$uhttps://www.flickr.com/photos/britishlibrary/50263716867$yDigitised item```
+    * Records containing links to the BL Online Gallery
+    <br/>(Note 2nd indicator 1)
+    <br/> ```=856  41$3Copy at Maps Crace Port. 15.4$uhttp://www.bl.uk/onlinegallery/onlineex/crace/t/007zzz000000015u00004000.html$yDigitised map```
+    * Records containing links Proquest U.K. Parliamentary Papers
+    <br/>(Note 2nd indicator 1)
+    <br/> ```=856  41$uhttps://parlipapers.proquest.com/parlipapers/docview/t70.d75.pb-001973?$yProquest U.K. Parliamentary Papers```
 
 </details>
 
@@ -175,232 +186,204 @@ The following values were found in field 859. Erroneous values are marked with a
 
 Records in BLL01 were categorised according to:
 * Field 852
-  * Presence or absence of field
-  * Collection and sublibrary present
+  * Presence or absence of shelfmark
   * Whether the shelfmark(s) present appears to relate to a physical or digital resource
 * 856 fields
-  * Presence or absence of field
-  * Indicators
   * Presence of subfields $u and $y
   * Presence and content of subfield $x
 * 859 fields
-  * Presence or absence of field
   * Content of subfields $a and $b
+  * Content of subfield $c (which indicates SFX records)
 * DRT fields
-  * Presence or absence of field
   * Content of subfield $a
-* FMT fields
-  * Presence or absence of field
+* EST fields
   * Content of subfield $a
 * STA field
-  * Presence or absence of field
   * Content of subfield $a
 
-Shelfmarks containing "Digital Store", "ELD.DS" or "e-media" were recorded as relating to digital resources. All other shelfmarks were assumed to indicate physical resources.
+Shelfmarks containing "Digital Store" or "ELD.DS" were recorded as relating to digital resources. Shelfmarks containing "e-media" were recorded as relating to physical resources (CD-ROMs) except where it could be explicity established otherwise. All other shelfmarks were assumed to indicate physical resources.
 
-3398 possible combinations of these values were found.
-Record categories were then analysed to determine:
-* Type of resource (e.g. "XLD Google books" or "Print" )
-* Type of attached holding (Print, Digital store, External link or Unspecified; this last label was applied when field 852 was present but lacked subfield $j, making it impossible to distinguish between physical and digital resources)
-* Whether or not the records are suppressed
-* Whether or not there appear to be errors in the fields and subfields analysed
-
-These four attributes were recorded in the filename.
-
-176 different categories were found. The table below lists the categories, and the number of records in each.
+The table below lists the categories found, and the number of records in each.
 
 > It is logically possible for a print-like shelfmark and an external link to appear in the same record - for example in the case of an electronic publication distributed on CD-ROM and online.
 
-The full analysis is available to download [as a spreadsheet](https://github.com/britishlibrary/BLL01/blob/main/Reports/Categories%20of%20record/Analysis%20and%20categorisation%20of%20types%20of%20record.xlsx)
+The full analysis is available to download [as a spreadsheet] (NOT YET AVAILABLE).
 
-Lists of record IDs for each category can be found in [this folder](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Lists%20of%20record%20IDs).
+Lists of record IDs for each category can be found in [this folder] (NOT YET AVAILABLE).
 
 <details>
 
 <summary><b>Table of categories</b> <i>(click to expand)</i></summary>
 
-| Category | Number of records |
-| -------- | ----------------- |
-| ELD + ORR + XLD ejournal - Digital store + External link (BLDSS + other) - Error | 2 |
-| ELD + ORR + XLD ejournal - Digital store + Print + External link (BLDSS + other) - Error | 1 |
-| ELD + XLD ebook - Digital store + External link (other) | 1 |
-| ELD + XLD ejournal - Digital store + External link (BLDSS + OA-J + other) - Error | 2 |
-| ELD + XLD ejournal - Digital store + External link (BLDSS + other) - Error | 72 |
-| ELD + XLD ejournal - Digital store + External link (BLDSS) - Error | 2 |
-| ELD + XLD ejournal - Digital store + Print + External link (BLDSS + other) - Error | 699 |
-| ELD + XLD ejournal - Digital store + Print + External link (BLDSS) | 58 |
-| ELD + XLD ejournal - Digital store + Print + External link (BLDSS) - Error | 27 |
-| ELD + XLD ejournal - External link (BLDSS) - Error | 1 |
-| ELD ebook - Digital store | 49 |
-| ELD ebook - Digital store - Error | 675,869 |
-| ELD ebook - Digital store - Suppressed | 686 |
-| ELD ebook - Digital store - Suppressed - Error | 152 |
-| ELD ebook - Digital store + External link | 8,622 |
-| ELD ebook - Digital store + External link - Error | 25,139 |
-| ELD ebook - Digital store + External link - Suppressed | 59 |
-| ELD ebook - Digital store + External link - Suppressed - Error | 1,177 |
-| ELD ebook - Digital store + Print | 11 |
-| ELD ebook - Digital store + Print + External link (BLDSS) | 2 |
-| ELD ebook - Digital store + Print + External link (BLDSS) - Error | 1 |
-| ELD ebook - Digital store + Print + External link (other) - Error | 1 |
-| ELD ejournal - Digital store | 449 |
-| ELD ejournal - Digital store - Error | 1 |
-| ELD ejournal - Digital store - Suppressed | 81 |
-| ELD ejournal - Digital store - Suppressed - Error | 3 |
-| ELD ejournal - Digital store + External link (BLDSS + OA-J + other) - Error | 142 |
-| ELD ejournal - Digital store + External link (BLDSS + OA-J) | 328 |
-| ELD ejournal - Digital store + External link (BLDSS + OA-J) - Error | 5 |
-| ELD ejournal - Digital store + External link (BLDSS + other) - Error | 3,804 |
-| ELD ejournal - Digital store + External link (BLDSS + other) - Suppressed | 9 |
-| ELD ejournal - Digital store + External link (BLDSS) | 274 |
-| ELD ejournal - Digital store + External link (OA-C) | 1 |
-| ELD ejournal - Digital store + External link (OA-J + other) - Error | 69 |
-| ELD ejournal - Digital store + External link (OA-J) | 118 |
-| ELD ejournal - Digital store + External link (OA-J) - Error | 223 |
-| ELD ejournal - Digital store + External link (OA-M) | 4 |
-| ELD ejournal - Digital store + External link (other) - Error | 14,214 |
-| ELD ejournal - Digital store + External link (other) - Suppressed - Error | 87 |
-| ELD ejournal - Digital store + Print | 9 |
-| ELD ejournal - Digital store + Print + External link (BLDSS + OA-J + other) - Error | 4 |
-| ELD ejournal - Digital store + Print + External link (BLDSS + OA-J) | 8 |
-| ELD ejournal - Digital store + Print + External link (BLDSS + other) - Error | 4,565 |
-| ELD ejournal - Digital store + Print + External link (BLDSS) | 359 |
-| ELD ejournal - Digital store + Print + External link (BLDSS) - Error | 2 |
-| ELD ejournal - Digital store + Print + External link (OA-J + other) - Error | 2 |
-| ELD ejournal - Digital store + Print + External link (other) - Error | 100 |
-| ELD ejournal - External link (BLDSS + OA-J) | 1 |
-| ELD ejournal - External link (BLDSS + other) - Error | 14 |
-| ELD ejournal - External link (BLDSS) | 2 |
-| ELD ejournal - External link (OA-J + other) - Error | 1 |
-| ELD ejournal - External link (OA-J) | 10 |
-| ELD ejournal - External link (other) - Error | 485 |
-| ELD ejournal - External link (other) - Suppressed - Error | 64 |
-| ELD ejournal - Print | 1 |
-| ELD ejournal - Print - Suppressed | 1 |
-| ELD ejournal - Print + External link (BLDSS + other) - Error | 2 |
-| ELD ejournal - Print + External link (BLDSS) | 5 |
-| ELD emap - Digital store - Suppressed | 44 |
-| ELD escore - Digital store | 56,517 |
-| ELD escore - External link (other) - Error | 2 |
-| NO RESOURCE | 2,512,151 |
-| NO RESOURCE - Suppressed | 242,244 |
-| NO RESOURCE - Suppressed - Error | 4 |
-| ORR - External link | 15,940 |
-| ORR - External link - Error | 250 |
-| ORR - Print + External link | 1 |
-| ORR - Unspecified + External link (other) - Error | 1 |
-| ORR + XLD ejournal - Print + External link (BLDSS) | 1 |
-| Print | 13,508,001 |
-| Print - Error | 578,333 |
-| Print - Suppressed | 135,947 |
-| Print - Suppressed - Error | 7,288 |
-| Print + External link (BLDSS + OA-J) | 2 |
-| Print + External link (BLDSS + other) - Error | 3,408 |
-| Print + External link (BLDSS) | 178,882 |
-| Print + External link (BLDSS) - Error | 46,607 |
-| Print + External link (BLDSS) - Suppressed | 15 |
-| Print + External link (BLDSS) - Suppressed - Error | 24 |
-| Print + External link (other) | 18 |
-| Print + External link (other) - Error | 521,925 |
-| Print + External link (other) - Suppressed - Error | 521 |
-| Unspecified - Digital store | 286 |
-| Unspecified - Digital store - Error | 4 |
-| Unspecified - Digital store - Suppressed - Error | 364 |
-| Unspecified - Digital store + External link (BLDSS) - Error | 13 |
-| Unspecified - Digital store + External link (other) - Error | 8 |
-| Unspecified - Digital store + External link (other) - Suppressed - Error | 785 |
-| Unspecified - Digital store + Print | 37 |
-| Unspecified - Digital store + Print - Suppressed | 12 |
-| Unspecified - Digital store + Print + External link (BLDSS) - Error | 2,849 |
-| Unspecified - Digital store + Print + External link (other) - Error | 1 |
-| Unspecified - External link (BLDSS + OA-J + other) - Error | 3 |
-| Unspecified - External link (BLDSS + OA-J) | 19 |
-| Unspecified - External link (BLDSS + OA-J) - Error | 4 |
-| Unspecified - External link (BLDSS + other) - Error | 464 |
-| Unspecified - External link (BLDSS) | 14,600 |
-| Unspecified - External link (BLDSS) - Suppressed | 33 |
-| Unspecified - External link (OA-C) | 4 |
-| Unspecified - External link (OA-J + other) - Error | 278 |
-| Unspecified - External link (OA-J) | 133 |
-| Unspecified - External link (OA-J) - Error | 1 |
-| Unspecified - External link (OA-J) - Suppressed | 1 |
-| Unspecified - External link (OA-M + other) - Error | 1 |
-| Unspecified - External link (OA-M) | 56 |
-| Unspecified - External link (OA-M) - Error | 1 |
-| Unspecified - External link (other) - Error | 16,996 |
-| Unspecified - External link (other) - Error - Suppressed | 44,225 |
-| Unspecified - Unspecified + External link (other) - Error | 2,707 |
-| Unspecified - Unspecified + External link (other) - Suppressed - Error | 109 |
-| VDEP - Suppressed  - Error | 1,116 |
-| XLD Datasets - External link | 654 |
-| XLD Datasets - External link - Error | 63 |
-| XLD Datasets - External link - Suppressed | 84 |
-| XLD Datasets - External link - Suppressed - Error | 3 |
-| XLD datasets - Print + External link - Error | 1 |
-| XLD DCW - Digital store | 4,918 |
-| XLD DCW - Digital store - Error | 327 |
-| XLD DCW - Digital store - Suppressed | 5 |
-| XLD DCW - Digital store + Print | 1 |
-| XLD DCW + Google books - Digital store + External link | 42 |
-| XLD DCW + Google books - Digital store + External link - Error | 11 |
-| XLD ebook - External link (other) | 28 |
-| XLD ejournal - Digital store + Print + External link (BLDSS) - Error | 1 |
-| XLD ejournal - External link (BLDSS + other) - Error | 5 |
-| XLD ejournal - External link (BLDSS) | 41 |
-| XLD ejournal - External link (BLDSS) - Error | 1 |
-| XLD ejournal - Print + External link (BLDSS + other) - Error | 499 |
-| XLD ejournal - Print + External link (BLDSS) | 117 |
-| XLD ejournal - Print + External link (BLDSS) - Error | 45 |
-| XLD ejournal - Print + External link (other) - Error | 4 |
-| XLD emap (georeferencer) - External link | 48,072 |
-| XLD emap (georeferencer) - External link - Error | 3,113 |
-| XLD Ethos - Print | 366,822 |
-| XLD Ethos - Print - Error | 5 |
-| XLD Ethos - Print - Suppressed | 141 |
-| XLD Ethos - Print - Suppressed - Error | 180 |
-| XLD Ethos - Print + External link | 269,187 |
-| XLD Ethos - Print + External link - Error | 6 |
-| XLD Ethos - Print + External link - Suppressed | 311 |
-| XLD EU Bookshop - External link | 87,664 |
-| XLD EU Bookshop - External link - Error | 9 |
-| XLD EU Bookshop - Print + External link | 7 |
-| XLD Google books - Digital store + External link | 369,048 |
-| XLD Google books - Digital store + External link - Error | 166,095 |
-| XLD Google books - Digital store + External link - Suppressed | 35 |
-| XLD Google books - Digital store + External link - Suppressed - Error | 2 |
-| XLD Google books - Digital store + Print - Error | 2 |
-| XLD Google books - Digital store + Print + External link | 5 |
-| XLD Google books - Digital store + Print + External link - Error | 1 |
-| XLD Google books + MSD - Digital store + External link | 353 |
-| XLD Google books + MSD - Digital store + External link - Error | 16 |
-| XLD Marcive - External link | 294,301 |
-| XLD Marcive - External link - Error | 6 |
-| XLD Marcive - Print + External link | 6 |
-| XLD Marcive - Unspecified + External link - Error | 1 |
-| XLD MSD - Digital store | 48,810 |
-| XLD MSD - Digital store - Error | 274 |
-| XLD MSD - Digital store - Suppressed | 3,212 |
-| XLD MSD - Digital store - Suppressed - Error | 1 |
-| XLD MSD - Digital store + External link - Error | 2 |
-| XLD MSD - Digital store + Print | 1 |
-| XLD MSD + WW1 - Digital store | 26 |
-| XLD other - External link (BLDSS) | 1 |
-| XLD other - External link (other) | 27,087 |
-| XLD other - External link (other) - Error | 12 |
-| XLD Playbills - Digital store | 201 |
-| XLD Playbills - Digital store - Error | 1 |
-| XLD Web archive - Digital store + External link - Error | 1 |
-| XLD Web archive - External link | 238 |
-| XLD Web archive - External link - Error | 1 |
-| XLD Web archive - Print + External link (other) - Suppressed - Error | 25 |
-| XLD Web archive - Unspecified + External link (other) - Suppressed - Error | 3 |
-| XLD WW1 - Digital store | 901 |
-| XLD WW1 - Digital store - Error | 7 |
-| XLD WW1 - Digital store - Suppressed | 11 |
+| Category count | Physical resource | Ingested digital resource | Linked-to electronic resource | BLDSS | SFX | ESTAR | Notes on resources | ELD / ORR / XLD | Record status | Error category |
+| -------------- | ----------------- | ------------------------- | ----------------------------- | ----- | --- | ----- | ------------------ | --------------- | ------------- | -------------- |
+| 1 | Y | Y | Expected but not present |  |  |  |  | XLD |  | Check required |
+| 6 | Y | Y | Y |  |  |  |  | XLD |  | Fix before migration |
+| 3 | Y | Y |  | Y |  | Y |  | ELD |  | Does not affect migration |
+| 4386 | Y | Y |  | Y |  | Y |  | ELD |  | Fix before migration |
+| 347 | Y | Y |  | Y |  | Y |  | ELD |  |  |
+| 1 | Y | Y |  | Y |  | Y |  | ELD / ORR / XLD |  | Fix before migration |
+| 27 | Y | Y |  | Y |  | Y |  | ELD / XLD |  | Does not affect migration |
+| 406 | Y | Y |  | Y |  | Y |  | ELD / XLD |  | Fix before migration |
+| 57 | Y | Y |  | Y |  | Y |  | ELD / XLD |  |  |
+| 223 | Y | Y |  | Y |  | Y |  |  |  | Does not affect migration |
+| 2600 | Y | Y |  | Y |  | Y |  |  |  |  |
+| 192 | Y | Y |  | Y |  |  |  | ELD |  | Fix before migration |
+| 14 | Y | Y |  | Y |  |  |  | ELD |  |  |
+| 1 | Y | Y |  | Y |  |  |  | ELD / XLD |  | Fix before migration |
+| 125 | Y | Y |  | Y |  |  |  |  |  |  |
+| 97 | Y | Y |  |  |  | Y |  | ELD |  | Fix before migration |
+| 9 | Y | Y |  |  |  | Y |  | ELD |  |  |
+| 36 | Y | Y |  |  |  | Y |  |  |  | Fix before migration |
+| 10 | Y | Y |  |  |  |  |  | ELD |  | Fix before migration |
+| 11 | Y | Y |  |  |  |  |  | ELD |  |  |
+| 2 | Y | Y |  |  |  |  |  | XLD |  | Check required |
+| 1 | Y | Y |  |  |  |  |  | XLD |  | Fix before migration |
+| 12 | Y | Y |  |  |  |  |  |  | Suppressed | Check required |
+| 3 | Y | Y |  |  |  |  |  |  |  | Check required |
+| 1 | Y |  | Y |  |  | Y |  |  |  | Check required |
+| 1 | Y |  | Y |  |  |  |  | ORR |  | Check required |
+| 311 | Y |  | Y |  |  |  |  | XLD | Suppressed |  |
+| 1 | Y |  | Y |  |  |  |  | XLD |  | Check required |
+| 3 | Y |  | Y |  |  |  |  | XLD |  | Fix before migration |
+| 7 | Y |  | Y |  |  |  |  | XLD |  | Policy decision required |
+| 269192 | Y |  | Y |  |  |  |  | XLD |  |  |
+| 4 | Y |  | Y |  |  |  |  |  | Suppressed | Check required |
+| 17362 | Y |  | Y |  |  |  |  |  |  | Check required |
+| 113 | Y |  | Y |  |  |  |  |  |  | Does not affect migration |
+| 81 | Y |  | Y |  |  |  |  |  |  | Fix before migration |
+| 4235 | Y |  | Y |  |  |  |  |  |  | Policy decision required |
+| 376721 | Y |  | Y |  |  |  |  |  |  |  |
+| 13 | Y |  |  | Y |  | Y |  | ELD |  | Fix before migration |
+| 5 | Y |  |  | Y |  | Y |  | ELD |  |  |
+| 1 | Y |  |  | Y |  | Y |  | ORR / XLD |  | Check required |
+| 496 | Y |  |  | Y |  | Y |  | XLD |  | Check required |
+| 43 | Y |  |  | Y |  | Y |  | XLD |  | Does not affect migration |
+| 113 | Y |  |  | Y |  | Y |  | XLD |  | Fix before migration |
+| 5350 | Y |  |  | Y |  | Y |  |  |  | Check required |
+| 1 | Y |  |  | Y |  | Y |  |  |  | Does not affect migration |
+| 2 | Y |  |  | Y |  |  |  | ELD |  |  |
+| 5 | Y |  |  | Y |  |  |  | XLD | Suppressed | Check required |
+| 7 | Y |  |  | Y |  |  |  | XLD |  | Check required |
+| 2 | Y |  |  | Y |  |  |  | XLD |  | Fix before migration |
+| 34 | Y |  |  | Y |  |  |  |  | Suppressed |  |
+| 4 | Y |  |  | Y |  |  |  |  |  | Check required |
+| 2582 | Y |  |  | Y |  |  |  |  |  | Does not affect migration |
+| 1151 | Y |  |  | Y |  |  |  |  |  | Fix before migration |
+| 219680 | Y |  |  | Y |  |  |  |  |  |  |
+| 1 | Y |  |  |  |  | Y |  | ELD |  | Check required |
+| 4 | Y |  |  |  |  | Y |  | XLD |  | Check required |
+| 118 | Y |  |  |  |  | Y |  |  |  | Check required |
+| 1 | Y |  |  |  |  |  |  | ELD | Suppressed | Check required |
+| 24 | Y |  |  |  |  |  |  | ELD |  | Check required |
+| 141 | Y |  |  |  |  |  |  | XLD | Suppressed |  |
+| 81 | Y |  |  |  |  |  |  | XLD |  | Fix before migration |
+| 366823 | Y |  |  |  |  |  |  | XLD |  |  |
+| 40 | Y |  |  |  |  |  |  |  | Suppressed | Does not affect migration |
+| 620 | Y |  |  |  |  |  |  |  | Suppressed | Fix before migration |
+| 136362 | Y |  |  |  |  |  |  |  | Suppressed |  |
+| 2 | Y |  |  |  |  |  |  |  |  | Check required |
+| 20076 | Y |  |  |  |  |  |  |  |  | Does not affect migration |
+| 125658 | Y |  |  |  |  |  |  |  |  | Fix before migration |
+| 13989733 | Y |  |  |  |  |  |  |  |  |  |
+| 76 |  | Expected but not present |  |  |  |  | Resource expected but not present | ELD | Suppressed | Check required |
+| 473 |  | Expected but not present |  |  |  |  | Resource expected but not present | ELD |  | Check required |
+| 1 |  | Expected but not present |  |  |  |  | Resource expected but not present | XLD | Suppressed | Check required |
+| 7 |  | Expected but not present |  |  |  |  | Resource expected but not present | XLD |  | Check required |
+| 15 |  | Expected but not present |  |  |  |  |  | ELD |  | Check required |
+| 1 |  | Y | Expected but not present |  |  |  | Link with subfield $y expected | ELD / XLD |  | Check required |
+| 17 |  | Y | Expected but not present |  |  |  |  | XLD | Suppressed | Check required |
+| 166097 |  | Y | Expected but not present |  |  |  |  | XLD |  | Check required |
+| 58 |  | Y | Y |  |  |  |  | ELD | Suppressed |  |
+| 2 |  | Y | Y |  |  |  |  | ELD |  | Fix before migration |
+| 8622 |  | Y | Y |  |  |  |  | ELD |  |  |
+| 1 |  | Y | Y |  |  |  |  | ELD / XLD |  |  |
+| 19 |  | Y | Y |  |  |  |  | XLD | Suppressed |  |
+| 375 |  | Y | Y |  |  |  |  | XLD |  | Fix before migration |
+| 1 |  | Y | Y |  |  |  |  | XLD |  | Policy decision required |
+| 369424 |  | Y | Y |  |  |  |  | XLD |  |  |
+| 1 |  | Y | Y (Ethos records do not have 856 $y) |  |  |  |  | XLD |  | Does not affect migration |
+| 54 |  | Y |  | Y |  | Y |  | ELD |  | Fix before migration |
+| 55 |  | Y |  | Y |  | Y |  | ELD |  |  |
+| 9 |  | Y |  | Y |  |  |  | ELD | Suppressed |  |
+| 4236 |  | Y |  | Y |  |  |  | ELD |  | Fix before migration |
+| 219 |  | Y |  | Y |  |  |  | ELD |  |  |
+| 2 |  | Y |  | Y |  |  |  | ELD / ORR / XLD |  | Fix before migration |
+| 9 |  | Y |  | Y |  |  |  | ELD / XLD |  | Fix before migration |
+| 1 |  | Y |  |  |  | Y |  | ELD |  | Check required |
+| 1403 |  | Y |  |  |  |  |  | ELD | Suppressed | Fix before migration |
+| 12 |  | Y |  |  |  |  |  | ELD | Suppressed | Policy decision required |
+| 803 |  | Y |  |  |  |  |  | ELD | Suppressed |  |
+| 1 |  | Y |  |  |  |  |  | ELD |  | Does not affect migration |
+| 40049 |  | Y |  |  |  |  |  | ELD |  | Fix before migration |
+| 838328 |  | Y |  |  |  |  |  | ELD |  |  |
+| 888 |  | Y |  |  |  |  |  | VDEP | Suppressed | Fix before migration |
+| 216 |  | Y |  |  |  |  |  | VDEP | Suppressed |  |
+| 3212 |  | Y |  |  |  |  |  | XLD | Suppressed | Fix before migration |
+| 25 |  | Y |  |  |  |  |  | XLD | Suppressed | Policy decision required |
+| 16 |  | Y |  |  |  |  |  | XLD | Suppressed |  |
+| 3 |  | Y |  |  |  |  |  | XLD |  | Check required |
+| 48841 |  | Y |  |  |  |  |  | XLD |  | Fix before migration |
+| 6025 |  | Y |  |  |  |  |  | XLD |  |  |
+| 361 |  | Y |  |  |  |  |  |  | Suppressed | Check required |
+| 784 |  | Y |  |  |  |  |  |  | Suppressed | Fix before migration |
+| 13 |  | Y |  |  |  |  |  |  |  | Check required |
+| 1 |  |  | Expected but not present |  |  |  | ? | XLD | Suppressed | Does not affect migration |
+| 1 |  |  | Expected but not present |  |  |  | Resource expected but not present | ORR |  | Check required |
+| 14 |  |  | Expected but not present |  |  |  | Resource expected but not present | XLD |  | Check required |
+| 1 |  |  | Y | Y |  |  |  | XLD |  | Policy decision required |
+| 1 |  |  | Y |  |  |  |  | ELD | Suppressed |  |
+| 2 |  |  | Y |  |  |  |  | ELD |  | Fix before migration |
+| 1470 |  |  | Y |  |  |  |  | ORR |  | Fix before migration |
+| 14470 |  |  | Y |  |  |  |  | ORR |  |  |
+| 84 |  |  | Y |  |  |  |  | XLD | Suppressed |  |
+| 1 |  |  | Y |  |  |  |  | XLD |  | Check required |
+| 62304 |  |  | Y |  |  |  |  | XLD |  | Fix before migration |
+| 398908 |  |  | Y |  |  |  |  | XLD |  |  |
+| 25 |  |  | Y |  |  |  |  |  |  | Check required |
+| 1 |  |  |  | Y |  | Y | Non-BLDSS resource expected but not present | ELD |  | Check required |
+| 1 |  |  |  | Y |  | Y | Non-BLDSS resource expected but not present | ORR |  | Check required |
+| 19 |  |  |  | Y |  | Y | Non-BLDSS resource expected but not present | XLD |  | Check required |
+| 10 |  |  |  | Y |  | Y |  |  | Suppressed |  |
+| 366 |  |  |  | Y |  | Y |  |  |  |  |
+| 16 |  |  |  | Y |  |  | Non-BLDSS resource expected but not present | ELD |  | Check required |
+| 1 |  |  |  | Y |  |  |  | XLD |  | Check required |
+| 23 |  |  |  | Y |  |  |  |  | Suppressed |  |
+| 5 |  |  |  | Y |  |  |  |  |  | Check required |
+| 484 |  |  |  | Y |  |  |  |  |  | Fix before migration |
+| 14241 |  |  |  | Y |  |  |  |  |  |  |
+| 1 |  |  |  |  |  | Y |  |  | Suppressed | Check required |
+| 19 |  |  |  |  |  | Y |  |  |  | Check required |
+| 280 |  |  |  |  |  |  | Analytics |  |  | Fix before migration |
+| 1 |  |  |  |  |  |  | BNB record | XLD | Suppressed | Fix before migration |
+| 1 |  |  |  |  |  |  | BNB record | XLD |  |  |
+| 24 |  |  |  |  |  |  | BNB record |  |  | Policy decision required |
+| 1899275 |  |  |  |  |  |  | BNB record |  |  |  |
+| 169 |  |  |  |  |  |  | Check why there is no resource | ORR |  | Does not affect migration |
+| 1 |  |  |  |  |  |  | Check why there is no resource | XLD | Suppressed | Does not affect migration |
+| 266 |  |  |  |  |  |  | Check why there is no resource | XLD |  | Does not affect migration |
+| 242247 |  |  |  |  |  |  | Check why there is no resource |  | Suppressed | Does not affect migration |
+| 10 |  |  |  |  |  |  | Check why there is no resource |  | Suppressed | Fix before migration |
+| 611121 |  |  |  |  |  |  | Check why there is no resource |  |  | Does not affect migration |
+| 1722 |  |  |  |  |  |  | DSC negative shelfmark |  |  |  |
+| 2 |  |  |  |  |  |  | Resource expected but not present | XLD | Suppressed | Check required |
+| 6 |  |  |  |  |  |  |  | ELD | Suppressed | Does not affect migration |
+| 13 |  |  |  |  |  |  |  | ELD |  | Does not affect migration |
+| 9 |  |  |  |  |  |  |  | ELD |  | Fix before migration |
+| 1 |  |  |  |  |  |  |  | ORR |  | Check required |
+| 3 |  |  |  |  |  |  |  | XLD | Suppressed | Policy decision required |
+| 44337 |  |  |  |  |  |  |  |  | Suppressed | Check required |
+| 6965 |  |  |  |  |  |  |  |  | Suppressed | Does not affect migration |
+| 1 |  |  |  |  |  |  |  |  | Suppressed | Fix before migration |
+| 17 |  |  |  |  |  |  |  |  | Suppressed |  |
+| 17549 |  |  |  |  |  |  |  |  |  | Check required |
+| 82782 |  |  |  |  |  |  |  |  |  | Does not affect migration |
+| 382 |  |  |  |  |  |  |  |  |  | Fix before migration |
+| 11 |  |  |  |  |  |  |  |  |  | Policy decision required |
 
 </details>
 
-Finally, the 176 categories were aggregated into broader categories, as follows:
+Finally, the categories above were aggregated into broader categories, as follows:
 
 | Category | Number of records |
 | -------- | ----------------- |
