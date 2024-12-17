@@ -419,6 +419,6 @@ In this context *No shelfmark* indicates an 852 field without a shelfmark (this 
 | Check individually | 290 |
 | Test records to delete | 1 |
 
-Lists of record IDs for each category can be found in [this folder](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Lists%20of%20record%20IDs/IDs%20for%20records%20with%20links).
+Lists of record IDs for each category can be found in [this folder] (not yet available).
 
 </details>
