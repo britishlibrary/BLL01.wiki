@@ -86,44 +86,32 @@ The records fall into 7 categories:
 
 SFX e-resources enable the BL to provide access to content that the Library does not ingest.
 
-| Number of records | 859 | 959 |
-| --- | --- | --- |
-| 361 | ```=859  \\$aXLD$bejournal$cSFX``` AND ```=859  \\$aELD$bejournal``` | |
-
-</details>
-
-## Summary of criteria
-
-The table below summarises the features _expected_ to be found in records for materials of different types.
-
-<details>
-
-<summary><b>Table of criteria</b> <i>(click to expand)</i></summary>
-
-| Type of material | 852 | 856 | 859 | DRT | Other notes | 
-| ---------------- | --- | --- | --- | --- | ----------- |
-| **Physical material** | Yes<br/>Subfield $c should _not_ contain DRT<br/>Subfield $j should _not_ contain "Digital Store" or "ELD.DS" | No | No | No | |
-| **Material held in a digital store** ||||||
-| Legal deposit e-book (without link) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | No (see below for ELD e-book with link) | `$aELD$bebook` | `$aLD-ebooks` | |
-| Legal deposit e-score | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "ELD.DS" | No | `$aELD$bescore` | `$aLD-escores` | |
-| Legal deposit e-journal (without link) | Yes<br/>Subfield $c does not seem to be present<br/>Subfield $j should start "ELD Digital Store" | No (see below for ELD e-journal with link) | `$aELD$bejournal` | No | |
-| DCW<br/>(material digitised in-house?) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bDCW` | `$aDCW` | |
-| Google books<br/>(material digitised by Google) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | Yes<br/>Subfield $y should contain Google_Books<br/>Subfield $u should be of the form [http://books.google.com/books?vid=BL:A0021507302](http://books.google.com/books?vid=BL:A0021507302) | `$aXLD$bGOOGLEBOOKS` | `$aGOOGLEBOOKS` | 2nd indicator in 856 field seems to be 1 ('version of resource') when 0 ('resource') would be more appropriate |
-| Microsoft digitised books<br/>(material digitised by Microsoft) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bMSD` | `$aMSD` | Some records contain `859 ## $aXLD$bMS Digitised` instead or as well |
-| Playbills | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bPLAYBILL` | `$aPLAYBILL` | |
-| WW1 | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j should start "Digital Store" | No | `$aXLD$bWW1` | `$aWW1` | |
-| **Linked-to material** ||||||
-| Legal deposit e-book (with link) | Sometimes? | Yes<br/>Subfield $x not normally present | `$aELD$bebook` | `$aLD-ebooks` | |
-| Legal deposit e-journal (with link) | Sometimes? | Yes<br/>Subfield $y not normally present<br/>Subfield $x normally contains BLDSS | `$aELD$bejournal` | No | |
-| EThOS<br/>(theses) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j is normally a running number which looks like a print shelfmark, but seems to translate to an index within the EThOS database | Optional | `$aXLD$bEThOS` | `$aETHOS` | No 856 links in EThOS records contain subfield $y |
-| VDEP<br/>(voluntarily deposited material) | Yes<br/>Subfield $c should contain DRT<br/>Subfield $j normally looks like a print shelfmark | Yes | No | `$aVDEP` | All VDEP records are currently suppressed.<br/>Would 859 need adding to make content accessible? |
-| Datasets | No | Yes | `$aXLD$bdatasets` | No | The 859 field appears to have been wrongly added to several records for print material |
-| EU Bookshop | No | Yes<br/>Subfield $y should contain "European Union document" | `$aXLD$bEU Bookshop` | No | |
-| Marcive | No | Yes | `$aXLD$bMarcive` | No | |
-| Web archive | No | Yes<br/>Subfield $y should contain "UK Web Archive" | `$aXLD$bUK Web Archive` | No | |
-| e-journal (not legal deposit) | No | Yes?<br/>Subfield $y not normally present<br/>Subfield $x normally contains BLDSS | `$aXLD$bejournal` or `$aORR$bejournal` | No | |
-| Other ORR material<br/>(online, reading-room only) | No | Yes | `$aORR` with various values for subfield $b | No | |
-| Other XLD material<br/>(online, accessible anywhere) | No | Yes | `$aXLD` with various values for subfield $b | No | |
+| Category | Number of records | FMT | 852 with print shelfmark | 852 with digital store shelfmark | Other 852 | 856 | Other 856 (without $y or $z) | 859 | 959 | FFP |
+| -------- | ----------------- | --- | ------------------------ | -------------------------------- | --------- | --- | ---------------------------- | --- | --- | --- |
+| SFX - Check | 1 | SE | N | N | ```$aBritish Library$bDSC$3Access via link to publishers website 2021-``` | ```$3 $u $xBLDSS``` | N | ```$aXLD$aORR$bejournal``` AND ```$aXLD$bejournal$cSFX``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX - Check | 1 | SE | N | N | N | ```$3 $u $xBLDSS``` | N | ```$aXLD$bejournal$xSFX``` | N | ```$aY$bBLDSS-3PM``` |
+| SFX - Check | 1 | SE | N | Y | N | ```$3 $u $xBLDSS``` AND ```$3 $u $xOA-J``` | N | ```$aELD$bejournal | N | ```$aY$bBLDSS-3PM``` AND ```$aY$bSFX``` |
+| SFX - extra 856 - Check | 1 | SE | N | N | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejournal$cSFX``` | N | ```$aY$bBLDSS-3PM``` |
+| SFX - extra 856 | 2 | SE | N | N | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejournal$cSFX``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX | 13 | SE | N | N | N | ```$3 $u $xBLDSS``` | N | ```$aXLD$bejournal$cSFX``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Digital store - extra 856 - Check | 1 | SE | N | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Digital Store - extra 856 - Check | 1 | SE | N | Y | N | ```$3 $u $xBLDSS``` AND ```$3 $u $xOA-J``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | N | ```$aY$bBLDSS-3PM``` |
+| SFX + Digital Store - extra 856 - Check | 11 | SE | N | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | N | ```$aY$bBLDSS-3PM``` |
+| SFX + Digital store - extra 856 | 51 | SE | N | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Digital store     | 1 | SE | N | Y | N | ```$3 $u $xBLDSS``` | N | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print - extra 856 | 1 | SE | Y | N | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print - extra 856 | 1 | SE | Y | N | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fHeld but not currently received``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print - extra 856 | 6 | SE | Y | N | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejournal$cSFX``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print             | 4 | SE | Y | N | N | ```$3 $u $xBLDSS``` | N | ```$aXLD$bejournal$cSFX``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print + Digital Store - Check | 3 | SE | Y | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` AND ```$aY$bSFX``` |
+| SFX + Print + Digital Store - extra 856 - Check | 1 | SE | Y | Y | ```$aBritish Library$bHMNTS$jDIGITAL STORE``` | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print + Digital Store - extra 856 - Check | 1 | SE | Y | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fHeld but not currently received``` AND ```$aBritish Library$bDSC$j2303.890000``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print + Digital Store - extra 856 - Check | 1 | SE | Y | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | N | ```$aY$bBLDSS-3PM``` |
+| SFX + Print + Digital Store - extra 856 | 20 | SE | Y | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fHeld but not currently received``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print + Digital Store - extra 856 | 265 | SE | Y | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print + Digital store - extra 856 | 3 | SE | Y | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently received``` | ```$aY$bBLDSS-3PM``` |
+| SFX + Print + Digital Store | 1 | BK | Y | Y | N | ```$3 $u $xBLDSS``` | N | ```$aXLD$bejournal$cSFX``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
+|  |
 
 </details>
 
