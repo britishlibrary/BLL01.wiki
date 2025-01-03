@@ -197,7 +197,7 @@ The table below lists the categories found, and the number of records in each.
 
 The full analysis is available to download [as a spreadsheet](https://github.com/britishlibrary/BLL01/blob/d7220a752290f7bd996f0778fb359c33c2f196ff/Reports/Categories%20of%20record/2024-12-15%20-%20Resource%20categories.xlsx) or [in more detail](https://github.com/britishlibrary/BLL01/blob/cd20892d21728f042ebdd3a7394d5d6fe9c6e736/Reports/Categories%20of%20record/2024-12-17%20-%20Analysis%20and%20categorisation%20of%20types%20of%20record.xlsx) .
 
-Lists of record IDs for each category can be found in [this folder] (NOT YET AVAILABLE).
+Lists of record IDs for each category can be found in [Reports/Categories of record/Record IDs by category](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Record%20IDs%20by%20category).
 
 <details>
 
@@ -419,6 +419,6 @@ In this context *No shelfmark* indicates an 852 field without a shelfmark (this 
 | Check individually | 290 |
 | Test records to delete | 1 |
 
-Lists of record IDs for each category can be found in [this folder] (not yet available).
+Lists of record IDs for each category can be found in [Reports/Categories of record/Record IDs by category](https://github.com/britishlibrary/BLL01/tree/main/Reports/Categories%20of%20record/Record%20IDs%20by%20category).
 
 </details>
