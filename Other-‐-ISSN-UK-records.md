@@ -10,6 +10,8 @@ Of these, **33,560 records do not have holdings** (i.e. field 852 is not present
 
 **68,762 records have holdings**
 
+Data can be downloaded as a spreasheet from [Reports/Other/issnuk/ISSN UK records.xlsx](https://github.com/britishlibrary/BLL01/blob/20e3552b4e3dd44d4f36d2417f22f0201458042b/Reports/Other/issnuk/ISSN%20UK%20records.xlsx).
+
 | Filename | Number of records | Value in field 042 | Value in field 985 | 852 field | Notes |
 | --- | --- | --- | --- | --- | --- |
 | m-042_issnuk.mrc | 63424 | ```$aissnuk``` |  | Y | |
