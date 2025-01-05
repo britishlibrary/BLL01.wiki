@@ -1,6 +1,4 @@
-# BLL01 initial analysis
-
-## Fields present
+# Fields present
 
 The table below lists all fields found in BLL01, along with:
 * The number of records in which the field is found
@@ -468,7 +466,7 @@ Invalid field tags are marked with a red exclamation mark ❗
 
 ***
 
-## Count of of invalid and obsolete field tags
+# Count of of invalid and obsolete field tags
 
 The table below lists the number of records, and the number of fields, containing invalid or obsolete fields field tags, broken down into the 18 files which make up the BLL01 export.
 
@@ -498,7 +496,7 @@ See [recommendations](https://github.com/britishlibrary/BLL01/wiki/Recommendatio
 
 ***
 
-## Fields not present
+# Fields not present
 
 The following fields are defined, but are either (a) not used in BLL01, or (b) not exported from Aleph
 
