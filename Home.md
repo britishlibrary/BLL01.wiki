@@ -4,8 +4,8 @@
 
 ### Fields and subfields (general)
 
-- [Fields present](https://github.com/britishlibrary/BLL01/wiki/BLL01-initial-analysis-%E2%80%90-Fields-present#fields-present)
-- [Fields not present](https://github.com/britishlibrary/BLL01/wiki/BLL01-initial-analysis-%E2%80%90-Fields-present#fields-not-present)
+- [Fields present](https://github.com/britishlibrary/BLL01/wiki/Fields-present#fields-present)
+- [Fields not present](https://github.com/britishlibrary/BLL01/wiki/Fields-present#fields-not-present)
 - [Subfields present](https://github.com/britishlibrary/BLL01/wiki/BLL01-initial-analysis-%E2%80%90-subfields-present#subfields-present)
 - [Illegal subfield codes](https://github.com/britishlibrary/BLL01/wiki/BLL01-initial-analysis-%E2%80%90-Subfields-present#illegal-subfield-codes)
 
