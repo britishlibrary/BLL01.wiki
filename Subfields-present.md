@@ -1,6 +1,4 @@
-# BLL01 initial analysis
-
-## Subfields present
+# Subfields present
 
 The table below lists the subfield codes defined for each field, along with the actual subfield codes found to be present in BLL01.
 
@@ -331,7 +329,7 @@ The table below lists the subfield codes defined for each field, along with the 
 
 ***
 
-## Illegal subfield codes
+# Illegal subfield codes
 
 The table below lists all *illegal* subfield codes found in BLL01, along with:
 * The number of records in which the subfield code is found
@@ -1147,7 +1145,7 @@ Only valid fields are considered. Subfield codes present within fields with inva
 
 ***
 
-### Count of of illegal subfield codes
+## Count of of illegal subfield codes
 
 The table below lists the number of records, and the number of fields, containing illegal subfield codes, broken down into the 18 files which make up the BLL01 export.
 
