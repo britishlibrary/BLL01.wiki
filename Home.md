@@ -20,3 +20,7 @@ All data is available to download in the spreadsheet [2024-09-23 - BLL01 initial
 
 - [Analysis of types of resources (by access method)](https://github.com/britishlibrary/BLL01/wiki/Analysis-of-types-of-resource)
 - [852, sublibrary and collection codes](https://github.com/britishlibrary/BLL01/wiki/Holdings-%E2%80%90-Analysis-of-852-holdings-fields)
+
+### Other
+
+- [ISSN UK records](https://github.com/britishlibrary/BLL01/wiki/Other-%E2%80%90-ISSN-UK-records)
