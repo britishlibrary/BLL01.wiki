@@ -18,5 +18,5 @@ All data is available to download in the spreadsheet [2024-09-23 - BLL01 initial
 
 ### Holdings
 
-- [Digital resource analysis](https://github.com/britishlibrary/BLL01/wiki/Digital-resource-analysis)
+- [Analysis of types of resources (by access method)](https://github.com/britishlibrary/BLL01/wiki/Analysis-of-types-of-resource)
 - [852, sublibrary and collection codes](https://github.com/britishlibrary/BLL01/wiki/Holdings-%E2%80%90-Analysis-of-852-holdings-fields)
