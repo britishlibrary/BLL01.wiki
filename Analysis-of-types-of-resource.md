@@ -306,4 +306,4 @@ The following values were found in field 859. Erroneous values are marked with a
 
 ## References
 
-> Ex Libris. (n.d.). Ex Libris knowledge center. Retrieved from Physical to Electronic (P2E) processing : [https://knowledge.exlibrisgroup.com/Alma/Implementation_and_Migration/Migration_Guides_and_Tutorials/Physical_to_Electronic_(P2E)_processing](https://knowledge.exlibrisgroup.com/Alma/Implementation_and_Migration/Migration_Guides_and_Tutorials/Physical_to_Electronic_(P2E)_processing)
+**Ex Libris. (n.d.)**. _Ex Libris knowledge center_. Retrieved from 'Physical to Electronic (P2E) processing' : [https://knowledge.exlibrisgroup.com/Alma/Implementation_and_Migration/Migration_Guides_and_Tutorials/Physical_to_Electronic_(P2E)_processing](https://knowledge.exlibrisgroup.com/Alma/Implementation_and_Migration/Migration_Guides_and_Tutorials/Physical_to_Electronic_(P2E)_processing)
