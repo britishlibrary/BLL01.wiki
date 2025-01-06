@@ -170,19 +170,19 @@ Rows marked 🆗 have been fixed
 | 0N0 | 1 | Move to 040 | | Sent to Jo Harris 2025-01-06 |
 | 1X0 | 2 | Move to 100 | Check name heading |
 | 24X | 1 | Move to 264 [manufacture] | |
-| 49X | 1 | Move to 490 | |
-| 50X | 1 | Move to 500 | |
+| 49X | 1 | Move to 490 | | Sent to Jo Harris 2025-01-06 |
+| 50X | 1 | Move to 500 | | Sent to Jo Harris 2025-01-06 |
 | 5X0 🆗 | 1 | Delete (duplicates 500) | | WR 2412-0257 |
-| 65X | 1 | Move to 650 | |
-| 6X0 | 1 | Move to 600 | |
-| 6XX | 1 | Move to 651 | |
+| 65X | 1 | Move to 650 | | Sent to Jo Harris 2025-01-06 |
+| 6X0 | 1 | Move to 600 | | Sent to Jo Harris 2025-01-06 |
+| 6XX | 1 | Move to 651 | | Sent to Jo Harris 2025-01-06 |
 | 7KX 🆗 | 1 | Delete | Corrupt ; impossible to tell what was intended | WR 2412-0257 |
-| 7O0 | 1 | Move to 700 | |
-| 83X | 1 | Move to 830 | |
-| 88X | 1 | Move to 880 | |
+| 7O0 | 1 | Move to 700 | | Sent to Jo Harris 2025-01-06 |
+| 83X | 1 | Move to 830 | | Sent to Jo Harris 2025-01-06 |
+| 88X | 1 | Move to 880 | | Sent to Jo Harris 2025-01-06 |
 | 8XX 🆗 | 1 | Delete | Contains system number | WR 2412-0257 |
 | A00 | 1 | Move to 100 and amend subfield codes | $i should be $a ; check name heading and indicators |
-| A36 | 1 | Move to 336 | |
+| A36 | 1 | Move to 336 | | Sent to Jo Harris 2025-01-06 |
 | AAW | 5 | Move to 985 | Text of note corrupted ; should start "Awaiting" <br/>e.g. ```=AAW  ai$ting NetCat DDC``` should be ```=985  \\$aAwaiting NetCat DDC```|
 | ABS | 6 | Move to 985 | Text of note corrupted ; should start "BSR Backlog" <br/>e.g. ```=ABS  R\$Backlog project``` should be ```=985  \\$aBS  R Backlog project``` |
 | AIT | 1 | Move to 985 | Text of note corrupted ; should start "Awaiting" |
@@ -191,34 +191,34 @@ Rows marked 🆗 have been fixed
 | AUK | 5 | 016975682 - Recover publication information and copy to 264 ;<br/>Delete | Corrupt ; some contents may be 042 codes |
 | AY0 🆗 | 1 | Delete | Field corrupted ; contains BISAC heading which is already present in 650 | WR 2412-0257 |
 | AY2 🆗 | 1 | Delete | Corrupt ; impossible to tell what was intended | WR 2412-0257 |
-| AYD | 3 | Move to SID | |
+| AYD | 3 | Move to SID | | Sent to Jo Harris 2025-01-06 |
 | AYX 🆗 | 16 | Delete | Corrupt ; impossible to tell what was intended | WR 2412-0257 |
 | BOO | 3 | 013461142 - May be a FIN field ? ;<br/>others - Delete | "Book" ? |
 | CXX | 1 | Check whether this is ESTC citaion number belonging at end of 510 field | |
-| D42 | 1 | Move to 042 | |
-| DRS | 1 | Move to DRT | |
+| D42 | 1 | Move to 042 | | Sent to Jo Harris 2025-01-06 |
+| DRS | 1 | Move to DRT | | Sent to Jo Harris 2025-01-06 |
 | DSC 🆗 | 3 | Delete | 2 fields contain system numbers ; one is a corrupt duplicate 337 | WR 2412-0257 |
-| E60 | 1 | Move to 264 | |
+| E60 | 1 | Move to 264 | | Sent to Jo Harris 2025-01-06 |
 | EBU 🆗 | 1 | Delete | Corrupt FIN field ; valid FIN field also present | WR 2412-0257 |
-| EEX | 1 | Move to 852 | |
+| EEX | 1 | Move to 852 | | Sent to Jo Harris 2025-01-06 |
 | FFI 🆗 | 1 | Delete | Corrupt FIN field ; valid FIN field also present | WR 2412-0257 |
 | FID 🆗 | 1 | Delete | Corrupt FIN field ? | WR 2412-0257 |
 | IRA | 1 | Delete ; add 651 for 'Persepolis' | Corrupt |
 | ITM | 67 | ❓ | ITM field should not be present in Bib record |
 | LOC 🆗 | 5 | Delete | Contains shelfmarks also present in 852 | WR 2412-0257 |
-| M42 | 1 | Move to 042 | |
+| M42 | 1 | Move to 042 | | Sent to Jo Harris 2025-01-06 |
 | MUL | 4304 | ❓  | |
 | O40 🆗 | 1 | Delete | Possibly corrupt 040 ; 040 field itself also appears to be corrupt | WR 2412-0257 |
 | OSS 🆗 | 1 | Delete | | WR 2412-0257 |
-| P40 | 1 | Move to 040 | |
-| PFI | 1 | Delete | Corrupt FIN field ; valid FIN field also present | 
+| P40 | 1 | Move to 040 | | Sent to Jo Harris 2025-01-06 |
+| PFI 🆗 | 1 | Delete | Corrupt FIN field ; valid FIN field also present | WR 2412-0257 |
 | PST | 82 | ❓ | Seems to be a variation on 852 e.g. ```=PST  4\$6Available$3Book$aBritish Library$bHMNTS$j20030.h.36.$n4$0Z30$4Humanities$1000084537000010$oBOOK$d01$fN$rBLL60-000089362``` <br/> ```=PST  4\$3Book$bHMNTS$eOR$4Humanities$oBOOK$d01$fN``` |
-| SAT | 1 | Move to STA | |
+| SAT | 1 | Move to STA | | Sent to Jo Harris 2025-01-06 |
 | SBL | 5 | ❓ | Only seems to occur in records containing PST |
-| SFO | 1 | Move to SRC | |
+| SFO | 1 | Move to SRC | | Sent to Jo Harris 2025-01-06 |
 | SMS | 181 | ❓ | All fields have the form ```=SMS  \\$aNumber in shelfmark sequence is CLE.2/2007.a.187``` <br/>Shelfmark also given in 852 ; all shelfmarks begin CLE. |
 | SRB 🆗 | 2 | Delete | | WR 2412-0257 |
-| STC | 1 | Move to SRC  | |
+| STC | 1 | Move to SRC  | | Sent to Jo Harris 2025-01-06 |
 | STS | 7 | 013711969, 018716076 - Move to STA ;<br/>others - ❓ | Only seems to occur in records containing PST |
 | TAG 🆗 | 135 | Delete | Artefact from Macro | WR 2412-0257 |
 | TEM 🆗 | 2 | Delete | | WR 2412-0257 |
