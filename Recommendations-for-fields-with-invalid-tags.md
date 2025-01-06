@@ -64,7 +64,7 @@ Rows marked 🆗 have been fixed
 | 553 | 1 | Move to 530 | | Sent to Jo Harris 2025-01-06 |
 | 557 🆗 | 1 | Delete | Whole record needs attention | WR 2412-0193 | 
 | 560 | 1 | Move to 562 | 562 should be in holdings record |
-| 564 | 1 | Move to 546 | |
+| 564 | 1 | Move to 546 | | Sent to Jo Harris 2025-01-06 |
 | 589 | 7 | Move to 985 ? | |
 | 593 | 40 | Could be translated and moved to 546 | Contains language note written in Turkish |
 | 602 | 1 | Move to 600 | Check indicators |
@@ -95,79 +95,79 @@ Rows marked 🆗 have been fixed
 | 644 | 2 | Move to 655 | |
 | 645 | 2 | Move to 655 | |
 | 646 | 2 | Move to 655 | |
-| 649 | 5 | 001459248, 003165912, 004147592 - Move to 655 ;<br/>003283716, 004112802 - Move to 650 | |
-| 659 | 4 | 015694240 - Delete ;<br/>others - Move to 650 | |
-| 660 | 2 | 002663428 - Move to 600 ;<br/>020416714 - Move to 650 | |
-| 661 | 5 | Move to 651 | |
-| 664 | 1 | Move to 264 | |
+| 649 | 5 | 001459248, 003165912, 004147592 - Move to 655 ;<br/>003283716, 004112802 - Move to 650 | | SOME Sent to Jo Harris 2025-01-06 |
+| 659 | 4 | 015694240 - Delete ;<br/>others - Move to 650 | | SOME Sent to Jo Harris 2025-01-06 |
+| 660 | 2 | 002663428 - Move to 600 ;<br/>020416714 - Move to 650 | | Sent to Jo Harris 2025-01-06 |
+| 661 | 5 | Move to 651 | | Sent to Jo Harris 2025-01-06 |
+| 664 | 1 | Move to 264 | | Sent to Jo Harris 2025-01-06 |
 | 666 | 1 | Move to 655 | |
-| 670 | 3 | Move to 600 | |
+| 670 | 3 | Move to 600 | | Sent to Jo Harris 2025-01-06 |
 | 687 | 1 | Move to 648 | Check indicators |
-| 691 | 4 | Move to 651 | |
+| 691 | 4 | Move to 651 | | Sent to Jo Harris 2025-01-06 |
 | 695 🆗 | 2 | Delete | Possibly find equivalent 6XX authorised headings? | WR 2412-0193 | 
 | 696 🆗 | 1 | Delete | Name headings, also present in 700 | WR 2412-0193 | 
 | 698 🆗 | 1 | Delete | Whole record needs attention | WR 2412-0193 | 
 | 699 🆗 | 42 | Delete | All fields have the form ```=699  04$anea99 01``` | WR 2412-0193 | 
-| 701 | 2 | Move to 710 | |
-| 712 | 2 | Move to 710 ? | |
+| 701 | 2 | Move to 710 | | Sent to Jo Harris 2025-01-06 |
+| 712 | 2 | Move to 710 | | Sent to Jo Harris 2025-01-06 |
 | 713 🆗 | 1 | Delete | Duplicates 710 | WR 2412-0193 | 
 | 724 | 1 | Move to 246 | Check punctuation between subfields |
 | 741 | 43 | Move to 246 or 740 | Check indicators |
-| 742 | 3 | Move to 246 | |
+| 742 | 3 | Move to 246 | | Sent to Jo Harris 2025-01-06 |
 | 743 | 10 | Move to 740 | 246 may be appropriate in some cases |
-| 745 | 7 | Move to 740 | |
-| 749 | 1 | Move to 246 | |
-| 750 | 1 | Move to 650 | |
+| 745 | 7 | Move to 740 | | Sent to Jo Harris 2025-01-06 |
+| 749 | 1 | Move to 246 | | Sent to Jo Harris 2025-01-06 |
+| 750 | 1 | Move to 650 | | Sent to Jo Harris 2025-01-06 |
 | 761 🆗 | 1751 | Delete | Series titles in Hungarian, sometimes with variant spellings; seem to be already represented in 490 | WR 2412-0193 | 
-| 782 | 1 | Move to 780 | |
+| 782 | 1 | Move to 780 | | Sent to Jo Harris 2025-01-06 |
 | 797 🆗 | 1 | Delete ? | Contains title of project. Relationship between resource and project unclear. | WR 2412-0193 | 
 | 820 🆗 | 2 | Delete | Series title present in 490 | WR 2412-0193 | 
 | 833 🆗 | 1 | Delete | Series title present in 490 | WR 2412-0193 | 
-| 888 | 15 | Move to 880 | |
+| 888 | 15 | Move to 880 | | Sent to Jo Harris 2025-01-06 |
 | 889 | 204213 | ❓  | |
 | 890 🆗 | 10 | Delete | Title followed by LC control number in subfield $i. Appears to be Library of Congress local field. | WR 2412-0193 | 
 | 891 🆗 | 29 | Delete ? | | WR 2412-0193 | 
 | 895 | 2 | 019250248 - Convert to 562 and move to holdings record ;<br/>007070841 - Move to 985 | |
 | 896 🆗 | 1 | Delete | Appears to duplicate 856, but with incorrect ISSN | WR 2412-0193 | 
 | 897 🆗 | 1 | Delete | Duplicates 852 | WR 2412-0193 | 
-| 898 | 2 | 021211784 - Move to 880 ;<br/>019266805 - Move to 985 | |
+| 898 | 2 | 021211784 - Move to 880 ;<br/>019266805 - Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 900 | 41 | ❓  017960966, 018243925, 020252450 - contain Vendor ID ;<br/>008958576 - unclear ;<br/>others - Delete; check whether some can be converted to 700 | Mostly Hungarian |
 | 901 | 2 | Move to 957; move to holdings record | |
 | 902 | 1 | ❓  | =902  \\$aDate before which claim should not be made: 20160222 |
-| 904 | 2 | 013114849 - Move to 042 ;<br/>017551606 - Delete (duplicates 504) | |
+| 904 | 2 | 013114849 - Move to 042 ;<br/>017551606 - Delete (duplicates 504) | | SOME Sent to Jo Harris 2025-01-06 |
 | 906 🆗 | 475 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
-| 908 | 1 | Move to 985 | |
+| 908 | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 910 | 51 | Mostly delete; check whether some can be converted to 710 | Mostly Hungarian |
 | 919 🆗 | 5 | Delete | | WR 2412-0208 |
 | 920 🆗 | 3 | Delete | | WR 2412-0208 |
 | 922 🆗 | 24 | Delete | | WR 2412-0208 |
 | 923 🆗 | 275 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
 | 925 🆗 | 421 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
-| 930 | 2 | Move to 740 | |
+| 930 | 2 | Move to 740 | | Sent to Jo Harris 2025-01-06 |
 | 931 🆗 | 1 | Delete | Duplicates 580 | WR 2412-0208 |
 | 935 🆗 | 1 | Delete | | WR 2412-0208 |
 | 936 | 142 | ❓ | |
 | 938 | 963 | ❓ | Aquisitions data ? |
-| 940 | 1 | Move to 985 | |
+| 940 | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 948 🆗 | 4252 | Delete | OCLC local field ? ```=948  \\$hNO HOLDINGS IN BLX - 1 OTHER HOLDINGS``` | WR 2412-0208 |
-| 949 | 1 | Move to 959 | |
+| 949 | 1 | Move to 959 | | Sent to Jo Harris 2025-01-06 |
 | 951 🆗 | 1 | Delete | Duplicates 651 | WR 2412-0208 |
 | 952 | 1 | Move to 852 | Check that this is in holdings record |
 | 953 🆗 | 3 | Delete | | WR 2412-0208 |
-| 956 | 8 | 019125159 - Move to 957 ;<br/>013443829, 017673558 - Delete (duplicates 957) ;<br/>013362710, 013367846 - Delete (table of contents link) ;<br/>others - Move to 985 | |
-| 965 | 1 | Move to 985 | |
+| 956 | 8 | 019125159 - Move to 957 ;<br/>013443829, 017673558 - Delete (duplicates 957) ;<br/>013362710, 013367846 - Delete (table of contents link) ;<br/>others - Move to 985 | | SOME Sent to Jo Harris 2025-01-06 |
+| 965 | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 981 🆗 | 3 | Delete | | WR 2412-0208 |
 | 984 🆗 | 3 | Delete | | WR 2412-0208 |
-| 986 | 7 | 020446566 - Delete ;<br/>others - Move to 985 | |
+| 986 | 7 | 020446566 - Delete ;<br/>others - Move to 985 | | SOME Sent to Jo Harris 2025-01-06 |
 | 987 🆗 | 28 | Delete | | WR 2412-0208 |
 | 991 🆗 | 45 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
 | 993 🆗 | 1 | Delete | | WR 2412-0208 |
 | 994 🆗 | 4521 | Delete | OCLC local field ? ```=994  \\$aZ0$bBLX```| WR 2412-0208 |
-| 995 | 1 | Move to 985 | |
-| 998 | 2 | Move to 985 | |
+| 995 | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
+| 998 | 2 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 999 | 353 | 013946101, 013947106, 013947251, 013948189 - Move to LEO ;<br/>others - Delete | Mostly Hungarian |
 | 02X | 2 | Move to 020 $x | |
-| 0N0 | 1 | Move to 040 | |
+| 0N0 | 1 | Move to 040 | | Sent to Jo Harris 2025-01-06 |
 | 1X0 | 2 | Move to 100 | Check name heading |
 | 24X | 1 | Move to 264 [manufacture] | |
 | 49X | 1 | Move to 490 | |
