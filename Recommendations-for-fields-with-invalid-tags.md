@@ -15,53 +15,53 @@ Rows marked 🆗 have been fixed
 | 098 | 12 | Check shelfmarks/holdings | Contains Maps shelfmark. Check that this is represented in holdings |
 | 099 🆗 | 2 | Delete | | WR 2412-0181 | 
 | 101 🆗 | 1 | Delete | Duplicate of 001 | WR 2412-0193 | 
-| 102 | 1 | Move to 110 | |
-| 112 | 5 | 001103398, 019396805 - Delete ;<br/>001805217, 002255776 003057840 - Move to 110 | 001103398, 019396805 duplicate 111 fields already in record |
+| 102 | 1 | Move to 110 | | Sent to Jo Harris 2025-01-06 |
+| 112 | 5 | 001103398, 019396805 - Delete ;<br/>001805217, 002255776 003057840 - Move to 110 | 001103398, 019396805 duplicate 111 fields already in record | Sent to Jo Harris 2025-01-06 |
 | 114 | 1 | Amend heading and move to 110 | Subfield $a missing start and converted to $9 <br/>```=114  68$9955ted States.``` |
-| 120 | 2 | Move to 110 | |
+| 120 | 2 | Move to 110 | | Sent to Jo Harris 2025-01-06 |
 | 143 | 1 | Move to 130 | Also check form of heading |
-| 146 | 1 | Move to 246 | |
-| 150 | 2 | Move to 650 | |
-| 151 | 5 | Move to 651 | |
-| 160 | 1 | Move to 600 | |
+| 146 | 1 | Move to 246 | | Sent to Jo Harris 2025-01-06 |
+| 150 | 2 | Move to 650 | | Sent to Jo Harris 2025-01-06 |
+| 151 | 5 | Move to 651 | | Sent to Jo Harris 2025-01-06 |
+| 160 | 1 | Move to 600 | | Sent to Jo Harris 2025-01-06 |
 | 161 🆗 | 1 | Delete | Contains copy of 008 | WR 2412-0193 | 
 | 169 | 1 | Amend heading and move to 100 | Subfield $a missing start and converted to $9 <br/>```=169  49$220ssely, Jean-Pierre.```|
-| 170 | 2 | 000823360 - Move to 700 ;<br/>002137032 - Move to 710 | |
-| 180 | 1 | Move to 020 | |
+| 170 | 2 | 000823360 - Move to 700 ;<br/>002137032 - Move to 710 | | Sent to Jo Harris 2025-01-06 |
+| 180 | 1 | Move to 020 | | Sent to Jo Harris 2025-01-06 |
 | 201 🆗 | 1 | Delete | May be a corrupt 005? | WR 2412-0193 | 
-| 202 | 1 | Move to 020 | |
-| 205 | 2 | Move to 250 | |
-| 220 | 1 | Move to 222 | |
-| 225 | 7 | Move to 255 | |
+| 202 | 1 | Move to 020 | | Sent to Jo Harris 2025-01-06 |
+| 205 | 2 | Move to 250 | | Sent to Jo Harris 2025-01-06 |
+| 220 | 1 | Move to 222 | | Sent to Jo Harris 2025-01-06 |
+| 225 | 7 | Move to 255 | | Sent to Jo Harris 2025-01-06 |
 | 230 | 11 | 015284653 - Delete ;<br/>Others - Move to 264 | Add $a before moving to 264 |
 | 234 | 1 | Move to 264 [distributor] | |
-| 236 | 2 | Move to 246 | |
+| 236 | 2 | Move to 246 | | Sent to Jo Harris 2025-01-06 |
 | 248 | 1 | Whole record needs attention; see [https://trepo.tuni.fi/handle/10024/67823](https://trepo.tuni.fi/handle/10024/67823) | |
 | 249 | 3 | Probably move to 246, but consider each individually | | 
-| 266 | 1 | Move to 246 | | 
+| 266 | 1 | Move to 246 | | Sent to Jo Harris 2025-01-06 |
 | 269 | 357 | Move to EXP | All fields have the form ```=269  \\$aX$d20140125```<br/>Appears to be EXP field | 
-| 288 | 1 | Move to 880 | | 
+| 288 | 1 | Move to 880 | | Sent to Jo Harris 2025-01-06 |
 | 294 | 1 | Move to 264 | Remove equivalent 264 without $3 | 
 | 299 🆗 | 24 | Delete ? | All fields have the form ```=299  \\$aLA``` or  ```=299  \\$aPP``` | WR 2412-0193 | 
 | 326 | 1 | Merge with 362 | |
-| 330 | 1 | Move to 300 | |
-| 360 | 2 | 004529951 - Move to 340 ;<br/>011115789 - Move to 362 | |
+| 330 | 1 | Move to 300 | | Sent to Jo Harris 2025-01-06 |
+| 360 | 2 | 004529951 - Move to 340 ;<br/>011115789 - Move to 362 | | Sent to Jo Harris 2025-01-06 |
 | 364 | 1 | Move to 264 [copyright] | |
 | 393 🆗 | 1 | Delete | | WR 2412-0193 | 
 | 407 | 1 | Contains corrupted 040 ; amend and move to 040 | |
 | 430 | 1 | Move to 730 | Contains series title in which work was originally published |
 | 435 | 186 | Delete | Contains dimensions ; duplicates 300 $c |
-| 449 | 1 | Move to 490 | |
-| 450 | 1 | Move to 650 | |
-| 460 | 3 | 012990580 - Move to 264 ;<br/>013637426 - Move to 546 ;<br/>016214113 - Move to 490 | |
+| 449 | 1 | Move to 490 | | Sent to Jo Harris 2025-01-06 |
+| 450 | 1 | Move to 650 | | Sent to Jo Harris 2025-01-06 |
+| 460 | 3 | 012990580 - Move to 264 ;<br/>013637426 - Move to 546 ;<br/>016214113 - Move to 490 | | Sent to Jo Harris 2025-01-06 |
 | 488 🆗 | 1 | Delete | Duplicates 490 | WR 2412-0193 | 
-| 489 | 1 | Move to 490 | |
-| 491 | 11 | 016144479, 019984727 - Delete (duplicates 490) ;<br/>others - Move to 490 | |
+| 489 | 1 | Move to 490 | | Sent to Jo Harris 2025-01-06 |
+| 491 | 11 | 016144479, 019984727 - Delete (duplicates 490) ;<br/>others - Move to 490 | | SOME Sent to Jo Harris 2025-01-06 |
 | 499 🆗 | 1 | Delete | May be number within series, but no series title given | WR 2412-0193 | 
 | 519 | 1813 | Delete ? | All fields have the form ```=519  \\$aBOS``` or  ```=519  \\$aSCP``` or  ```=519  \\$aUCA```<br/>018644520 contains 'BOSG'<br/>Many records contain more than one 519  |
-| 531 | 3 | Move to 500 | |
+| 531 | 3 | Move to 500 | | Sent to Jo Harris 2025-01-06 |
 | 551 | 3 | 000339227 - Move to 510 ;<br/>004922439 - Find equivalent 651 ;<br/>015263951 - Move to 562 | 562 should be in holdings record |
-| 553 | 1 | Move to 530 | |
+| 553 | 1 | Move to 530 | | Sent to Jo Harris 2025-01-06 |
 | 557 🆗 | 1 | Delete | Whole record needs attention | WR 2412-0193 | 
 | 560 | 1 | Move to 562 | 562 should be in holdings record |
 | 564 | 1 | Move to 546 | |
