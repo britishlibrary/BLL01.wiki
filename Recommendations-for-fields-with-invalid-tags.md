@@ -223,11 +223,11 @@ Rows marked 🆗 have been fixed
 | TAG 🆗 | 135 | Delete | Artefact from Macro | WR 2412-0257 |
 | TEM 🆗 | 2 | Delete | | WR 2412-0257 |
 | TXX 🆗 | 1 | Delete | | WR 2412-0257 |
-| U60 | 1 | Move to 264 | |
+| U60 | 1 | Move to 264 | | Sent to Jo Harris 2025-01-06 |
 | USS | 1 | Contains scale statement - copy to 255 | |
 | X01 🆗 | 5 | Delete | Contains system number | WR 2412-0257 |
 | X03 🆗 | 1 | Delete | Corrupt 003 ; valid 003 also present | WR 2412-0257 |
 | X10 | 2 | Move to 510 | Remove corrupt data |
 | XX1 🆗 | 1 | Delete | Contains system number | WR 2412-0257 |
 | XXX | 1 | Move to 650 | Contains partially corrupted FAST heading ; tag has ended up at the end of a different field |
-| YYY | 1 | Move to 985 | |
+| YYY | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
