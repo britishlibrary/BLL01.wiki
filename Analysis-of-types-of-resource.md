@@ -177,6 +177,9 @@ In all cases, some of the links may need re-formatting to match the structure cu
 
 ## Links present in holdings records
 
+> [!IMPORTANT]
+> Record 019988655 needs to be added to the list below. This contains ```=856  40$ahttp://www.springer.com/gb```. The link was added to record after the initial analysis was run.
+
 In addition to the above, there are 581 instances of field 856 in 574 records  in BLL60. A significant proportion of these are either erroneous links, or duplicates of links also present in the parent bibliographic record.
 
 It may therefore be sensible to transfer _all_ instance of field 856 to BLL01 _before_ migration.
