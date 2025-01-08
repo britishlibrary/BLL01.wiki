@@ -157,6 +157,9 @@ Links present in field 856 in BLL01 fall into one of the following categories:
 > [!IMPORTANT]
 > It is not clear from Ex Libris documentation whether links for related resources or alternative formats (categories 4 and 3) are expected to be transformed using the p2e process, or whether such links might display as actionable links in the catalogue if not transformed using p2e. We need to find out, and make a decision as to how to deal with these links.
 
+
+***
+
 ### Links without subfield $y
 
 Category 6, above, contains records with links which look useful, but which lack subfield $y. We should consider whether we want to retain these links.
@@ -259,6 +262,9 @@ SFX e-resources enable the BL to provide access to content that the Library does
 | SFX + Print + Digital store - extra 856 | 3 | SE | Y | Y | N | ```$3 $u $xBLDSS``` | Y | ```$aXLD$bejouarnal$cSFX``` AND ```$aELD$bejournal``` | ```$fCurrently received``` | ```$aY$bBLDSS-3PM``` |
 | SFX + Print + Digital Store | 1 | BK | Y | Y | N | ```$3 $u $xBLDSS``` | N | ```$aXLD$bejournal$cSFX``` | ```$fCurrently available``` | ```$aY$bBLDSS-3PM``` |
 |  |
+
+
+***
 
 ## Values found in field 859
 
