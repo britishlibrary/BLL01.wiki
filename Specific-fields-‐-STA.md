@@ -40,7 +40,7 @@ This _is_ a duplicate of 020977606, but _not_ of 020977604.
 
 ## Invalid fields
 
-There are 379 distinct values in STA fields within BLL01. Of these, 20 are invalid and _must_ be amended, while a futher 229 could usefully be amended to ensure consistency across all STA fields.
+Excluding the records listed in the previous section, there are 376 distinct values in STA fields within BLL01. Of these, 19 are invalid and _must_ be amended, while a futher 227 could usefully be amended to ensure consistency across all STA fields.
 
 <details>
 
@@ -65,8 +65,25 @@ There are 379 distinct values in STA fields within BLL01. Of these, 20 are inval
 | ```=STA  ## $aSUPPRESSED$bvdep``` | ```=STA  ## $aSUPPRESSED$bVDEP```= | 17 | 017909210, 017909202, 017909271, 017909299, 018822437, 017909285, 017909320, 017909325, 017909232, 017909314, 017909303, 017909335, 017909238, 017909222, 017909280, 017909301, 018822421 |
 | ```=STA  ## $aSUPPRESSED$bVoluntary Deposit``` | ```=STA  ## $aSUPPRESSED$bVDEP```= | 5 | 017873807, 019551435, 017873964, 019547748, 018004277 |
 | ```=STA  ## $aSUPPRESSED$bVoluntary deposit``` | ```=STA  ## $aSUPPRESSED$bVDEP```= | 2 | 018623062, 020499997 |
-| ```=STA  ## $bDatabase``` | ```=STA  ## $aSUPPRESSED$bDatabase``` | 1 | 015628804 |
 | ```=STA  ## $bPreliminary Record``` | ```=STA  ## $aSUPPRESSED$bPreliminary record```= | 74 | 014054426, 013952542, 014055304, 013887201, 013825024, 014275229, 013952445, 014054490, 014015149, 014055721, 014054262, 013952198, 014058089, 013949689, 013952211, 014058316, 013952437, 014054241, 013949696, 013952503, 014015011, 014054293, 013949399, 014055312, 014055735, 014058147, 014099976, 013952231, 013797803, 014058513, 013796770, 014053989, 013817252, 013798462, 014017573, 014015138, 013887576, 013952041, 013952555, 013949868, 013952240, 013797237, 014055753, 013952191, 014054505, 013797249, 014466485, 014055254, 013949385, 013949659, 014055658, 014054014, 014058156, 014313115, 014308364, 013823204, 013952474, 014014905, 013952247, 013949220, 013808931, 013949244, 013949375, 014017172, 014014997, 014017283, 014055705, 014017479, 014055321, 013952533, 014101629, 014054318, 014054229, 014101664 |
 | ```=STA  1# $aSUPPRESSED$bAcquisitions use only``` | ```=STA  ## $aSUPPRESSED$bAcquisitions use only``` | 1 | 020500151 |
 
 </details>
+
+There are also 8 values in the STA field which suggest that the record could be deleted.
+
+| STA field | Number of records | Record IDs |
+| --------- | ----------------- | ---------- |
+| =STA  ## $aSUPPRESSED$bDe-accesioned | 2 | 000590044, 009777525 |
+| =STA  ## $aSUPPRESSED$bDeaccessioned | 2 | 005570732, 005569675 |
+| =STA  ## $aSUPPRESSED$bDe-accessioned | 9 | 019896726, 002639846, 008877835, 014934146, 020846947, 018156008, 020826215, 002639842, 009777526 |
+| =STA  ## $aSUPPRESSED$bDe-Accessioned | 1 | 003726768 |
+| =STA  ## $aSUPPRESSED$bDE-ACCESSIONED | 1 | 003726779 |
+| =STA  ## $aSUPPRESSED$bdelete | 5 | 017853230, 017853225, 017853079, 017853220, 017853235 |
+| =STA  ## $aSUPPRESSED$bDiscard | 2 | 016710183, 019476075 |
+| =STA  ## $aSUPPRESSED$bNo longer required,  new record created Jan 2020 | 22 | 013178267, 015694938, 015171707, 013458599, 015689399, 013667562, 015120823, 015689493, 015689516, 013220321, 015694956, 015171755, 015689557, 015689588, 014277601, 015120084, 014485434, 015694850, 015120276, 015176987, 013667520, 013731631 |
+
+
+A list of records for which the STA field could usefully be amended can be downloaded from [Reports/Specific fields/STA/STA fields to amend (optional).tsv](https://github.com/britishlibrary/BLL01/blob/e93c9f26df85216ad76dc60865aa9b2c8bbca26a/Reports/Specific%20fields/STA/STA%20fields%20to%20amend%20(optional).tsv).
+
+A full analysis of STA fields can be downloaded from [Reports/Specific fields/STA/STA.xlsx](https://github.com/britishlibrary/BLL01/blob/e93c9f26df85216ad76dc60865aa9b2c8bbca26a/Reports/Specific%20fields/STA/STA.xlsx).
