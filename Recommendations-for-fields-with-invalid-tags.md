@@ -137,7 +137,7 @@ Rows marked 🆗 have been fixed
 | 904 | 2 | 013114849 - Move to 042 ;<br/>017551606 - Delete (duplicates 504) | | SOME Sent to Jo Harris 2025-01-06 |
 | 906 🆗 | 475 | Delete | Appears to be Library of Congress local field. | WR 2412-0208 |
 | 908 | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
-| 910 | 51 | Mostly delete; check whether some can be converted to 710 | Mostly Hungarian |
+| 910 | 51 | Delete | Mostly Hungarian |
 | 919 🆗 | 5 | Delete | | WR 2412-0208 |
 | 920 🆗 | 3 | Delete | | WR 2412-0208 |
 | 922 🆗 | 24 | Delete | | WR 2412-0208 |
@@ -146,7 +146,7 @@ Rows marked 🆗 have been fixed
 | 930 | 2 | Move to 740 | | Sent to Jo Harris 2025-01-06 |
 | 931 🆗 | 1 | Delete | Duplicates 580 | WR 2412-0208 |
 | 935 🆗 | 1 | Delete | | WR 2412-0208 |
-| 936 | 142 | ❓ | |
+| 936 | 142 | Delete | |
 | 938 | 963 | ❓ | Aquisitions data ? |
 | 940 | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 948 🆗 | 4252 | Delete | OCLC local field ? ```=948  \\$hNO HOLDINGS IN BLX - 1 OTHER HOLDINGS``` | WR 2412-0208 |
@@ -166,7 +166,7 @@ Rows marked 🆗 have been fixed
 | 995 | 1 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 998 | 2 | Move to 985 | | Sent to Jo Harris 2025-01-06 |
 | 999 | 353 | 013946101, 013947106, 013947251, 013948189 - Move to LEO ;<br/>others - Delete | Mostly Hungarian |
-| 02X | 2 | Move to 020 $x | |
+| 02X | 2 | Move to 020 $z | |
 | 0N0 | 1 | Move to 040 | | Sent to Jo Harris 2025-01-06 |
 | 1X0 | 2 | Move to 100 | Check name heading |
 | 24X | 1 | Move to 264 [manufacture] | |
@@ -184,11 +184,11 @@ Rows marked 🆗 have been fixed
 | A00 | 1 | Move to 100 and amend subfield codes | $i should be $a ; check name heading and indicators |
 | A36 | 1 | Move to 336 | | Sent to Jo Harris 2025-01-06 |
 | AAW | 5 | Move to 985 | Text of note corrupted ; should start "Awaiting" <br/>e.g. ```=AAW  ai$ting NetCat DDC``` should be ```=985  \\$aAwaiting NetCat DDC```|
-| ABS | 6 | Move to 985 | Text of note corrupted ; should start "BSR Backlog" <br/>e.g. ```=ABS  R\$Backlog project``` should be ```=985  \\$aBS  R Backlog project``` |
+| ABS | 6 | Move to 985 | Text of note corrupted ; should start "BSR Backlog" <br/>e.g. ```=ABS  R\$Backlog project``` should be ```=985  \\$aBSR Backlog project record un-reviewed``` |
 | AIT | 1 | Move to 985 | Text of note corrupted ; should start "Awaiting" |
 | ALB | 1 | Move to 020 | Check that ISBN is appropriate for item |
 | AST | 1 | Move to 040 | Start of field corrupted |
-| AUK | 5 | 016975682 - Recover publication information and copy to 264 ;<br/>Delete | Corrupt ; some contents may be 042 codes |
+| AUK | 5 | 016975682 - Recover publication information and copy to 264 ;<br/>Others - Delete | Corrupt ; some contents may be 042 codes |
 | AY0 🆗 | 1 | Delete | Field corrupted ; contains BISAC heading which is already present in 650 | WR 2412-0257 |
 | AY2 🆗 | 1 | Delete | Corrupt ; impossible to tell what was intended | WR 2412-0257 |
 | AYD | 3 | Move to SID | | Sent to Jo Harris 2025-01-06 |
