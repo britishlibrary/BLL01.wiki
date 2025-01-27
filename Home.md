@@ -14,8 +14,8 @@ All data is available to download in the spreadsheet [2024-09-23 - BLL01 initial
 
 ### Fields and subfields (specific)
 
-- [Field 245](https://github.com/britishlibrary/BLL01/wiki/Specific-fields-%E2%80%90-245)
-- [Field STA](https://github.com/britishlibrary/BLL01/wiki/Specific-fields-%E2%80%90-STA)
+- [Field 245](https://github.com/britishlibrary/BLL01/wiki/Specific-fields-%E2%80%90-245) 🆗 
+- [Field STA](https://github.com/britishlibrary/BLL01/wiki/Specific-fields-%E2%80%90-STA) 🆗 
 
 ### Holdings
 
