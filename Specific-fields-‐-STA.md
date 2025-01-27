@@ -1,5 +1,8 @@
 # Field STA
 
+> MG070 / MG070.1 
+
+
 ## Repeated fields
 
 🆗 All issues fixed as part of Work Request WR-2501-0870.
@@ -41,6 +44,8 @@ This _is_ a duplicate of 020977606, but _not_ of 020977604.
 </details>
 
 ## Invalid fields
+
+🆗 All issues fixed as part of Work Request WR-2501-0870.
 
 Excluding the records listed in the previous section, there are 376 distinct values in STA fields within BLL01. Of these, 19 are invalid and _must_ be amended, while a futher 227 could usefully be amended to ensure consistency across all STA fields.
 
