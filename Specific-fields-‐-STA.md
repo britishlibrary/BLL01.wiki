@@ -2,6 +2,8 @@
 
 ## Repeated fields
 
+🆗 All issues fixed as part of Work Request WR-2501-0870.
+
 There are 17 records in BLL01 which contain 2 STA fields. Of these, 15 records can be corrected by deleting one of the STA fields (see the table below), and 2 require slightly more complicated amendments. 
 
 #### 015628804
